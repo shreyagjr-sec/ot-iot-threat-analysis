@@ -1,0 +1,180 @@
+[
+  {
+    "created_utc": "2026-11-05T20:01:17.171837+00:00",
+    "mode": "sequential",
+    "evidence_kind": "application_instrumented",
+    "policy_sha256": "78f124b4365dfa4c409cf63bc4fb9989db6163506c89b9571687f8aa39e73b00",
+    "connections": 1,
+    "events": [
+      {
+        "transaction": 1,
+        "speed": 50,
+        "source": [
+          "127.0.0.2",
+          57262
+        ],
+        "destination": [
+          "127.0.0.1",
+          57261
+        ],
+        "request_hex": "000100000006010600010032",
+        "response_hex": "000100000006010600010032",
+        "response_status": "acknowledged",
+        "finding": {
+          "verdict": "allowed_write",
+          "reasons": [],
+          "violations": []
+        }
+      },
+      {
+        "transaction": 2,
+        "speed": 101,
+        "source": [
+          "127.0.0.2",
+          57262
+        ],
+        "destination": [
+          "127.0.0.1",
+          57261
+        ],
+        "request_hex": "000200000006010600010065",
+        "response_hex": "000200000006010600010065",
+        "response_status": "acknowledged",
+        "finding": {
+          "verdict": "policy_violation",
+          "reasons": [
+            "out_of_range"
+          ],
+          "violations": [
+            {
+              "address": 1,
+              "value": 101,
+              "allowed": [
+                0,
+                100
+              ],
+              "reason": "out_of_range"
+            }
+          ]
+        }
+      },
+      {
+        "transaction": 3,
+        "speed": 60,
+        "source": [
+          "127.0.0.2",
+          57262
+        ],
+        "destination": [
+          "127.0.0.1",
+          57261
+        ],
+        "request_hex": "00030000000601060001003c",
+        "response_hex": "00030000000601060001003c",
+        "response_status": "acknowledged",
+        "finding": {
+          "verdict": "allowed_write",
+          "reasons": [],
+          "violations": []
+        }
+      }
+    ],
+    "alert_speeds": [
+      101
+    ],
+    "final_speed": 60,
+    "limitations": [
+      "Loopback application evidence; no independent packet capture",
+      "Protocol acknowledgement does not prove physical actuation"
+    ]
+  },
+  {
+    "created_utc": "2026-11-05T20:01:17.690903+00:00",
+    "mode": "pipelined",
+    "evidence_kind": "application_instrumented",
+    "policy_sha256": "78f124b4365dfa4c409cf63bc4fb9989db6163506c89b9571687f8aa39e73b00",
+    "connections": 1,
+    "events": [
+      {
+        "transaction": 1,
+        "speed": 50,
+        "source": [
+          "127.0.0.2",
+          57264
+        ],
+        "destination": [
+          "127.0.0.1",
+          57263
+        ],
+        "request_hex": "000100000006010600010032",
+        "response_hex": "000100000006010600010032",
+        "response_status": "acknowledged",
+        "finding": {
+          "verdict": "allowed_write",
+          "reasons": [],
+          "violations": []
+        }
+      },
+      {
+        "transaction": 2,
+        "speed": 101,
+        "source": [
+          "127.0.0.2",
+          57264
+        ],
+        "destination": [
+          "127.0.0.1",
+          57263
+        ],
+        "request_hex": "000200000006010600010065",
+        "response_hex": "000200000006010600010065",
+        "response_status": "acknowledged",
+        "finding": {
+          "verdict": "policy_violation",
+          "reasons": [
+            "out_of_range"
+          ],
+          "violations": [
+            {
+              "address": 1,
+              "value": 101,
+              "allowed": [
+                0,
+                100
+              ],
+              "reason": "out_of_range"
+            }
+          ]
+        }
+      },
+      {
+        "transaction": 3,
+        "speed": 60,
+        "source": [
+          "127.0.0.2",
+          57264
+        ],
+        "destination": [
+          "127.0.0.1",
+          57263
+        ],
+        "request_hex": "00030000000601060001003c",
+        "response_hex": "00030000000601060001003c",
+        "response_status": "acknowledged",
+        "finding": {
+          "verdict": "allowed_write",
+          "reasons": [],
+          "violations": []
+        }
+      }
+    ],
+    "alert_speeds": [
+      101
+    ],
+    "final_speed": 60,
+    "limitations": [
+      "Loopback application evidence; no independent packet capture",
+      "Protocol acknowledgement does not prove physical actuation"
+    ]
+  }
+]

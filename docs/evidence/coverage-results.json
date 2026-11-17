@@ -1,0 +1,211 @@
+{
+  "expected_sha256": "dd3f9201f38a58cf4f1aadcb6a8130d2b941163fe34dd630f42ec28e83e2d6b6",
+  "capture_sha256": "8f58c6230de85c43ff1487864c40b0755e605dbd5536835569ce72826b83fc17",
+  "policy_sha256": "78f124b4365dfa4c409cf63bc4fb9989db6163506c89b9571687f8aa39e73b00",
+  "tshark_version": "TShark (Wireshark) 4.6.8 (v4.6.8-0-ge677bf052328).",
+  "packets": 35,
+  "counts": {
+    "expected": 6,
+    "reconstructed": 6,
+    "missed": 0,
+    "duplicate": 0,
+    "unexpected": 0,
+    "unassessed": 2,
+    "incorrectly_classified": 0,
+    "outcome_mismatches": 0,
+    "orphan_responses": 1
+  },
+  "observations": [
+    {
+      "case": "identical_writes",
+      "tcp_stream": 0,
+      "observation_index": 0,
+      "request_hex": "000100000006010600010032",
+      "response_hex": null,
+      "expected": {
+        "kind": "decoded",
+        "verdict": "allowed_write",
+        "response_status": "ambiguous_response",
+        "response_outcome": "unknown"
+      },
+      "actual": {
+        "kind": "decoded",
+        "verdict": "allowed_write",
+        "response_status": "ambiguous_response",
+        "response_outcome": "unknown"
+      },
+      "matches": true,
+      "error": null,
+      "response_candidates": [
+        "000100000006010600010032",
+        "000100000006010600010032"
+      ],
+      "finding": {
+        "verdict": "allowed_write",
+        "reasons": [],
+        "violations": []
+      }
+    },
+    {
+      "case": "identical_writes",
+      "tcp_stream": 0,
+      "observation_index": 1,
+      "request_hex": "000100000006010600010032",
+      "response_hex": null,
+      "expected": {
+        "kind": "decoded",
+        "verdict": "allowed_write",
+        "response_status": "ambiguous_response",
+        "response_outcome": "unknown"
+      },
+      "actual": {
+        "kind": "decoded",
+        "verdict": "allowed_write",
+        "response_status": "ambiguous_response",
+        "response_outcome": "unknown"
+      },
+      "matches": true,
+      "error": null,
+      "response_candidates": [
+        "000100000006010600010032",
+        "000100000006010600010032"
+      ],
+      "finding": {
+        "verdict": "allowed_write",
+        "reasons": [],
+        "violations": []
+      }
+    },
+    {
+      "case": "prohibited_missing_reply",
+      "tcp_stream": 1,
+      "observation_index": 0,
+      "request_hex": "000200000006010600010065",
+      "response_hex": null,
+      "expected": {
+        "kind": "decoded",
+        "verdict": "policy_violation",
+        "response_status": "missing_response",
+        "response_outcome": "unknown"
+      },
+      "actual": {
+        "kind": "decoded",
+        "verdict": "policy_violation",
+        "response_status": "missing_response",
+        "response_outcome": "unknown"
+      },
+      "matches": true,
+      "error": null,
+      "response_candidates": [],
+      "finding": {
+        "verdict": "policy_violation",
+        "reasons": [
+          "out_of_range"
+        ],
+        "violations": [
+          {
+            "address": 1,
+            "value": 101,
+            "allowed": [
+              0,
+              100
+            ],
+            "reason": "out_of_range"
+          }
+        ]
+      }
+    },
+    {
+      "case": "wrong_transaction_reply",
+      "tcp_stream": 2,
+      "observation_index": 0,
+      "request_hex": "00030000000601060001003c",
+      "response_hex": null,
+      "expected": {
+        "kind": "decoded",
+        "verdict": "allowed_write",
+        "response_status": "missing_response",
+        "response_outcome": "unknown"
+      },
+      "actual": {
+        "kind": "decoded",
+        "verdict": "allowed_write",
+        "response_status": "missing_response",
+        "response_outcome": "unknown"
+      },
+      "matches": true,
+      "error": null,
+      "response_candidates": [],
+      "finding": {
+        "verdict": "allowed_write",
+        "reasons": [],
+        "violations": []
+      }
+    },
+    {
+      "case": "unsupported_and_incomplete",
+      "tcp_stream": 3,
+      "observation_index": 0,
+      "request_hex": "000400000006011600010032",
+      "response_hex": null,
+      "expected": {
+        "kind": "unsupported_or_invalid",
+        "verdict": "unassessed",
+        "response_status": "missing_response",
+        "response_outcome": "unknown"
+      },
+      "actual": {
+        "kind": "unsupported_or_invalid",
+        "verdict": "unassessed",
+        "response_status": "missing_response",
+        "response_outcome": "unknown"
+      },
+      "matches": true,
+      "error": "Unsupported function 22; not classified as benign",
+      "response_candidates": [],
+      "finding": {
+        "verdict": "unassessed",
+        "reasons": [
+          "unsupported_or_invalid_message"
+        ],
+        "violations": []
+      }
+    },
+    {
+      "case": "unsupported_and_incomplete",
+      "tcp_stream": 3,
+      "observation_index": 1,
+      "request_hex": "00050000000601060001",
+      "response_hex": null,
+      "expected": {
+        "kind": "incomplete",
+        "verdict": "unassessed",
+        "response_status": "unknown",
+        "response_outcome": "unknown"
+      },
+      "actual": {
+        "kind": "incomplete",
+        "verdict": "unassessed",
+        "response_status": "unknown",
+        "response_outcome": "unknown"
+      },
+      "matches": true,
+      "error": "Truncated Modbus frame at stream end",
+      "response_candidates": [],
+      "finding": {
+        "verdict": "unassessed",
+        "reasons": [
+          "incomplete_or_malformed_message"
+        ],
+        "violations": []
+      }
+    }
+  ],
+  "limitations": [
+    "Synthetic raw IPv4 PCAP, not a live capture or independent dataset",
+    "One terminal incomplete message counts as one observation; no recovery after malformed framing",
+    "Repeated transaction/unit keys preserve occurrences but reply association remains ambiguous",
+    "Unassessed messages count in coverage, not as correctly classified benign writes"
+  ],
+  "passed": true
+}

@@ -1,0 +1,99 @@
+{
+  "capture_sha256": "53697205633d6f5379e1374230cfccd8d60c1deb273b7de6439d803ed6e27a2e",
+  "packets": 15,
+  "connections_checked": 1,
+  "transactions_checked": 3,
+  "all_expected_bytes_match": true,
+  "policy_results_match": true,
+  "labels_match": true,
+  "label_source": "expected-labels.json",
+  "missing_expected_requests": [],
+  "stream_issues": [],
+  "orphan_responses": [],
+  "reassembly": "Wireshark tshark follow,tcp,raw; ordered directional stream bytes",
+  "tshark_version": "TShark (Wireshark) 4.6.8 (v4.6.8-0-ge677bf052328).",
+  "limitations": [
+    "Bounded demo verifier, not general PCAP ingestion",
+    "Repeated transaction/unit keys are conservatively ambiguous; no timing-based disambiguation",
+    "Policy classification uses the same detector; ground truth remains authored lab cases",
+    "Not a public-dataset or production performance evaluation"
+  ],
+  "checks": [
+    {
+      "case": "1",
+      "tcp_stream": 0,
+      "transaction": 1,
+      "speed": 50,
+      "source": "127.0.0.2",
+      "request_bytes_match": true,
+      "response_bytes_match": true,
+      "finding": {
+        "verdict": "allowed_write",
+        "reasons": [],
+        "violations": []
+      },
+      "response_status": "acknowledged",
+      "response_candidates": [
+        "000100000006010600010032"
+      ],
+      "expected_violation": false,
+      "label_match": true,
+      "application_classification_match": true
+    },
+    {
+      "case": "2",
+      "tcp_stream": 0,
+      "transaction": 2,
+      "speed": 101,
+      "source": "127.0.0.2",
+      "request_bytes_match": true,
+      "response_bytes_match": true,
+      "finding": {
+        "verdict": "policy_violation",
+        "reasons": [
+          "out_of_range"
+        ],
+        "violations": [
+          {
+            "address": 1,
+            "value": 101,
+            "allowed": [
+              0,
+              100
+            ],
+            "reason": "out_of_range"
+          }
+        ]
+      },
+      "response_status": "acknowledged",
+      "response_candidates": [
+        "000200000006010600010065"
+      ],
+      "expected_violation": true,
+      "label_match": true,
+      "application_classification_match": true
+    },
+    {
+      "case": "3",
+      "tcp_stream": 0,
+      "transaction": 3,
+      "speed": 60,
+      "source": "127.0.0.2",
+      "request_bytes_match": true,
+      "response_bytes_match": true,
+      "finding": {
+        "verdict": "allowed_write",
+        "reasons": [],
+        "violations": []
+      },
+      "response_status": "acknowledged",
+      "response_candidates": [
+        "00030000000601060001003c"
+      ],
+      "expected_violation": false,
+      "label_match": true,
+      "application_classification_match": true
+    }
+  ],
+  "passed": true
+}

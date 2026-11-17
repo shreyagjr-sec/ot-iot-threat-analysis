@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "frozen_before_execution": true,
+  "description": "Authored outcomes, independent of policy output. Six wire observations in four TCP streams. Repeated exact ADUs are separate occurrences, not duplicate detector output.",
+  "streams": [
+    {"name": "identical_writes", "requests": ["000100000006010600010032", "000100000006010600010032"], "responses": ["000100000006010600010032", "000100000006010600010032"], "expected": [
+      {"kind": "decoded", "verdict": "allowed_write", "response_status": "ambiguous_response", "response_outcome": "unknown"},
+      {"kind": "decoded", "verdict": "allowed_write", "response_status": "ambiguous_response", "response_outcome": "unknown"}]},
+    {"name": "prohibited_missing_reply", "requests": ["000200000006010600010065"], "responses": [], "expected": [
+      {"kind": "decoded", "verdict": "policy_violation", "response_status": "missing_response", "response_outcome": "unknown"}]},
+    {"name": "wrong_transaction_reply", "requests": ["00030000000601060001003c"], "responses": ["00630000000601060001003c"], "expected_orphans": 1, "expected": [
+      {"kind": "decoded", "verdict": "allowed_write", "response_status": "missing_response", "response_outcome": "unknown"}]},
+    {"name": "unsupported_and_incomplete", "requests": ["000400000006011600010032", "00050000000601060001"], "responses": [], "expected": [
+      {"kind": "unsupported_or_invalid", "verdict": "unassessed", "response_status": "missing_response", "response_outcome": "unknown"},
+      {"kind": "incomplete", "verdict": "unassessed", "response_status": "unknown", "response_outcome": "unknown"}]}
+  ]
+}
