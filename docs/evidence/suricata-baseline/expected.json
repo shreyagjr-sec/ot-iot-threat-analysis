@@ -1,0 +1,399 @@
+{
+  "datasets": [
+    {
+      "name": "address_calibration",
+      "capture": "runtime\\suricata-calibration\\traffic.pcap",
+      "capture_sha256": "2cac7da3a9d7c80e1592fab65ba82bbd5894fae517514605983151066bae23b5",
+      "port": 15020,
+      "expected": [
+        {
+          "stream": 0,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 41000,
+          "request_hex": "000100000006010600000002",
+          "case": "wire0_run2",
+          "expected_reasons": [
+            "out_of_range"
+          ],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 1,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 41001,
+          "request_hex": "000200000006010600010065",
+          "case": "wire1_speed101",
+          "expected_reasons": [
+            "out_of_range"
+          ],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 2,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 41002,
+          "request_hex": "000300000006010600010064",
+          "case": "wire1_speed100",
+          "expected_reasons": [],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 3,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 41003,
+          "request_hex": "000400000006010600020001",
+          "case": "wire2_forbidden",
+          "expected_reasons": [
+            "register_not_allowed"
+          ],
+          "comparable": true,
+          "exclusion": null
+        }
+      ]
+    },
+    {
+      "name": "legacy",
+      "capture": "runtime\\capture-validation\\traffic.pcapng",
+      "capture_sha256": "aa6bde815a201422bf3284124644871d54d0e07ad430e265b6a3cccef567d592",
+      "port": 56873,
+      "expected": [
+        {
+          "stream": 0,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 56874,
+          "request_hex": "000100000006010600000001",
+          "case": "normal_start",
+          "expected_reasons": [],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 1,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 56875,
+          "request_hex": "000200000006010600010032",
+          "case": "normal_speed",
+          "expected_reasons": [],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 2,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 56876,
+          "request_hex": "000300000006010600010000",
+          "case": "lower_boundary",
+          "expected_reasons": [],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 3,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 56877,
+          "request_hex": "000400000006010600010064",
+          "case": "upper_boundary",
+          "expected_reasons": [],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 4,
+          "index": 0,
+          "source": "127.0.0.3",
+          "source_port": 56878,
+          "request_hex": "000500000006010600010032",
+          "case": "unapproved_source",
+          "expected_reasons": [
+            "unapproved_source"
+          ],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 5,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 56879,
+          "request_hex": "000600000006010600010065",
+          "case": "excess_speed",
+          "expected_reasons": [
+            "out_of_range"
+          ],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 6,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 56880,
+          "request_hex": "000700000006010600000002",
+          "case": "invalid_run_command",
+          "expected_reasons": [
+            "out_of_range"
+          ],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 7,
+          "index": 0,
+          "source": "127.0.0.3",
+          "source_port": 56881,
+          "request_hex": "0008000000060106000100c8",
+          "case": "combined_violation",
+          "expected_reasons": [
+            "out_of_range",
+            "unapproved_source"
+          ],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 8,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 56882,
+          "request_hex": "00090000000b0110000000020400010032",
+          "case": "valid_multiple",
+          "expected_reasons": [],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 9,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 56883,
+          "request_hex": "000a0000000b01100000000204000100c8",
+          "case": "invalid_multiple",
+          "expected_reasons": [
+            "out_of_range"
+          ],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 10,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 56884,
+          "request_hex": "000b00000006010600020001",
+          "case": "read_only_register_write",
+          "expected_reasons": [
+            "register_not_allowed"
+          ],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 11,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 56885,
+          "request_hex": "000c00000006010300000003",
+          "case": "normal_read",
+          "expected_reasons": null,
+          "comparable": false,
+          "exclusion": "read or unconfigured unit outside policy scoring"
+        },
+        {
+          "stream": 12,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 56886,
+          "request_hex": "000d00000006020600010032",
+          "case": "unconfigured_unit",
+          "expected_reasons": null,
+          "comparable": false,
+          "exclusion": "read or unconfigured unit outside policy scoring"
+        },
+        {
+          "stream": 13,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 56887,
+          "request_hex": "000e00000006010600000000",
+          "case": "normal_stop",
+          "expected_reasons": [],
+          "comparable": true,
+          "exclusion": null
+        }
+      ]
+    },
+    {
+      "name": "sequential",
+      "capture": "runtime\\persistent-capture\\sequential\\traffic.pcapng",
+      "capture_sha256": "d0ffecc1d206f14ec394dd0ccfad9c9e5336bae79551ca8195b67b18baaa3564",
+      "port": 62141,
+      "expected": [
+        {
+          "stream": 0,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 62142,
+          "request_hex": "000100000006010600010032",
+          "case": "speed_50",
+          "expected_reasons": [],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 0,
+          "index": 1,
+          "source": "127.0.0.2",
+          "source_port": 62142,
+          "request_hex": "000200000006010600010065",
+          "case": "speed_101",
+          "expected_reasons": [
+            "out_of_range"
+          ],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 0,
+          "index": 2,
+          "source": "127.0.0.2",
+          "source_port": 62142,
+          "request_hex": "00030000000601060001003c",
+          "case": "speed_60",
+          "expected_reasons": [],
+          "comparable": true,
+          "exclusion": null
+        }
+      ]
+    },
+    {
+      "name": "pipelined",
+      "capture": "runtime\\persistent-capture\\pipelined\\traffic.pcapng",
+      "capture_sha256": "53697205633d6f5379e1374230cfccd8d60c1deb273b7de6439d803ed6e27a2e",
+      "port": 62143,
+      "expected": [
+        {
+          "stream": 0,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 62144,
+          "request_hex": "000100000006010600010032",
+          "case": "speed_50",
+          "expected_reasons": [],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 0,
+          "index": 1,
+          "source": "127.0.0.2",
+          "source_port": 62144,
+          "request_hex": "000200000006010600010065",
+          "case": "speed_101",
+          "expected_reasons": [
+            "out_of_range"
+          ],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 0,
+          "index": 2,
+          "source": "127.0.0.2",
+          "source_port": 62144,
+          "request_hex": "00030000000601060001003c",
+          "case": "speed_60",
+          "expected_reasons": [],
+          "comparable": true,
+          "exclusion": null
+        }
+      ]
+    },
+    {
+      "name": "edge_cases",
+      "capture": "runtime\\coverage-evaluation\\traffic.pcap",
+      "capture_sha256": "8f58c6230de85c43ff1487864c40b0755e605dbd5536835569ce72826b83fc17",
+      "port": 15020,
+      "expected": [
+        {
+          "stream": 0,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 41000,
+          "request_hex": "000100000006010600010032",
+          "case": "identical_writes:0",
+          "expected_reasons": [],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 0,
+          "index": 1,
+          "source": "127.0.0.2",
+          "source_port": 41000,
+          "request_hex": "000100000006010600010032",
+          "case": "identical_writes:1",
+          "expected_reasons": [],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 1,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 41001,
+          "request_hex": "000200000006010600010065",
+          "case": "prohibited_missing_reply:0",
+          "expected_reasons": [
+            "out_of_range"
+          ],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 2,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 41002,
+          "request_hex": "00030000000601060001003c",
+          "case": "wrong_transaction_reply:0",
+          "expected_reasons": [],
+          "comparable": true,
+          "exclusion": null
+        },
+        {
+          "stream": 3,
+          "index": 0,
+          "source": "127.0.0.2",
+          "source_port": 41003,
+          "request_hex": "000400000006011600010032",
+          "case": "unsupported_and_incomplete:0",
+          "expected_reasons": null,
+          "comparable": false,
+          "exclusion": "unsupported_or_invalid"
+        },
+        {
+          "stream": 3,
+          "index": 1,
+          "source": "127.0.0.2",
+          "source_port": 41003,
+          "request_hex": "00050000000601060001",
+          "case": "unsupported_and_incomplete:1",
+          "expected_reasons": null,
+          "comparable": false,
+          "exclusion": "incomplete"
+        }
+      ]
+    }
+  ]
+}

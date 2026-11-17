@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-11-05T20:54:08.523174+00:00",
+  "files": {
+    "config\\suricata-baseline.rules": "8e0aa8e7e36b13abbed71845d5b1cdf11b4ae0a3cac6093cb1d472e1d1fd93b2",
+    "config\\suricata-baseline.yaml": "8b4b1c09400b005515aed36c06daae76b4a35967e232a1919b09c04352668cd4",
+    "config\\conveyor-policy.json": "78f124b4365dfa4c409cf63bc4fb9989db6163506c89b9571687f8aa39e73b00",
+    "docs\\evidence\\suricata-baseline\\mapping.json": "6220c0a868592362bc4e4f8d656f3868d6fa65675f67de94d7289e0cee1aba0c",
+    "docs\\evidence\\suricata-baseline\\expected.json": "895b78092819d1af74c635877c51fed91181ddd69d8457dc2d9348c6eecf0f80"
+  },
+  "rule_changes_after_final_execution": "Forbidden; any revision requires a separate experiment"
+}

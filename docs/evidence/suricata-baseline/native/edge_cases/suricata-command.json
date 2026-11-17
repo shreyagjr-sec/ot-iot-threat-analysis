@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\suricata.exe",
+    "-c",
+    "E:\\Ot IoT Security Project\\repository\\config\\suricata-baseline.yaml",
+    "-S",
+    "E:\\Ot IoT Security Project\\repository\\config\\suricata-baseline.rules",
+    "-r",
+    "E:\\Ot IoT Security Project\\repository\\runtime\\coverage-evaluation\\traffic.pcap",
+    "-l",
+    "E:\\Ot IoT Security Project\\repository\\runtime\\suricata-comparison-f02368641d\\edge_cases",
+    "--runmode",
+    "single",
+    "-k",
+    "none",
+    "--set",
+    "classification-file=E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\classification.config",
+    "--set",
+    "reference-config-file=E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\reference.config"
+  ],
+  "returncode": 0
+}
