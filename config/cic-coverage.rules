@@ -1,0 +1,6 @@
+# Parser observation ONLY. No CIC authorization or value-limit policy is implied.
+# These must be frozen with actual source files before any CIC detector execution.
+alert modbus any any -> any 502 (msg:"CIC coverage all parsed functions"; flow:to_server; modbus: function all; sid:9300000; rev:1;)
+alert modbus any any -> any 502 (msg:"CIC coverage common FC03"; flow:to_server; modbus: function 3; sid:9300003; rev:1;)
+alert modbus any any -> any 502 (msg:"CIC coverage common FC06"; flow:to_server; modbus: function 6; sid:9300006; rev:1;)
+alert modbus any any -> any 502 (msg:"CIC coverage common FC16"; flow:to_server; modbus: function 16; sid:9300016; rev:1;)

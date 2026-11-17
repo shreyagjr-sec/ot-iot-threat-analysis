@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-07",
+  "stage": "waiting_for_user_registered_sample",
+  "official_inventory_access": "Registration required response; user chose to register and save a small sample on E:",
+  "local_input_folder": "E:\\Ot IoT Security Project\\repository\\runtime\\cic-modbus-assessment\\inputs",
+  "pcap_files_present": 0,
+  "csv_files_present": 0,
+  "actual_subset_frozen": false,
+  "timestamp_alignment": "not measured; sample unavailable",
+  "matched_attack_log_records": null,
+  "ambiguous_log_records": null,
+  "our_detector": {
+    "executed_on_cic": false,
+    "eligible": null,
+    "unsupported": null,
+    "ambiguous": null,
+    "missed": null,
+    "duplicate": null
+  },
+  "suricata": {
+    "executed_on_cic": false,
+    "eligible": null,
+    "unsupported": null,
+    "ambiguous": null,
+    "missed": null,
+    "duplicate": null
+  },
+  "policy_label_support": "No authorization/register-limit policy established by inspected public documentation; actual bundled documentation not yet inspected",
+  "lab_conveyor_policy_applied": false,
+  "tests": {
+    "existing_preserved": 35,
+    "new_neutral_preflight_tests": 9,
+    "total_passed": 44
+  },
+  "protocol_sha256": "751695d6eb7b30b04af9ef244c867073750a7adb309c6c7865bc3d38db9bb3e2"
+}

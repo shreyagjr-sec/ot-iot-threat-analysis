@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-11-07T20:54:00.283574+00:00",
+  "kind": "preparation protocol/code freeze only; NOT an actual subset freeze",
+  "files": {
+    "docs\\evidence\\cic-modbus-assessment\\protocol.json": "751695d6eb7b30b04af9ef244c867073750a7adb309c6c7865bc3d38db9bb3e2",
+    "otlab\\cic_matching.py": "c33f8ac42da249932c17d4906e2cb08c69c1b4e588e8379acfa04cfe2d401cf0",
+    "assess_cic_subset.py": "fffab4e1568cc08e38ba4b3da9387d6d090d85b34d8885f4dd7c0219129824af",
+    "config\\cic-coverage.rules": "7dde6a0c1647f36f6900215ccd345d09ae9f8acc24c155faa614bb6d0a895b0c",
+    "tests\\test_cic_matching.py": "3369b750858b41d1d27bcc520962a5ec95afa92ad41ba19041b38deb5180ac1b"
+  },
+  "actual_subset_freeze": "must contain actual PCAP/log hashes, selected observations, calibration and eligible-label decisions before detector evaluation"
+}

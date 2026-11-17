@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "created_date": "2026-11-07",
+  "status": "assessment protocol fixed; actual subset freeze requires authenticated inventory and local files",
+  "source": "https://www.unb.ca/cic/datasets/modbus-2023.html",
+  "access": "Official browse.php returned Registration required. No registration was submitted, no credentials/cookies fabricated, and no alternate restricted file paths probed. User will register and save a small sample on E:.",
+  "budget": {
+    "maximum_total_bytes": 250000000,
+    "maximum_pcaps": 2,
+    "maximum_csv_logs": 4,
+    "no_bulk_archive_download": true
+  },
+  "candidates": [
+    {
+      "priority": 1,
+      "scenario": "external brute-force-write",
+      "capture": "one chunk from a single target-device or bridge vantage",
+      "logs": "same-session, same-date external-attacker CSV containing the corresponding write attack entries"
+    },
+    {
+      "priority": 2,
+      "scenario": "benign",
+      "capture": "one same-vantage benign chunk, preferably comparable session/operation",
+      "logs": "retain published benign designation; lack of an attack-log match is not itself a benign label"
+    }
+  ],
+  "file_selection": "Inventory and hash actual files first. Preserve original hierarchy/names. Do not invent filenames or mix simultaneous capture vantages. Select a bounded session/time window by published scenario and capture completeness before running either detector. Save exact hashes/packet selection/log rows/offset calibration and code/rules in subset-freeze.json. No detector execution until that final manifest exists.",
+  "inspection_scope": "Neutral PCAP/TCP/MBAP inspection and log matching only before the subset freeze; no policy evaluator, request classifier or Suricata execution. Parser-only synthetic tests do not constitute CIC evaluation.",
+  "timestamps": "Use numeric frame.time_epoch and parse complete CSV ISO timestamps as UTC per publisher, preserving subsecond precision. PCAP display timezone and stored epoch are distinct. Never add three hours blindly. Compare fixed candidate packet-to-log offsets 0, +10800 and -10800 seconds in a separately identified calibration set, not final detector outputs.",
+  "alignment": {
+    "tolerance_ms": 500,
+    "minimum_calibration_anchors": 5,
+    "maximum_calibration_rows": 20,
+    "required_unique_match_fraction": 0.9,
+    "offset_candidates_seconds": [
+      0,
+      10800,
+      -10800
+    ],
+    "gate": "Freeze a single supported offset only if exactly one candidate passes. Ambiguous/no-supported alignment is reported and attack-label scoring is withheld. No time-of-day-only or missing-date timestamp is guessed."
+  },
+  "transaction_matching": "Match request direction, target IP, MBAP transaction ID and calibrated timestamp tolerance, plus source/unit/function when actually supplied by the log. Require a mutual one-to-one match. Never match by transaction ID alone or force nearest-neighbor assignment. Keep repeated legitimate writes distinct by capture hash, TCP stream, direction and byte offset. Count exact duplicate log row fields separately without silently collapsing them.",
+  "calibration_and_evaluation": "Use up to the first 20 chronologically eligible log anchors for alignment calibration, identified and excluded from final labeled metrics. Freeze the remaining bounded evaluation log rows and neutral reconstructed observations before detector execution. A log may refer to an attempted attack or a response modification rather than a successful request write; freeze per-attack semantics only after inspecting actual records.",
+  "policy_label_matrix": {
+    "published_attack_association": "supported only for uniquely time/endpoint/transaction-matched records",
+    "published_benign_capture": "capture/scenario context only; not a universal authorization/register whitelist",
+    "source_authorization": "not established by published device roles alone",
+    "writable_register_map": "not established by observed accesses or publication's general architecture",
+    "register_value_limits": "not established; never transfer conveyor 0..100 limits to substation measurements",
+    "successful_effect": "requires correlated valid response, and still does not prove physical actuation",
+    "unmatched_requests": "unknown attack association, not clean by default"
+  },
+  "eligible_comparison": "Separate protocol coverage (common complete FC03/FC06/FC16 requests) from normative policy classification. If no traceable authorization/register-limit policy is supplied, policy labels are unknown and policy accuracy/precision/recall are not computable. Use Suricata observation-only rules for parser coverage; do not apply loopback conveyor rules or treat observation alerts as attack detections.",
+  "counts": [
+    "raw packets",
+    "TCP retransmissions/overlapping bytes",
+    "neutral request observations",
+    "complete common-scope requests",
+    "unsupported functions or malformed/partial messages",
+    "ambiguous stream or response correlation",
+    "matched attack-log records",
+    "unmatched attack-log records",
+    "ambiguous log matches",
+    "exact duplicate log rows",
+    "missed eligible request observations by each engine",
+    "duplicate emitted observation identities",
+    "unique findings",
+    "raw Suricata policy versus observer alerts",
+    "unknown policy labels"
+  ],
+  "response_rules": "A missing response does not erase an attempted write. Wrong-ID or wrong-unit responses remain unmatched. Reused transaction/unit keys are conservatively ambiguous unless temporal evidence unambiguously separates completed exchanges; preserve candidate bytes and reasons.",
+  "reporting": "No final subset or detector counts exist before source files are available and frozen. Report unavailable counts as null/not measured, not zero. No bulk download, external messaging or modification of prior frozen experiments. Keep raw data in ignored E: runtime, publish bounded verification manifests and citations. Preserve existing tests.",
+  "inspection_bounds": {
+    "maximum_contiguous_bytes_per_stream_direction": 1048576,
+    "tcp_gap_or_conflicting_overlap": "stop and report; no fabricated concatenation or resynchronization",
+    "scope_limit": "report omitted bytes as outside inspected scope, never as detector misses",
+    "capture_boundary": "record whether a client SYN is visible; do not invent missing session context",
+    "native_rules_status": "observation-only template, not yet syntax-validated or executed against CIC files"
+  }
+}
