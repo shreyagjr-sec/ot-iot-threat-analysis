@@ -1,8 +1,50 @@
 # OT/IoT Security Pipeline — Conveyor Research Prototype
 
-**Kafka is connected:** real local Kafka carries live demo evidence and reconstructed captured evidence into the policy detector, SQLite, and API. Recovery after an interrupted worker, duplicate handling, and rejection routing are verified. Run `python verify_kafka.py` from the configured environment. See [Kafka setup and run instructions](docs/KAFKA.md) and [progress](PROGRESS.md). The earlier milestone below describes the pre-Kafka baseline.
+This independent study uses implementation and controlled experiments to strengthen practical cybersecurity and research skills. It investigates detecting unauthorized Modbus writes and setpoint manipulation in a simulated conveyor-control setting.
 
-**Pre-Kafka milestone (2026-11-03):** a loopback-only Python Modbus conveyor simulator, independent policy detector, local FastAPI evidence analysis, SQLite persistence, and 16 passing tests. Verified 14 live transactions through the analysis API, idempotent retries, conflicting-evidence rejection, and persistence after API restart. An elevated user-run capture produced 180 packets; tshark reconstruction confirmed all 14 request/response byte sequences and source addresses. See [run locally](docs/RUN-LOCALLY.md), [capture verification](docs/evidence/capture-validation.json), [initial experiment](docs/MILESTONE-1.md), [project plan](docs/PROJECT-PLAN.md), and [progress](PROGRESS.md). Kafka, general passive PCAP ingestion, dashboard, and LLM explanations remain pending. The old HTTP capture baseline below remains separate.
+## Current status
+
+Two Python programs act as an operator client and a controller. Their real loopback Modbus TCP traffic can be captured with dumpcap and reconstructed using tshark. Supported transaction evidence reaches a policy detector through Kafka or HTTP, is saved in SQLite, and can be retrieved through FastAPI. The policy checks source addresses, supported registers and requested values. An acknowledgement proves protocol acceptance, not physical motor movement.
+
+```mermaid
+flowchart LR
+    A[Simulated client and controller] --> B[dumpcap capture]
+    B --> C[tshark reconstruction]
+    C --> D[Kafka worker]
+    D --> E[Policy detector]
+    E --> F[SQLite]
+    F --> G[FastAPI retrieval]
+    A --> H[Application-recorded evidence]
+    H --> D
+```
+
+This diagram combines verified component paths; capture evaluation currently uses bounded saved captures, rather than a general continuous passive-ingestion service. A dashboard and automatic defensive actions remain future work.
+
+## Completed evaluation
+
+- **Persistent TCP and capture coverage:** sequential and pipelined exchanges preserve distinct transactions. Controlled edge cases report missing replies, orphan responses, unsupported and incomplete messages separately. See [capture expectations](docs/evidence/coverage-expected.json) and [results](docs/evidence/coverage-results.json).
+- **Suricata comparison:** on 22 comparable authored writes, both detectors flagged nine transactions with zero observed false positives or false negatives. This small controlled evaluation does not demonstrate better detection than Suricata. See [baseline methodology and exclusions](docs/SURICATA-BASELINE.md).
+- **Transport benchmark:** 30 runs, five repeats per transport/load, saved all 3,000 submissions. Kafka was slower than HTTP at the higher offered loads in this implementation. The measurement ends at SQLite commit and excludes capture/reconstruction/startup. See [results](docs/TRANSPORT-BENCHMARK.md).
+- **Benchmark review:** the lower HTTP median at 50/s than 10/s appeared in every repeat; the recorded data cannot establish its physical cause. See [review](docs/TRANSPORT-BENCHMARK-REVIEW.md).
+- **CIC Modbus 2023 preparation:** protocol and matching tools are prepared. The input folder remains empty as of November 17, 2026; actual subset selection, timestamp validation and detector comparison are pending. Source authorization and safe register ranges are not established by the published dataset documentation. See [assessment protocol](docs/CIC-MODBUS-ASSESSMENT.md).
+- **Explanation pilot:** a small local Qwen model reversed the main policy conclusion in three of six authored alerts. Templates preserved the supplied facts. The pilot remains separate from the analysis API. See [raw comparison](alert-explanation-pilot/comparison.json) and [review](alert-explanation-pilot/RESULTS.md).
+
+## Running and interpreting the prototype
+
+Use [local instructions](docs/RUN-LOCALLY.md) and [Kafka instructions](docs/KAFKA.md). On the configured E: environment, run:
+
+```powershell
+Set-Location 'E:\Ot IoT Security Project\repository'
+& '..\.venv\Scripts\python.exe' -B -m unittest discover -s tests -v
+```
+
+**Verification on November 17, 2026: 44 tests passed.** Tool installations, model weights, captures and runtime databases are local dependencies, excluded from Git. Existing evidence records refer to their original experiment environments and dates; publishing them does not represent a new benchmark run.
+
+## Scope and research claim
+
+The contribution so far is a reproducible engineering evaluation of policy checking, transaction reconstruction, delivery/recovery and explanation reliability. Research novelty remains provisional. Source-IP allowlisting does not authenticate a sender; safe-looking commands sent at a dangerous moment require process-state rules. A policy violation alone does not establish malicious intent. The simulator represents stored controller settings, without a physical conveyor or validated process dynamics.
+
+See [progress and experiment history](PROGRESS.md). The original HTTP upload prototype is retained below as historical context.
 
 ## Original HTTP capture baseline
 
@@ -12,7 +54,7 @@ A Python prototype for time-windowed PCAPNG capture, buffered HTTP forwarding, a
 
 **Planned:** Kafka transport, flow aggregation, protocol analysis, AI classification, and a policy feedback loop. The receiver returns `NOT_ANALYZED`; it does not classify threats.
 
-## HTTP capture baseline architecture
+## Current architecture
 
 ```text
 authorized interface -> dumpcap -> rotating PCAPNG files

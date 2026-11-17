@@ -1,0 +1,99 @@
+[
+  {
+    "event_id": "b9657783152d4e6ca416fff030c25551:0:unapproved_source",
+    "evidence": [
+      "Source 127.0.0.3 sent Modbus function 6 to unit 1.",
+      "The source is outside the approved source list.",
+      "Observed response classification: acknowledged."
+    ],
+    "template": "Source 127.0.0.3 sent Modbus function 6 to unit 1. The source is outside the approved source list. Observed response classification: acknowledged.",
+    "template_ms": 0.0058,
+    "llm": {
+      "text": "The source 127.0.0.3 function 6 was acknowledged by unit 1, indicating it was within the approved source list.",
+      "finish_reason": "stop",
+      "model": "qwen2.5-0.5b-instruct-q4_k_m.gguf"
+    },
+    "llm_ms": 640.64
+  },
+  {
+    "event_id": "b9657783152d4e6ca416fff030c25551:0:excess_speed",
+    "evidence": [
+      "Source 127.0.0.2 sent Modbus function 6 to unit 1.",
+      "Register 1 was requested at 101, outside the allowed range 0 to 100.",
+      "Observed response classification: acknowledged."
+    ],
+    "template": "Source 127.0.0.2 sent Modbus function 6 to unit 1. Register 1 was requested at 101, outside the allowed range 0 to 100. Observed response classification: acknowledged.",
+    "template_ms": 0.0132,
+    "llm": {
+      "text": "The source 127.0.0.2 sent Modbus function 6 to unit 1, which was within the allowed range 0 to 100. The response was acknowledged.",
+      "finish_reason": "stop",
+      "model": "qwen2.5-0.5b-instruct-q4_k_m.gguf"
+    },
+    "llm_ms": 599.34
+  },
+  {
+    "event_id": "b9657783152d4e6ca416fff030c25551:0:invalid_run_command",
+    "evidence": [
+      "Source 127.0.0.2 sent Modbus function 6 to unit 1.",
+      "Register 0 was requested at 2, outside the allowed range 0 to 1.",
+      "Observed response classification: acknowledged."
+    ],
+    "template": "Source 127.0.0.2 sent Modbus function 6 to unit 1. Register 0 was requested at 2, outside the allowed range 0 to 1. Observed response classification: acknowledged.",
+    "template_ms": 0.0114,
+    "llm": {
+      "text": "The alert indicates that a function 6 request was sent to unit 1, but the register 0 was requested at 2, which is outside the allowed range. The response was acknowledged.",
+      "finish_reason": "stop",
+      "model": "qwen2.5-0.5b-instruct-q4_k_m.gguf"
+    },
+    "llm_ms": 492.51
+  },
+  {
+    "event_id": "b9657783152d4e6ca416fff030c25551:0:combined_violation",
+    "evidence": [
+      "Source 127.0.0.3 sent Modbus function 6 to unit 1.",
+      "The source is outside the approved source list.",
+      "Register 1 was requested at 200, outside the allowed range 0 to 100.",
+      "Observed response classification: acknowledged."
+    ],
+    "template": "Source 127.0.0.3 sent Modbus function 6 to unit 1. The source is outside the approved source list. Register 1 was requested at 200, outside the allowed range 0 to 100. Observed response classification: acknowledged.",
+    "template_ms": 0.0139,
+    "llm": {
+      "text": "The Modbus function 6 was acknowledged by the source 127.0.0.3, which is outside the approved source list, and the register 1 was requested at 200, which is outside the allowed range 0 to 100.",
+      "finish_reason": "stop",
+      "model": "qwen2.5-0.5b-instruct-q4_k_m.gguf"
+    },
+    "llm_ms": 682.8
+  },
+  {
+    "event_id": "b9657783152d4e6ca416fff030c25551:0:invalid_multiple",
+    "evidence": [
+      "Source 127.0.0.2 sent Modbus function 16 to unit 1.",
+      "Register 1 was requested at 200, outside the allowed range 0 to 100.",
+      "Observed response classification: acknowledged."
+    ],
+    "template": "Source 127.0.0.2 sent Modbus function 16 to unit 1. Register 1 was requested at 200, outside the allowed range 0 to 100. Observed response classification: acknowledged.",
+    "template_ms": 0.0131,
+    "llm": {
+      "text": "The source 127.0.0.2 sent a function 16 command to unit 1, which was within the allowed range of 0 to 100. The response was acknowledged.",
+      "finish_reason": "stop",
+      "model": "qwen2.5-0.5b-instruct-q4_k_m.gguf"
+    },
+    "llm_ms": 582.42
+  },
+  {
+    "event_id": "b9657783152d4e6ca416fff030c25551:0:read_only_register_write",
+    "evidence": [
+      "Source 127.0.0.2 sent Modbus function 6 to unit 1.",
+      "Policy does not allow writing value 1 to register 2.",
+      "Observed response classification: server_exception."
+    ],
+    "template": "Source 127.0.0.2 sent Modbus function 6 to unit 1. Policy does not allow writing value 1 to register 2. Observed response classification: server_exception.",
+    "template_ms": 0.0116,
+    "llm": {
+      "text": "The Modbus function 6 to register 2 is not allowed by the policy, resulting in a server exception.",
+      "finish_reason": "stop",
+      "model": "qwen2.5-0.5b-instruct-q4_k_m.gguf"
+    },
+    "llm_ms": 336.4
+  }
+]

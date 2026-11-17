@@ -9,3 +9,10 @@ ai_received_pcaps/
 runtime/
 *.log
 
+
+# Local model and tool artifacts; never publish credentials
+*.gguf
+*.dll
+*.exe
+.env
+.env.*
