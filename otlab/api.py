@@ -22,11 +22,11 @@ class Evidence(BaseModel):
     evidence_kind: Literal['application_instrumented', 'packet_capture']
 
 
-def create_app(database=None, policy_path=None):
+def create_app(database=None, policy_path=None, store_factory=Store):
     root = Path(__file__).resolve().parents[1]
     policy_path = policy_path or root / 'config/conveyor-policy.json'
     policy = validate(json.loads(Path(policy_path).read_text()))
-    store = Store(database or os.environ.get('OTLAB_DB', str(root / 'runtime/findings.sqlite3')), policy)
+    store = store_factory(database or os.environ.get('OTLAB_DB', str(root / 'runtime/findings.sqlite3')), policy)
     app = FastAPI(title='OT Lab — Modbus policy evidence', version='0.3.0')
 
     @app.get('/health')
