@@ -1,0 +1,40 @@
+test_backlog_and_percentiles_use_commit_not_transport_ack (test_benchmark.BenchmarkTests.test_backlog_and_percentiles_use_commit_not_transport_ack) ... ok
+test_fault_is_after_result_ack_and_before_input_commit (test_benchmark.BenchmarkTests.test_fault_is_after_result_ack_and_before_input_commit) ... ok
+test_native_process_cpu_and_memory_are_available (test_benchmark.BenchmarkTests.test_native_process_cpu_and_memory_are_available) ... ok
+test_success_commits_input_only_after_result_ack (test_benchmark.BenchmarkTests.test_success_commits_input_only_after_result_ack) ... ok
+test_duplicate_and_reused_keys_are_ambiguous (test_capture.CaptureTests.test_duplicate_and_reused_keys_are_ambiguous) ... ok
+test_exception_invalid_and_orphan_responses (test_capture.CaptureTests.test_exception_invalid_and_orphan_responses) ... ok
+test_missing_response_does_not_shift_pairing (test_capture.CaptureTests.test_missing_response_does_not_shift_pairing) ... ok
+test_multiple_frames_and_out_of_order_responses (test_capture.CaptureTests.test_multiple_frames_and_out_of_order_responses) ... ok
+test_partial_and_malformed_tail_preserve_prior_frames (test_capture.CaptureTests.test_partial_and_malformed_tail_preserve_prior_frames) ... ok
+test_report_retains_missing_response_and_independent_label_failure (test_capture.CaptureTests.test_report_retains_missing_response_and_independent_label_failure) ... ok
+test_frozen_cases_through_real_pcap_reconstruction (test_coverage_evaluation.CoverageEvaluationTests.test_frozen_cases_through_real_pcap_reconstruction) ... ok
+test_unsupported_with_response_stays_unassessed (test_coverage_evaluation.CoverageEvaluationTests.test_unsupported_with_response_stays_unassessed) ... ok
+test_exception_does_not_erase_attempt (test_otlab.PolicyTests.test_exception_does_not_erase_attempt) ... ok
+test_read_is_not_write (test_otlab.PolicyTests.test_read_is_not_write) ... ok
+test_simulator_accepts_bad_speed_for_detection (test_otlab.PolicyTests.test_simulator_accepts_bad_speed_for_detection) ... ok
+test_source_and_bounds_independently (test_otlab.PolicyTests.test_source_and_bounds_independently) ... ok
+test_unknown_unit_is_unassessed (test_otlab.PolicyTests.test_unknown_unit_is_unassessed) ... ok
+test_every_split_and_coalesced_frames (test_otlab.ProtocolTests.test_every_split_and_coalesced_frames) ... ok
+test_fc16_count_and_range (test_otlab.ProtocolTests.test_fc16_count_and_range) ... ok
+test_invalid_envelopes (test_otlab.ProtocolTests.test_invalid_envelopes) ... ok
+test_response_correlation (test_otlab.ProtocolTests.test_response_correlation) ... ok
+test_truncated_stream (test_otlab.ProtocolTests.test_truncated_stream) ... ok
+test_unknown_function_is_not_clean (test_otlab.ProtocolTests.test_unknown_function_is_not_clean) ... ok
+test_speed_sequence_on_one_connection (test_persistent.PersistentConnectionTests.test_speed_sequence_on_one_connection) ... ok
+test_conflicting_evidence_is_not_overwritten (test_storage.StorageTests.test_conflicting_evidence_is_not_overwritten) ... ok
+test_malformed_evidence_not_persisted (test_storage.StorageTests.test_malformed_evidence_not_persisted) ... ok
+test_missing_response_is_not_success (test_storage.StorageTests.test_missing_response_is_not_success) ... ok
+test_persistence_and_retry (test_storage.StorageTests.test_persistence_and_retry) ... ok
+test_policy_change_requires_new_event_id (test_storage.StorageTests.test_policy_change_requires_new_event_id) ... ok
+test_delivered_retry_is_idempotent (test_streaming.MessageValidationTests.test_delivered_retry_is_idempotent) ... ok
+test_poison_messages_do_not_write_findings (test_streaming.MessageValidationTests.test_poison_messages_do_not_write_findings) ... ok
+test_missing_engine_observation_is_not_a_true_negative (test_suricata_baseline.SuricataComparisonTests.test_missing_engine_observation_is_not_a_true_negative) ... ok
+test_multiple_alert_records_count_as_one_flagged_transaction (test_suricata_baseline.SuricataComparisonTests.test_multiple_alert_records_count_as_one_flagged_transaction) ... ok
+test_repeated_wire_ids_keep_distinct_engine_transactions (test_suricata_baseline.SuricataComparisonTests.test_repeated_wire_ids_keep_distinct_engine_transactions) ... ok
+test_response_only_alert_is_not_attached_to_request (test_suricata_baseline.SuricataComparisonTests.test_response_only_alert_is_not_attached_to_request) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 3.957s
+
+OK

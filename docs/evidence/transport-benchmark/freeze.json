@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-11-05T21:38:03.651702+00:00",
+  "files": {
+    "docs\\evidence\\transport-benchmark\\plan.json": "65731cc3448597832d5ca27d01c9c7d57446f899aab5c49635930034e2aee109",
+    "docs\\evidence\\transport-benchmark\\replay-input.json": "c4363ec3c4eb9a5ed9eb1e014b349468629c1331b3594335e76c19b691761c84",
+    "config\\conveyor-policy.json": "78f124b4365dfa4c409cf63bc4fb9989db6163506c89b9571687f8aa39e73b00",
+    "benchmark_transports.py": "1d3239245a8fe3e27486fdc17d458e18ffdba951c532b7824d0d9164d5d8fb05",
+    "otlab\\benchmark_runtime.py": "64888d5f824404a369cd93eaa7b11f4700aece6d2328e9ca60d40f10f0c0b2c7",
+    "otlab\\api.py": "e75e39855a42d514a2b7adf948b5ee5fb89bd6184d61be273b7737d38baa64d7",
+    "otlab\\streaming.py": "887d23ef04b1fa648ea19a8c0576371e705b7b8059bb6a51ad55bc64d216a328",
+    "otlab\\storage.py": "aeb1c87f0e8b5745c4e45553561da33670b75fc6e22f9a209c260b48ee09a86c",
+    "otlab\\policy.py": "84e03c78220d79408354389bee6de6f1c6c7d22bcc9e482c9f8d113a24ddb64a",
+    "otlab\\protocol.py": "3da69d827f2264eb88f2e5d315378bd8e53e36faca127ae4cf006836a6ba5664",
+    "otlab\\broker.py": "0b61e5d030212ab1deb3d711e2a42d9cee581350738dd427c0150ee3739f5d8b"
+  },
+  "versions": {
+    "kafka-python": "3.0.12",
+    "fastapi": "0.142.2",
+    "uvicorn": "0.54.0"
+  },
+  "python": "3.13.14",
+  "sqlite": "3.50.4",
+  "implementation_preflight_amendment_utc": "2026-11-05T21:41:19.080394+00:00",
+  "amendment_reason": "Attempt runtime/transport-benchmark-cc4af99188 retained but excluded: sampler used the Windows venv launcher PID, not the service PID; result-topic reader used api_version_auto_timeout_ms unsupported by installed kafka-python 3.0.12. Backend telemetry now identifies its own PID, launcher is sampled separately, unsupported reader config removed, raw samples saved before optional result inspection. No benchmark plan, load, evidence, policy, detector, SQLite setting, or API/worker behavior changes.",
+  "excluded_attempts": [
+    "runtime/transport-benchmark-cc4af99188"
+  ]
+}

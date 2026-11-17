@@ -1,0 +1,7 @@
+[
+  {
+    "path": "runtime/transport-benchmark-cc4af99188",
+    "completed_summary_runs": 1,
+    "reason": "Attempt runtime/transport-benchmark-cc4af99188 retained but excluded: sampler used the Windows venv launcher PID, not the service PID; result-topic reader used api_version_auto_timeout_ms unsupported by installed kafka-python 3.0.12. Backend telemetry now identifies its own PID, launcher is sampled separately, unsupported reader config removed, raw samples saved before optional result inspection. No benchmark plan, load, evidence, policy, detector, SQLite setting, or API/worker behavior changes."
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "input_offset": 0,
+  "crash_exit_code": 86,
+  "input_committed_before": null,
+  "input_committed_after": 1,
+  "result_acknowledgements": [
+    {
+      "stage": "result_acknowledged",
+      "ns": 890216149918800,
+      "pid": 18540,
+      "event_id": "fault:publication-window",
+      "topic": "fault.d128f26323.results",
+      "partition": 0,
+      "offset": 0
+    }
+  ],
+  "result_records_before_recovery": 1,
+  "result_records_after_recovery": 2,
+  "unique_result_keys": 1,
+  "repeated_kafka_result_records": 1,
+  "unique_database_findings": 1,
+  "recovery_duplicate_ingestions": 1,
+  "same_result_payloads": true,
+  "recovery_exit_code": 0,
+  "fault": "Controlled worker exception after result future acknowledged, before input commit; finally closes consumer without auto-commit. Not broker crash or power loss.",
+  "passed": true
+}

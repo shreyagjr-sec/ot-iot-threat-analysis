@@ -1,5 +1,7 @@
 # Connected Kafka milestone
 
+The [frozen transport benchmark](TRANSPORT-BENCHMARK.md) now compares direct HTTP and Kafka ingestion with the same detector, policy, replayed evidence, SQLite settings and offered loads. It also verifies a later fault window: **after Kafka acknowledges result publication but before input-offset commit**, yielding two Kafka result records and one unique database finding after recovery. The earlier recovery test described below remains a separate, earlier fault point.
+
 ## What works
 
 ```text

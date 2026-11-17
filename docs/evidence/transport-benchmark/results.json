@@ -1,0 +1,2555 @@
+{
+  "created_utc": "2026-11-05T21:45:40.017649+00:00",
+  "cells": [
+    {
+      "rate": 10,
+      "transport": "http",
+      "repetitions": 5,
+      "pooled_events": 500,
+      "pooled_latency_median_ms": 59.1978,
+      "pooled_latency_p95_ms": 98.1095,
+      "run_median_latency_ms": 59.3254,
+      "median_run_p95_latency_ms": 91.8349,
+      "p95_run_median_latency_ms": 60.9588,
+      "median_throughput_per_s": 10.067421927344302,
+      "p95_run_throughput_per_s": 10.084973363467503,
+      "median_achieved_submission_rate_per_s": 9.999445889291428,
+      "maximum_backlog": 2,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "duplicate_findings": 0,
+      "median_cpu_s": 1.578125,
+      "median_cpu_one_core_percent": 15.832243757272924,
+      "median_backend_cpu_s": 1.125,
+      "median_broker_cpu_s": 0,
+      "median_cold_backend_ready_ms": 2456.1983,
+      "p95_cold_backend_ready_ms": 2486.4412,
+      "median_warmup_latency_ms": 74.9329,
+      "median_full_setup_ms": 2485.622,
+      "median_peak_sum_working_set_mib": 132.234375
+    },
+    {
+      "rate": 10,
+      "transport": "kafka",
+      "repetitions": 5,
+      "pooled_events": 500,
+      "pooled_latency_median_ms": 62.3646,
+      "pooled_latency_p95_ms": 122.0517,
+      "run_median_latency_ms": 63.195,
+      "median_run_p95_latency_ms": 107.6775,
+      "p95_run_median_latency_ms": 68.3431,
+      "median_throughput_per_s": 10.044799403547847,
+      "p95_run_throughput_per_s": 10.072183106003825,
+      "median_achieved_submission_rate_per_s": 9.999557999335302,
+      "maximum_backlog": 6,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "duplicate_findings": 0,
+      "median_cpu_s": 5.09375,
+      "median_cpu_one_core_percent": 50.702205261996546,
+      "median_backend_cpu_s": 1.65625,
+      "median_broker_cpu_s": 3.0625,
+      "median_cold_backend_ready_ms": 2507.6653,
+      "p95_cold_backend_ready_ms": 3579.5027,
+      "median_warmup_latency_ms": 64.4995,
+      "median_full_setup_ms": 2958.4741,
+      "median_peak_sum_working_set_mib": 527.23828125
+    },
+    {
+      "rate": 50,
+      "transport": "http",
+      "repetitions": 5,
+      "pooled_events": 500,
+      "pooled_latency_median_ms": 15.9244,
+      "pooled_latency_p95_ms": 109.8371,
+      "run_median_latency_ms": 17.5658,
+      "median_run_p95_latency_ms": 90.6562,
+      "p95_run_median_latency_ms": 31.0875,
+      "median_throughput_per_s": 49.53578038767494,
+      "p95_run_throughput_per_s": 50.16109486421116,
+      "median_achieved_submission_rate_per_s": 49.98792715819846,
+      "maximum_backlog": 8,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "duplicate_findings": 0,
+      "median_cpu_s": 1.015625,
+      "median_cpu_one_core_percent": 49.248732855864496,
+      "median_backend_cpu_s": 0.8125,
+      "median_broker_cpu_s": 0,
+      "median_cold_backend_ready_ms": 2040.6343,
+      "p95_cold_backend_ready_ms": 2257.4486,
+      "median_warmup_latency_ms": 53.4181,
+      "median_full_setup_ms": 2070.366,
+      "median_peak_sum_working_set_mib": 133.40625
+    },
+    {
+      "rate": 50,
+      "transport": "kafka",
+      "repetitions": 5,
+      "pooled_events": 500,
+      "pooled_latency_median_ms": 897.8361,
+      "pooled_latency_p95_ms": 2292.0225,
+      "run_median_latency_ms": 900.3632,
+      "median_run_p95_latency_ms": 1553.0662,
+      "p95_run_median_latency_ms": 1932.1922,
+      "median_throughput_per_s": 27.809457384648454,
+      "p95_run_throughput_per_s": 30.359660269329652,
+      "median_achieved_submission_rate_per_s": 49.99284950758558,
+      "maximum_backlog": 65,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "duplicate_findings": 0,
+      "median_cpu_s": 2.828125,
+      "median_cpu_one_core_percent": 61.553964804132335,
+      "median_backend_cpu_s": 1.328125,
+      "median_broker_cpu_s": 0.953125,
+      "median_cold_backend_ready_ms": 2218.619,
+      "p95_cold_backend_ready_ms": 2444.4593,
+      "median_warmup_latency_ms": 24.2013,
+      "median_full_setup_ms": 2602.8516,
+      "median_peak_sum_working_set_mib": 533.8828125
+    },
+    {
+      "rate": 200,
+      "transport": "http",
+      "repetitions": 5,
+      "pooled_events": 500,
+      "pooled_latency_median_ms": 295.9394,
+      "pooled_latency_p95_ms": 2091.1178,
+      "run_median_latency_ms": 355.0128,
+      "median_run_p95_latency_ms": 1808.6621,
+      "p95_run_median_latency_ms": 533.1875,
+      "median_throughput_per_s": 38.82889716418974,
+      "p95_run_throughput_per_s": 64.5282270340491,
+      "median_achieved_submission_rate_per_s": 199.85783849508258,
+      "maximum_backlog": 75,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "duplicate_findings": 0,
+      "median_cpu_s": 1.21875,
+      "median_cpu_one_core_percent": 44.841575293977506,
+      "median_backend_cpu_s": 0.796875,
+      "median_broker_cpu_s": 0,
+      "median_cold_backend_ready_ms": 1809.6054,
+      "p95_cold_backend_ready_ms": 2029.7244,
+      "median_warmup_latency_ms": 70.1637,
+      "median_full_setup_ms": 1931.4616,
+      "median_peak_sum_working_set_mib": 142.3359375
+    },
+    {
+      "rate": 200,
+      "transport": "kafka",
+      "repetitions": 5,
+      "pooled_events": 500,
+      "pooled_latency_median_ms": 2769.5706,
+      "pooled_latency_p95_ms": 5070.0111,
+      "run_median_latency_ms": 2866.9381,
+      "median_run_p95_latency_ms": 4909.1613,
+      "p95_run_median_latency_ms": 3188.7997,
+      "median_throughput_per_s": 17.96428764288031,
+      "p95_run_throughput_per_s": 21.518599870780807,
+      "median_achieved_submission_rate_per_s": 199.94878079716148,
+      "maximum_backlog": 94,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "duplicate_findings": 0,
+      "median_cpu_s": 2.765625,
+      "median_cpu_one_core_percent": 53.21943478686805,
+      "median_backend_cpu_s": 1.359375,
+      "median_broker_cpu_s": 0.90625,
+      "median_cold_backend_ready_ms": 2178.0214,
+      "p95_cold_backend_ready_ms": 2707.7391,
+      "median_warmup_latency_ms": 61.6025,
+      "median_full_setup_ms": 2602.3059,
+      "median_peak_sum_working_set_mib": 544.1015625
+    }
+  ],
+  "runs": [
+    {
+      "name": "00-10-0-http",
+      "transport": "http",
+      "rate": 10,
+      "pair": "load10:repeat0",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 53448,
+        "backend_launcher": 16024
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 0,
+      "kafka_unique_result_keys": 0,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 54.4514,
+      "latency_p95_ms": 84.3295,
+      "measured_window_s": 9.9330296,
+      "durable_throughput_per_s": 10.067421927344302,
+      "offered_window_s": 9.9007113,
+      "achieved_submission_rate_per_s": 9.999281566769854,
+      "committed_per_offered_window_s": 10.100284410878642,
+      "scheduler_lag_p95_ms": 1.0668,
+      "max_durable_backlog": 2,
+      "cold": {
+        "backend_to_ready_ms": 1406.8344,
+        "warmup_submit_to_saved_ms": 74.9329,
+        "full_pre_workload_setup_ms": 1493.7393
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 9.9447397,
+        "padding_before_ms": 0.7114,
+        "padding_after_ms": 10.9987,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.546875,
+            "cpu_one_core_percent": 5.499138403793515,
+            "peak_working_set_bytes": 63209472,
+            "peak_private_bytes": 45846528
+          },
+          "backend": {
+            "cpu_s": 1.0,
+            "cpu_one_core_percent": 10.055567366936714,
+            "peak_working_set_bytes": 68870144,
+            "peak_private_bytes": 52264960
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4308992,
+            "peak_private_bytes": 851968
+          }
+        },
+        "full_stack_cpu_s": 1.546875,
+        "full_stack_cpu_one_core_percent": 15.554705770730228,
+        "peak_sum_working_set_bytes": 136368128,
+        "peak_sum_private_bytes": 98873344
+      }
+    },
+    {
+      "name": "00-10-0-kafka",
+      "transport": "kafka",
+      "rate": 10,
+      "pair": "load10:repeat0",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 15408,
+        "backend_launcher": 14536,
+        "broker": 21432
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 100,
+      "kafka_unique_result_keys": 100,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 36.118,
+      "latency_p95_ms": 81.644,
+      "measured_window_s": 10.0016919,
+      "durable_throughput_per_s": 9.998308386204137,
+      "offered_window_s": 9.900349,
+      "achieved_submission_rate_per_s": 9.999647487174443,
+      "committed_per_offered_window_s": 10.10065402744893,
+      "scheduler_lag_p95_ms": 0.8363,
+      "max_durable_backlog": 2,
+      "cold": {
+        "topic_setup_ms": 177.1397,
+        "producer_to_metadata_ms": 205.9991,
+        "backend_to_ready_ms": 3579.5027,
+        "warmup_submit_to_saved_ms": 59.8589,
+        "full_pre_workload_setup_ms": 4087.7165
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 10.0464072,
+        "padding_before_ms": 0.5504,
+        "padding_after_ms": 44.1649,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.359375,
+            "cpu_one_core_percent": 3.577149450999756,
+            "peak_working_set_bytes": 64360448,
+            "peak_private_bytes": 46309376
+          },
+          "backend": {
+            "cpu_s": 1.34375,
+            "cpu_one_core_percent": 13.375428381999088,
+            "peak_working_set_bytes": 59252736,
+            "peak_private_bytes": 44224512
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4304896,
+            "peak_private_bytes": 847872
+          },
+          "broker": {
+            "cpu_s": 3.390625,
+            "cpu_one_core_percent": 33.7496274289977,
+            "peak_working_set_bytes": 426967040,
+            "peak_private_bytes": 504582144
+          }
+        },
+        "full_stack_cpu_s": 5.09375,
+        "full_stack_cpu_one_core_percent": 50.702205261996546,
+        "peak_sum_working_set_bytes": 552849408,
+        "peak_sum_private_bytes": 594526208
+      }
+    },
+    {
+      "name": "01-10-1-kafka",
+      "transport": "kafka",
+      "rate": 10,
+      "pair": "load10:repeat1",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 7164,
+        "backend_launcher": 53220,
+        "broker": 21432
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 100,
+      "kafka_unique_result_keys": 100,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 42.5796,
+      "latency_p95_ms": 78.549,
+      "measured_window_s": 9.9283342,
+      "durable_throughput_per_s": 10.072183106003825,
+      "offered_window_s": 9.9007372,
+      "achieved_submission_rate_per_s": 9.99925540898106,
+      "committed_per_offered_window_s": 10.100257988869759,
+      "scheduler_lag_p95_ms": 0.9848,
+      "max_durable_backlog": 2,
+      "cold": {
+        "topic_setup_ms": 192.2917,
+        "producer_to_metadata_ms": 121.5054,
+        "backend_to_ready_ms": 2403.0949,
+        "warmup_submit_to_saved_ms": 79.2129,
+        "full_pre_workload_setup_ms": 2880.5982
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 9.9835955,
+        "padding_before_ms": 0.9727,
+        "padding_after_ms": 54.2886,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.484375,
+            "cpu_one_core_percent": 4.851708986006094,
+            "peak_working_set_bytes": 65622016,
+            "peak_private_bytes": 48271360
+          },
+          "backend": {
+            "cpu_s": 1.578125,
+            "cpu_one_core_percent": 15.807180889890821,
+            "peak_working_set_bytes": 58687488,
+            "peak_private_bytes": 42897408
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4304896,
+            "peak_private_bytes": 843776
+          },
+          "broker": {
+            "cpu_s": 3.0625,
+            "cpu_one_core_percent": 30.675321330877235,
+            "peak_working_set_bytes": 418476032,
+            "peak_private_bytes": 490680320
+          }
+        },
+        "full_stack_cpu_s": 5.125,
+        "full_stack_cpu_one_core_percent": 51.33421120677415,
+        "peak_sum_working_set_bytes": 546811904,
+        "peak_sum_private_bytes": 582103040
+      }
+    },
+    {
+      "name": "01-10-1-http",
+      "transport": "http",
+      "rate": 10,
+      "pair": "load10:repeat1",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 55436,
+        "backend_launcher": 30204
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 0,
+      "kafka_unique_result_keys": 0,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 60.9588,
+      "latency_p95_ms": 91.8349,
+      "measured_window_s": 9.9163754,
+      "durable_throughput_per_s": 10.084329804617925,
+      "offered_window_s": 9.9001189,
+      "achieved_submission_rate_per_s": 9.999879900432306,
+      "committed_per_offered_window_s": 10.10088878831546,
+      "scheduler_lag_p95_ms": 1.4954,
+      "max_durable_backlog": 2,
+      "cold": {
+        "backend_to_ready_ms": 2277.8012,
+        "warmup_submit_to_saved_ms": 70.9448,
+        "full_pre_workload_setup_ms": 2375.0802
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 9.9201344,
+        "padding_before_ms": 0.787,
+        "padding_after_ms": 2.972,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.515625,
+            "cpu_one_core_percent": 5.197762239995458,
+            "peak_working_set_bytes": 65622016,
+            "peak_private_bytes": 48234496
+          },
+          "backend": {
+            "cpu_s": 1.21875,
+            "cpu_one_core_percent": 12.285619839989264,
+            "peak_working_set_bytes": 68780032,
+            "peak_private_bytes": 52105216
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4313088,
+            "peak_private_bytes": 851968
+          }
+        },
+        "full_stack_cpu_s": 1.734375,
+        "full_stack_cpu_one_core_percent": 17.48338207998472,
+        "peak_sum_working_set_bytes": 138715136,
+        "peak_sum_private_bytes": 101191680
+      }
+    },
+    {
+      "name": "02-10-2-http",
+      "transport": "http",
+      "rate": 10,
+      "pair": "load10:repeat2",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 58580,
+        "backend_launcher": 16764
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 0,
+      "kafka_unique_result_keys": 0,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 59.5975,
+      "latency_p95_ms": 86.4467,
+      "measured_window_s": 9.9364137,
+      "durable_throughput_per_s": 10.063993209139431,
+      "offered_window_s": 9.9003114,
+      "achieved_submission_rate_per_s": 9.999685464439027,
+      "committed_per_offered_window_s": 10.100692388322251,
+      "scheduler_lag_p95_ms": 1.48,
+      "max_durable_backlog": 1,
+      "cold": {
+        "backend_to_ready_ms": 2456.1983,
+        "warmup_submit_to_saved_ms": 7.2279,
+        "full_pre_workload_setup_ms": 2485.622
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 9.9677912,
+        "padding_before_ms": 1.0461,
+        "padding_after_ms": 30.3314,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.34375,
+            "cpu_one_core_percent": 3.448607551089152,
+            "peak_working_set_bytes": 65593344,
+            "peak_private_bytes": 48181248
+          },
+          "backend": {
+            "cpu_s": 1.234375,
+            "cpu_one_core_percent": 12.383636206183771,
+            "peak_working_set_bytes": 68829184,
+            "peak_private_bytes": 51941376
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4308992,
+            "peak_private_bytes": 839680
+          }
+        },
+        "full_stack_cpu_s": 1.578125,
+        "full_stack_cpu_one_core_percent": 15.832243757272924,
+        "peak_sum_working_set_bytes": 138682368,
+        "peak_sum_private_bytes": 100896768
+      }
+    },
+    {
+      "name": "02-10-2-kafka",
+      "transport": "kafka",
+      "rate": 10,
+      "pair": "load10:repeat2",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 50012,
+        "backend_launcher": 32800,
+        "broker": 21432
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 100,
+      "kafka_unique_result_keys": 100,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 68.3431,
+      "latency_p95_ms": 163.4452,
+      "measured_window_s": 9.9431749,
+      "durable_throughput_per_s": 10.057149854620379,
+      "offered_window_s": 9.9001893,
+      "achieved_submission_rate_per_s": 9.999808791534926,
+      "committed_per_offered_window_s": 10.100816961146391,
+      "scheduler_lag_p95_ms": 1.9389,
+      "max_durable_backlog": 3,
+      "cold": {
+        "topic_setup_ms": 158.8136,
+        "producer_to_metadata_ms": 136.7085,
+        "backend_to_ready_ms": 2567.5687,
+        "warmup_submit_to_saved_ms": 64.4995,
+        "full_pre_workload_setup_ms": 3014.0481
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 9.9454512,
+        "padding_before_ms": 0.9112,
+        "padding_after_ms": 1.3651,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.375,
+            "cpu_one_core_percent": 3.770567995949746,
+            "peak_working_set_bytes": 65585152,
+            "peak_private_bytes": 48156672
+          },
+          "backend": {
+            "cpu_s": 1.65625,
+            "cpu_one_core_percent": 16.653341982111378,
+            "peak_working_set_bytes": 57831424,
+            "peak_private_bytes": 41365504
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4304896,
+            "peak_private_bytes": 843776
+          },
+          "broker": {
+            "cpu_s": 3.109375,
+            "cpu_one_core_percent": 31.264292966416647,
+            "peak_working_set_bytes": 441315328,
+            "peak_private_bytes": 509149184
+          }
+        },
+        "full_stack_cpu_s": 5.140625,
+        "full_stack_cpu_one_core_percent": 51.688202944477766,
+        "peak_sum_working_set_bytes": 569036800,
+        "peak_sum_private_bytes": 599515136
+      }
+    },
+    {
+      "name": "03-10-3-kafka",
+      "transport": "kafka",
+      "rate": 10,
+      "pair": "load10:repeat3",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 57948,
+        "backend_launcher": 36848,
+        "broker": 21432
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 100,
+      "kafka_unique_result_keys": 100,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 67.1584,
+      "latency_p95_ms": 343.0256,
+      "measured_window_s": 9.9554004,
+      "durable_throughput_per_s": 10.044799403547847,
+      "offered_window_s": 9.9004376,
+      "achieved_submission_rate_per_s": 9.999557999335302,
+      "committed_per_offered_window_s": 10.100563635692223,
+      "scheduler_lag_p95_ms": 1.9708,
+      "max_durable_backlog": 6,
+      "cold": {
+        "topic_setup_ms": 170.5113,
+        "producer_to_metadata_ms": 120.4957,
+        "backend_to_ready_ms": 2507.6653,
+        "warmup_submit_to_saved_ms": 83.8209,
+        "full_pre_workload_setup_ms": 2958.4741
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 10.003808,
+        "padding_before_ms": 0.9136,
+        "padding_after_ms": 47.494,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.625,
+            "cpu_one_core_percent": 6.247620905959011,
+            "peak_working_set_bytes": 65654784,
+            "peak_private_bytes": 48152576
+          },
+          "backend": {
+            "cpu_s": 1.796875,
+            "cpu_one_core_percent": 17.961910104632157,
+            "peak_working_set_bytes": 58310656,
+            "peak_private_bytes": 42672128
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4304896,
+            "peak_private_bytes": 847872
+          },
+          "broker": {
+            "cpu_s": 1.859375,
+            "cpu_one_core_percent": 18.586672195228058,
+            "peak_working_set_bytes": 432975872,
+            "peak_private_bytes": 501518336
+          }
+        },
+        "full_stack_cpu_s": 4.28125,
+        "full_stack_cpu_one_core_percent": 42.796203205819225,
+        "peak_sum_working_set_bytes": 561246208,
+        "peak_sum_private_bytes": 593190912
+      }
+    },
+    {
+      "name": "03-10-3-http",
+      "transport": "http",
+      "rate": 10,
+      "pair": "load10:repeat3",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 36652,
+        "backend_launcher": 51232
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 0,
+      "kafka_unique_result_keys": 0,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 59.3254,
+      "latency_p95_ms": 115.9511,
+      "measured_window_s": 9.9948102,
+      "durable_throughput_per_s": 10.005192494800951,
+      "offered_window_s": 9.9006024,
+      "achieved_submission_rate_per_s": 9.999391552174643,
+      "committed_per_offered_window_s": 10.100395507247114,
+      "scheduler_lag_p95_ms": 1.8295,
+      "max_durable_backlog": 2,
+      "cold": {
+        "backend_to_ready_ms": 2486.4412,
+        "warmup_submit_to_saved_ms": 81.5881,
+        "full_pre_workload_setup_ms": 2583.3917
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 10.0289146,
+        "padding_before_ms": 0.785,
+        "padding_after_ms": 33.3194,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.5,
+            "cpu_one_core_percent": 4.985584382182296,
+            "peak_working_set_bytes": 65626112,
+            "peak_private_bytes": 48115712
+          },
+          "backend": {
+            "cpu_s": 1.125,
+            "cpu_one_core_percent": 11.217564859910164,
+            "peak_working_set_bytes": 68702208,
+            "peak_private_bytes": 51982336
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4304896,
+            "peak_private_bytes": 839680
+          }
+        },
+        "full_stack_cpu_s": 1.625,
+        "full_stack_cpu_one_core_percent": 16.20314924209246,
+        "peak_sum_working_set_bytes": 138633216,
+        "peak_sum_private_bytes": 100937728
+      }
+    },
+    {
+      "name": "04-10-4-http",
+      "transport": "http",
+      "rate": 10,
+      "pair": "load10:repeat4",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 25276,
+        "backend_launcher": 13264
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 0,
+      "kafka_unique_result_keys": 0,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 58.01,
+      "latency_p95_ms": 103.9736,
+      "measured_window_s": 9.9157426,
+      "durable_throughput_per_s": 10.084973363467503,
+      "offered_window_s": 9.9005486,
+      "achieved_submission_rate_per_s": 9.999445889291428,
+      "committed_per_offered_window_s": 10.100450393223664,
+      "scheduler_lag_p95_ms": 1.3415,
+      "max_durable_backlog": 2,
+      "cold": {
+        "backend_to_ready_ms": 2474.169,
+        "warmup_submit_to_saved_ms": 96.1423,
+        "full_pre_workload_setup_ms": 2588.558
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 9.9271953,
+        "padding_before_ms": 0.8491,
+        "padding_after_ms": 10.6036,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.3125,
+            "cpu_one_core_percent": 3.147918324927082,
+            "peak_working_set_bytes": 65671168,
+            "peak_private_bytes": 48115712
+          },
+          "backend": {
+            "cpu_s": 0.984375,
+            "cpu_one_core_percent": 9.915942723520308,
+            "peak_working_set_bytes": 68685824,
+            "peak_private_bytes": 51937280
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4308992,
+            "peak_private_bytes": 843776
+          }
+        },
+        "full_stack_cpu_s": 1.296875,
+        "full_stack_cpu_one_core_percent": 13.06386104844739,
+        "peak_sum_working_set_bytes": 138657792,
+        "peak_sum_private_bytes": 100896768
+      }
+    },
+    {
+      "name": "04-10-4-kafka",
+      "transport": "kafka",
+      "rate": 10,
+      "pair": "load10:repeat4",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 58264,
+        "backend_launcher": 52792,
+        "broker": 21432
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 100,
+      "kafka_unique_result_keys": 100,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 63.195,
+      "latency_p95_ms": 107.6775,
+      "measured_window_s": 9.9844666,
+      "durable_throughput_per_s": 10.015557566189866,
+      "offered_window_s": 9.9009095,
+      "achieved_submission_rate_per_s": 9.999081397522117,
+      "committed_per_offered_window_s": 10.10008221971931,
+      "scheduler_lag_p95_ms": 1.0472,
+      "max_durable_backlog": 2,
+      "cold": {
+        "topic_setup_ms": 138.0784,
+        "producer_to_metadata_ms": 118.9772,
+        "backend_to_ready_ms": 2277.8093,
+        "warmup_submit_to_saved_ms": 21.0885,
+        "full_pre_workload_setup_ms": 2612.2413
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 10.0088168,
+        "padding_before_ms": 0.9601,
+        "padding_after_ms": 23.3901,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.515625,
+            "cpu_one_core_percent": 5.151707842229663,
+            "peak_working_set_bytes": 65712128,
+            "peak_private_bytes": 48119808
+          },
+          "backend": {
+            "cpu_s": 2.046875,
+            "cpu_one_core_percent": 20.450719010063207,
+            "peak_working_set_bytes": 58314752,
+            "peak_private_bytes": 42315776
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4304896,
+            "peak_private_bytes": 843776
+          },
+          "broker": {
+            "cpu_s": 1.453125,
+            "cpu_one_core_percent": 14.518449373556322,
+            "peak_working_set_bytes": 422477824,
+            "peak_private_bytes": 490954752
+          }
+        },
+        "full_stack_cpu_s": 4.015625,
+        "full_stack_cpu_one_core_percent": 40.120876225849194,
+        "peak_sum_working_set_bytes": 550809600,
+        "peak_sum_private_bytes": 582234112
+      }
+    },
+    {
+      "name": "05-50-0-kafka",
+      "transport": "kafka",
+      "rate": 50,
+      "pair": "load50:repeat0",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 26140,
+        "backend_launcher": 28140,
+        "broker": 21432
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 100,
+      "kafka_unique_result_keys": 100,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 1932.1922,
+      "latency_p95_ms": 2587.1902,
+      "measured_window_s": 4.6382769,
+      "durable_throughput_per_s": 21.559730511130113,
+      "offered_window_s": 1.9802832,
+      "achieved_submission_rate_per_s": 49.99284950758558,
+      "committed_per_offered_window_s": 50.49782778543998,
+      "scheduler_lag_p95_ms": 1.4137,
+      "max_durable_backlog": 65,
+      "cold": {
+        "topic_setup_ms": 171.3535,
+        "producer_to_metadata_ms": 151.3993,
+        "backend_to_ready_ms": 2444.4593,
+        "warmup_submit_to_saved_ms": 19.8574,
+        "full_pre_workload_setup_ms": 2867.514
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 4.6711291,
+        "padding_before_ms": 0.8874,
+        "padding_after_ms": 31.9648,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.625,
+            "cpu_one_core_percent": 13.3800626490927,
+            "peak_working_set_bytes": 65765376,
+            "peak_private_bytes": 48111616
+          },
+          "backend": {
+            "cpu_s": 1.15625,
+            "cpu_one_core_percent": 24.753115900821495,
+            "peak_working_set_bytes": 58376192,
+            "peak_private_bytes": 42426368
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4304896,
+            "peak_private_bytes": 839680
+          },
+          "broker": {
+            "cpu_s": 1.046875,
+            "cpu_one_core_percent": 22.411604937230273,
+            "peak_working_set_bytes": 432758784,
+            "peak_private_bytes": 501235712
+          }
+        },
+        "full_stack_cpu_s": 2.828125,
+        "full_stack_cpu_one_core_percent": 60.54478348714447,
+        "peak_sum_working_set_bytes": 561176576,
+        "peak_sum_private_bytes": 592400384
+      }
+    },
+    {
+      "name": "05-50-0-http",
+      "transport": "http",
+      "rate": 50,
+      "pair": "load50:repeat0",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 10380,
+        "backend_launcher": 12088
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 0,
+      "kafka_unique_result_keys": 0,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 24.1467,
+      "latency_p95_ms": 173.5109,
+      "measured_window_s": 2.0187428,
+      "durable_throughput_per_s": 49.53578038767494,
+      "offered_window_s": 1.9821842,
+      "achieved_submission_rate_per_s": 49.94490421223214,
+      "committed_per_offered_window_s": 50.44939819417388,
+      "scheduler_lag_p95_ms": 1.4633,
+      "max_durable_backlog": 8,
+      "cold": {
+        "backend_to_ready_ms": 1824.9671,
+        "warmup_submit_to_saved_ms": 53.4181,
+        "full_pre_workload_setup_ms": 1895.4723
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 2.0443718,
+        "padding_before_ms": 0.8039,
+        "padding_after_ms": 24.8251,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.390625,
+            "cpu_one_core_percent": 19.107336542208223,
+            "peak_working_set_bytes": 66387968,
+            "peak_private_bytes": 48398336
+          },
+          "backend": {
+            "cpu_s": 0.875,
+            "cpu_one_core_percent": 42.80043385454642,
+            "peak_working_set_bytes": 68972544,
+            "peak_private_bytes": 52490240
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4308992,
+            "peak_private_bytes": 851968
+          }
+        },
+        "full_stack_cpu_s": 1.265625,
+        "full_stack_cpu_one_core_percent": 61.90777039675465,
+        "peak_sum_working_set_bytes": 139669504,
+        "peak_sum_private_bytes": 101740544
+      }
+    },
+    {
+      "name": "06-50-1-http",
+      "transport": "http",
+      "rate": 50,
+      "pair": "load50:repeat1",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 45664,
+        "backend_launcher": 17232
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 0,
+      "kafka_unique_result_keys": 0,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 9.5382,
+      "latency_p95_ms": 23.6213,
+      "measured_window_s": 2.0568151,
+      "durable_throughput_per_s": 48.61885737808906,
+      "offered_window_s": 1.9807736,
+      "achieved_submission_rate_per_s": 49.980472276084456,
+      "committed_per_offered_window_s": 50.48532553139844,
+      "scheduler_lag_p95_ms": 0.887,
+      "max_durable_backlog": 2,
+      "cold": {
+        "backend_to_ready_ms": 2257.4486,
+        "warmup_submit_to_saved_ms": 55.0179,
+        "full_pre_workload_setup_ms": 2326.7057
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 2.0765601,
+        "padding_before_ms": 0.4858,
+        "padding_after_ms": 19.2592,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.203125,
+            "cpu_one_core_percent": 9.781802125544067,
+            "peak_working_set_bytes": 66203648,
+            "peak_private_bytes": 48058368
+          },
+          "backend": {
+            "cpu_s": 0.640625,
+            "cpu_one_core_percent": 30.850299011331288,
+            "peak_working_set_bytes": 68378624,
+            "peak_private_bytes": 51634176
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4308992,
+            "peak_private_bytes": 843776
+          }
+        },
+        "full_stack_cpu_s": 0.84375,
+        "full_stack_cpu_one_core_percent": 40.632101136875356,
+        "peak_sum_working_set_bytes": 138891264,
+        "peak_sum_private_bytes": 100536320
+      }
+    },
+    {
+      "name": "06-50-1-kafka",
+      "transport": "kafka",
+      "rate": 50,
+      "pair": "load50:repeat1",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 55056,
+        "backend_launcher": 48076,
+        "broker": 21432
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 100,
+      "kafka_unique_result_keys": 100,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 665.6787,
+      "latency_p95_ms": 1253.4382,
+      "measured_window_s": 3.2938445,
+      "durable_throughput_per_s": 30.359660269329652,
+      "offered_window_s": 1.9805238,
+      "achieved_submission_rate_per_s": 49.986776225562146,
+      "committed_per_offered_window_s": 50.49169315713348,
+      "scheduler_lag_p95_ms": 0.711,
+      "max_durable_backlog": 40,
+      "cold": {
+        "topic_setup_ms": 146.8875,
+        "producer_to_metadata_ms": 126.4465,
+        "backend_to_ready_ms": 1523.9885,
+        "warmup_submit_to_saved_ms": 25.036,
+        "full_pre_workload_setup_ms": 1884.966
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 3.2999499,
+        "padding_before_ms": 0.3894,
+        "padding_after_ms": 5.716,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.328125,
+            "cpu_one_core_percent": 9.943332776052145,
+            "peak_working_set_bytes": 66371584,
+            "peak_private_bytes": 48099328
+          },
+          "backend": {
+            "cpu_s": 0.9375,
+            "cpu_one_core_percent": 28.409522217291844,
+            "peak_working_set_bytes": 58073088,
+            "peak_private_bytes": 41930752
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4304896,
+            "peak_private_bytes": 847872
+          },
+          "broker": {
+            "cpu_s": 0.765625,
+            "cpu_one_core_percent": 23.20110981078834,
+            "peak_working_set_bytes": 428535808,
+            "peak_private_bytes": 495943680
+          }
+        },
+        "full_stack_cpu_s": 2.03125,
+        "full_stack_cpu_one_core_percent": 61.553964804132335,
+        "peak_sum_working_set_bytes": 557281280,
+        "peak_sum_private_bytes": 586543104
+      }
+    },
+    {
+      "name": "07-50-2-kafka",
+      "transport": "kafka",
+      "rate": 50,
+      "pair": "load50:repeat2",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 33660,
+        "backend_launcher": 56576,
+        "broker": 21432
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 100,
+      "kafka_unique_result_keys": 100,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 811.5268,
+      "latency_p95_ms": 1922.646,
+      "measured_window_s": 4.0609866,
+      "durable_throughput_per_s": 24.624557983028065,
+      "offered_window_s": 1.9801471,
+      "achieved_submission_rate_per_s": 49.99628562948682,
+      "committed_per_offered_window_s": 50.50129861564325,
+      "scheduler_lag_p95_ms": 0.9457,
+      "max_durable_backlog": 45,
+      "cold": {
+        "topic_setup_ms": 141.9504,
+        "producer_to_metadata_ms": 122.1232,
+        "backend_to_ready_ms": 1748.4518,
+        "warmup_submit_to_saved_ms": 22.4665,
+        "full_pre_workload_setup_ms": 2116.0031
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 4.0945806,
+        "padding_before_ms": 0.8554,
+        "padding_after_ms": 32.7386,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.46875,
+            "cpu_one_core_percent": 11.448058929405372,
+            "peak_working_set_bytes": 66412544,
+            "peak_private_bytes": 48148480
+          },
+          "backend": {
+            "cpu_s": 1.328125,
+            "cpu_one_core_percent": 32.43616696664856,
+            "peak_working_set_bytes": 58527744,
+            "peak_private_bytes": 42569728
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4304896,
+            "peak_private_bytes": 847872
+          },
+          "broker": {
+            "cpu_s": 0.640625,
+            "cpu_one_core_percent": 15.645680536854009,
+            "peak_working_set_bytes": 428630016,
+            "peak_private_bytes": 496832512
+          }
+        },
+        "full_stack_cpu_s": 2.4375,
+        "full_stack_cpu_one_core_percent": 59.52990643290793,
+        "peak_sum_working_set_bytes": 557690880,
+        "peak_sum_private_bytes": 588083200
+      }
+    },
+    {
+      "name": "07-50-2-http",
+      "transport": "http",
+      "rate": 50,
+      "pair": "load50:repeat2",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 1508,
+        "backend_launcher": 45748
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 0,
+      "kafka_unique_result_keys": 0,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 31.0875,
+      "latency_p95_ms": 135.1927,
+      "measured_window_s": 2.0358907,
+      "durable_throughput_per_s": 49.11855042119894,
+      "offered_window_s": 1.9800835,
+      "achieved_submission_rate_per_s": 49.997891503060345,
+      "committed_per_offered_window_s": 50.502920710161966,
+      "scheduler_lag_p95_ms": 0.9951,
+      "max_durable_backlog": 5,
+      "cold": {
+        "backend_to_ready_ms": 2040.6343,
+        "warmup_submit_to_saved_ms": 13.9463,
+        "full_pre_workload_setup_ms": 2070.366
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 2.0622358,
+        "padding_before_ms": 0.9198,
+        "padding_after_ms": 25.4253,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.203125,
+            "cpu_one_core_percent": 9.8497465711729,
+            "peak_working_set_bytes": 66461696,
+            "peak_private_bytes": 48218112
+          },
+          "backend": {
+            "cpu_s": 0.8125,
+            "cpu_one_core_percent": 39.3989862846916,
+            "peak_working_set_bytes": 69181440,
+            "peak_private_bytes": 52436992
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4308992,
+            "peak_private_bytes": 847872
+          }
+        },
+        "full_stack_cpu_s": 1.015625,
+        "full_stack_cpu_one_core_percent": 49.248732855864496,
+        "peak_sum_working_set_bytes": 139952128,
+        "peak_sum_private_bytes": 101502976
+      }
+    },
+    {
+      "name": "08-50-3-http",
+      "transport": "http",
+      "rate": 50,
+      "pair": "load50:repeat3",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 42484,
+        "backend_launcher": 41836
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 0,
+      "kafka_unique_result_keys": 0,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 17.5658,
+      "latency_p95_ms": 90.6562,
+      "measured_window_s": 2.0146287,
+      "durable_throughput_per_s": 49.63693806208559,
+      "offered_window_s": 1.9803825,
+      "achieved_submission_rate_per_s": 49.99034277469126,
+      "committed_per_offered_window_s": 50.49529573201137,
+      "scheduler_lag_p95_ms": 1.3745,
+      "max_durable_backlog": 5,
+      "cold": {
+        "backend_to_ready_ms": 2239.9358,
+        "warmup_submit_to_saved_ms": 79.765,
+        "full_pre_workload_setup_ms": 2330.7961
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 2.0445331,
+        "padding_before_ms": 0.9729,
+        "padding_after_ms": 28.9315,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.359375,
+            "cpu_one_core_percent": 17.577362772948014,
+            "peak_working_set_bytes": 66490368,
+            "peak_private_bytes": 48209920
+          },
+          "backend": {
+            "cpu_s": 1.109375,
+            "cpu_one_core_percent": 54.26055464692647,
+            "peak_working_set_bytes": 69087232,
+            "peak_private_bytes": 52350976
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4308992,
+            "peak_private_bytes": 843776
+          }
+        },
+        "full_stack_cpu_s": 1.46875,
+        "full_stack_cpu_one_core_percent": 71.83791741987449,
+        "peak_sum_working_set_bytes": 139886592,
+        "peak_sum_private_bytes": 101404672
+      }
+    },
+    {
+      "name": "08-50-3-kafka",
+      "transport": "kafka",
+      "rate": 50,
+      "pair": "load50:repeat3",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 7440,
+        "backend_launcher": 39396,
+        "broker": 21432
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 100,
+      "kafka_unique_result_keys": 100,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 925.9558,
+      "latency_p95_ms": 1553.0662,
+      "measured_window_s": 3.595899,
+      "durable_throughput_per_s": 27.809457384648454,
+      "offered_window_s": 1.9802237,
+      "achieved_submission_rate_per_s": 49.99435164825065,
+      "committed_per_offered_window_s": 50.49934509924308,
+      "scheduler_lag_p95_ms": 1.3454,
+      "max_durable_backlog": 49,
+      "cold": {
+        "topic_setup_ms": 155.8542,
+        "producer_to_metadata_ms": 121.6706,
+        "backend_to_ready_ms": 2218.619,
+        "warmup_submit_to_saved_ms": 24.2013,
+        "full_pre_workload_setup_ms": 2602.8516
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 3.6113815,
+        "padding_before_ms": 0.8992,
+        "padding_after_ms": 14.5833,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.65625,
+            "cpu_one_core_percent": 18.171716280874787,
+            "peak_working_set_bytes": 66478080,
+            "peak_private_bytes": 48148480
+          },
+          "backend": {
+            "cpu_s": 1.8125,
+            "cpu_one_core_percent": 50.18854972813036,
+            "peak_working_set_bytes": 57823232,
+            "peak_private_bytes": 41799680
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4304896,
+            "peak_private_bytes": 843776
+          },
+          "broker": {
+            "cpu_s": 0.953125,
+            "cpu_one_core_percent": 26.392254598413377,
+            "peak_working_set_bytes": 431423488,
+            "peak_private_bytes": 498569216
+          }
+        },
+        "full_stack_cpu_s": 3.421875,
+        "full_stack_cpu_one_core_percent": 94.75252060741852,
+        "peak_sum_working_set_bytes": 559816704,
+        "peak_sum_private_bytes": 589262848
+      }
+    },
+    {
+      "name": "09-50-4-kafka",
+      "transport": "kafka",
+      "rate": 50,
+      "pair": "load50:repeat4",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 56532,
+        "backend_launcher": 11268,
+        "broker": 21432
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 100,
+      "kafka_unique_result_keys": 100,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 900.3632,
+      "latency_p95_ms": 1456.0407,
+      "measured_window_s": 3.4973993,
+      "durable_throughput_per_s": 28.592674562495624,
+      "offered_window_s": 1.9803571,
+      "achieved_submission_rate_per_s": 49.99098394930894,
+      "committed_per_offered_window_s": 50.49594338314034,
+      "scheduler_lag_p95_ms": 0.9794,
+      "max_durable_backlog": 48,
+      "cold": {
+        "topic_setup_ms": 161.8048,
+        "producer_to_metadata_ms": 121.4539,
+        "backend_to_ready_ms": 2328.4009,
+        "warmup_submit_to_saved_ms": 73.4535,
+        "full_pre_workload_setup_ms": 2786.0299
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 3.5596297,
+        "padding_before_ms": 0.8844,
+        "padding_after_ms": 61.346,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.359375,
+            "cpu_one_core_percent": 10.09585350970636,
+            "peak_working_set_bytes": 66527232,
+            "peak_private_bytes": 48148480
+          },
+          "backend": {
+            "cpu_s": 1.609375,
+            "cpu_one_core_percent": 45.21186571738066,
+            "peak_working_set_bytes": 58155008,
+            "peak_private_bytes": 42541056
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4304896,
+            "peak_private_bytes": 843776
+          },
+          "broker": {
+            "cpu_s": 1.03125,
+            "cpu_one_core_percent": 28.970710071331297,
+            "peak_working_set_bytes": 433135616,
+            "peak_private_bytes": 498536448
+          }
+        },
+        "full_stack_cpu_s": 3.0,
+        "full_stack_cpu_one_core_percent": 84.27842929841832,
+        "peak_sum_working_set_bytes": 562081792,
+        "peak_sum_private_bytes": 589971456
+      }
+    },
+    {
+      "name": "09-50-4-http",
+      "transport": "http",
+      "rate": 50,
+      "pair": "load50:repeat4",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 59072,
+        "backend_launcher": 58996
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 0,
+      "kafka_unique_result_keys": 0,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 15.8554,
+      "latency_p95_ms": 74.6805,
+      "measured_window_s": 1.9935769,
+      "durable_throughput_per_s": 50.16109486421116,
+      "offered_window_s": 1.9804782,
+      "achieved_submission_rate_per_s": 49.98792715819846,
+      "committed_per_offered_window_s": 50.49285571535198,
+      "scheduler_lag_p95_ms": 0.9477,
+      "max_durable_backlog": 5,
+      "cold": {
+        "backend_to_ready_ms": 1821.2036,
+        "warmup_submit_to_saved_ms": 52.5164,
+        "full_pre_workload_setup_ms": 1889.5879
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 2.0190603,
+        "padding_before_ms": 0.7814,
+        "padding_after_ms": 24.702,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.265625,
+            "cpu_one_core_percent": 13.15587256111172,
+            "peak_working_set_bytes": 66744320,
+            "peak_private_bytes": 49332224
+          },
+          "backend": {
+            "cpu_s": 0.625,
+            "cpu_one_core_percent": 30.954994261439346,
+            "peak_working_set_bytes": 69505024,
+            "peak_private_bytes": 52871168
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4308992,
+            "peak_private_bytes": 843776
+          }
+        },
+        "full_stack_cpu_s": 0.890625,
+        "full_stack_cpu_one_core_percent": 44.11086682255107,
+        "peak_sum_working_set_bytes": 140558336,
+        "peak_sum_private_bytes": 103047168
+      }
+    },
+    {
+      "name": "10-200-0-http",
+      "transport": "http",
+      "rate": 200,
+      "pair": "load200:repeat0",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 960,
+        "backend_launcher": 58944
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 0,
+      "kafka_unique_result_keys": 0,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 355.0128,
+      "latency_p95_ms": 1808.6621,
+      "measured_window_s": 2.5754015,
+      "durable_throughput_per_s": 38.82889716418974,
+      "offered_window_s": 0.4972518,
+      "achieved_submission_rate_per_s": 199.09430192107902,
+      "committed_per_offered_window_s": 201.10535547583737,
+      "scheduler_lag_p95_ms": 1.0347,
+      "max_durable_backlog": 71,
+      "cold": {
+        "backend_to_ready_ms": 1801.7639,
+        "warmup_submit_to_saved_ms": 85.5464,
+        "full_pre_workload_setup_ms": 1913.3126
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 2.6079174,
+        "padding_before_ms": 0.8345,
+        "padding_after_ms": 31.6814,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.421875,
+            "cpu_one_core_percent": 16.176700995207902,
+            "peak_working_set_bytes": 67588096,
+            "peak_private_bytes": 50819072
+          },
+          "backend": {
+            "cpu_s": 0.796875,
+            "cpu_one_core_percent": 30.555990768726037,
+            "peak_working_set_bytes": 76992512,
+            "peak_private_bytes": 61657088
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4308992,
+            "peak_private_bytes": 851968
+          }
+        },
+        "full_stack_cpu_s": 1.21875,
+        "full_stack_cpu_one_core_percent": 46.732691763933936,
+        "peak_sum_working_set_bytes": 148885504,
+        "peak_sum_private_bytes": 113328128
+      }
+    },
+    {
+      "name": "10-200-0-kafka",
+      "transport": "kafka",
+      "rate": 200,
+      "pair": "load200:repeat0",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 1736,
+        "backend_launcher": 44144,
+        "broker": 21432
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 100,
+      "kafka_unique_result_keys": 100,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 2866.9381,
+      "latency_p95_ms": 5236.5346,
+      "measured_window_s": 6.0445806,
+      "durable_throughput_per_s": 16.543744987038473,
+      "offered_window_s": 0.4951171,
+      "achieved_submission_rate_per_s": 199.95269805870169,
+      "committed_per_offered_window_s": 201.97242228151686,
+      "scheduler_lag_p95_ms": 1.2132,
+      "max_durable_backlog": 92,
+      "cold": {
+        "topic_setup_ms": 188.0549,
+        "producer_to_metadata_ms": 141.4274,
+        "backend_to_ready_ms": 2707.7391,
+        "warmup_submit_to_saved_ms": 84.6297,
+        "full_pre_workload_setup_ms": 3209.6064
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 6.0480725,
+        "padding_before_ms": 0.9328,
+        "padding_after_ms": 2.5591,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.671875,
+            "cpu_one_core_percent": 11.10891114483168,
+            "peak_working_set_bytes": 67108864,
+            "peak_private_bytes": 49901568
+          },
+          "backend": {
+            "cpu_s": 1.640625,
+            "cpu_one_core_percent": 27.126410935054103,
+            "peak_working_set_bytes": 58261504,
+            "peak_private_bytes": 42409984
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4304896,
+            "peak_private_bytes": 835584
+          },
+          "broker": {
+            "cpu_s": 0.90625,
+            "cpu_one_core_percent": 14.984112706982266,
+            "peak_working_set_bytes": 434458624,
+            "peak_private_bytes": 499290112
+          }
+        },
+        "full_stack_cpu_s": 3.21875,
+        "full_stack_cpu_one_core_percent": 53.21943478686805,
+        "peak_sum_working_set_bytes": 563920896,
+        "peak_sum_private_bytes": 591896576
+      }
+    },
+    {
+      "name": "11-200-1-kafka",
+      "transport": "kafka",
+      "rate": 200,
+      "pair": "load200:repeat1",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 30168,
+        "backend_launcher": 12832,
+        "broker": 21432
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 100,
+      "kafka_unique_result_keys": 100,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 2431.4335,
+      "latency_p95_ms": 4347.2481,
+      "measured_window_s": 5.0190862,
+      "durable_throughput_per_s": 19.92394551821007,
+      "offered_window_s": 0.4950945,
+      "achieved_submission_rate_per_s": 199.96182546968308,
+      "committed_per_offered_window_s": 201.98164188856876,
+      "scheduler_lag_p95_ms": 0.9912,
+      "max_durable_backlog": 92,
+      "cold": {
+        "topic_setup_ms": 159.9299,
+        "producer_to_metadata_ms": 123.8811,
+        "backend_to_ready_ms": 1972.7662,
+        "warmup_submit_to_saved_ms": 57.5786,
+        "full_pre_workload_setup_ms": 2373.6406
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 5.0368518,
+        "padding_before_ms": 1.0818,
+        "padding_after_ms": 16.6838,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.59375,
+            "cpu_one_core_percent": 11.788117331544278,
+            "peak_working_set_bytes": 67022848,
+            "peak_private_bytes": 49655808
+          },
+          "backend": {
+            "cpu_s": 1.359375,
+            "cpu_one_core_percent": 26.98858441695664,
+            "peak_working_set_bytes": 58212352,
+            "peak_private_bytes": 42852352
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4304896,
+            "peak_private_bytes": 843776
+          },
+          "broker": {
+            "cpu_s": 0.796875,
+            "cpu_one_core_percent": 15.820894313388376,
+            "peak_working_set_bytes": 441114624,
+            "peak_private_bytes": 506580992
+          }
+        },
+        "full_stack_cpu_s": 2.75,
+        "full_stack_cpu_one_core_percent": 54.5975960618893,
+        "peak_sum_working_set_bytes": 570531840,
+        "peak_sum_private_bytes": 599638016
+      }
+    },
+    {
+      "name": "11-200-1-http",
+      "transport": "http",
+      "rate": 200,
+      "pair": "load200:repeat1",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 52580,
+        "backend_launcher": 23236
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 0,
+      "kafka_unique_result_keys": 0,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 533.1875,
+      "latency_p95_ms": 2823.8882,
+      "measured_window_s": 3.3569145,
+      "durable_throughput_per_s": 29.789260346070776,
+      "offered_window_s": 0.4954753,
+      "achieved_submission_rate_per_s": 199.80814381665442,
+      "committed_per_offered_window_s": 201.82640789561054,
+      "scheduler_lag_p95_ms": 0.7422,
+      "max_durable_backlog": 75,
+      "cold": {
+        "backend_to_ready_ms": 1839.835,
+        "warmup_submit_to_saved_ms": 70.0797,
+        "full_pre_workload_setup_ms": 1931.4616
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 3.3620742,
+        "padding_before_ms": 0.8172,
+        "padding_after_ms": 4.3425,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.28125,
+            "cpu_one_core_percent": 8.365371591144537,
+            "peak_working_set_bytes": 67772416,
+            "peak_private_bytes": 50978816
+          },
+          "backend": {
+            "cpu_s": 1.140625,
+            "cpu_one_core_percent": 33.92622923075285,
+            "peak_working_set_bytes": 77410304,
+            "peak_private_bytes": 61669376
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4308992,
+            "peak_private_bytes": 843776
+          }
+        },
+        "full_stack_cpu_s": 1.421875,
+        "full_stack_cpu_one_core_percent": 42.29160082189739,
+        "peak_sum_working_set_bytes": 149483520,
+        "peak_sum_private_bytes": 113491968
+      }
+    },
+    {
+      "name": "12-200-2-http",
+      "transport": "http",
+      "rate": 200,
+      "pair": "load200:repeat2",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 58568,
+        "backend_launcher": 5856
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 0,
+      "kafka_unique_result_keys": 0,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 402.1752,
+      "latency_p95_ms": 2242.9139,
+      "measured_window_s": 3.0012742,
+      "durable_throughput_per_s": 33.319181566282744,
+      "offered_window_s": 0.4951016,
+      "achieved_submission_rate_per_s": 199.95895791894029,
+      "committed_per_offered_window_s": 201.97874537266696,
+      "scheduler_lag_p95_ms": 0.8979,
+      "max_durable_backlog": 71,
+      "cold": {
+        "backend_to_ready_ms": 1807.1448,
+        "warmup_submit_to_saved_ms": 110.9537,
+        "full_pre_workload_setup_ms": 1939.187
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 3.0373086,
+        "padding_before_ms": 0.976,
+        "padding_after_ms": 35.0584,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.265625,
+            "cpu_one_core_percent": 8.745407035689427,
+            "peak_working_set_bytes": 67768320,
+            "peak_private_bytes": 50974720
+          },
+          "backend": {
+            "cpu_s": 1.21875,
+            "cpu_one_core_percent": 40.12598522257502,
+            "peak_working_set_bytes": 77176832,
+            "peak_private_bytes": 61374464
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4304896,
+            "peak_private_bytes": 843776
+          }
+        },
+        "full_stack_cpu_s": 1.484375,
+        "full_stack_cpu_one_core_percent": 48.87139225826444,
+        "peak_sum_working_set_bytes": 149250048,
+        "peak_sum_private_bytes": 113192960
+      }
+    },
+    {
+      "name": "12-200-2-kafka",
+      "transport": "kafka",
+      "rate": 200,
+      "pair": "load200:repeat2",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 35740,
+        "backend_launcher": 28152,
+        "broker": 21432
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 100,
+      "kafka_unique_result_keys": 100,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 3188.7997,
+      "latency_p95_ms": 5839.1604,
+      "measured_window_s": 6.6292142,
+      "durable_throughput_per_s": 15.08474413151411,
+      "offered_window_s": 0.4951268,
+      "achieved_submission_rate_per_s": 199.94878079716148,
+      "committed_per_offered_window_s": 201.96846545167824,
+      "scheduler_lag_p95_ms": 0.9102,
+      "max_durable_backlog": 92,
+      "cold": {
+        "topic_setup_ms": 130.1843,
+        "producer_to_metadata_ms": 121.535,
+        "backend_to_ready_ms": 1962.3705,
+        "warmup_submit_to_saved_ms": 61.6025,
+        "full_pre_workload_setup_ms": 2340.8962
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 6.6603567,
+        "padding_before_ms": 0.772,
+        "padding_after_ms": 30.3705,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.90625,
+            "cpu_one_core_percent": 13.606628605942381,
+            "peak_working_set_bytes": 67092480,
+            "peak_private_bytes": 49770496
+          },
+          "backend": {
+            "cpu_s": 1.390625,
+            "cpu_one_core_percent": 20.879136998773653,
+            "peak_working_set_bytes": 58908672,
+            "peak_private_bytes": 42573824
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4304896,
+            "peak_private_bytes": 839680
+          },
+          "broker": {
+            "cpu_s": 0.90625,
+            "cpu_one_core_percent": 13.606628605942381,
+            "peak_working_set_bytes": 434917376,
+            "peak_private_bytes": 498876416
+          }
+        },
+        "full_stack_cpu_s": 3.203125,
+        "full_stack_cpu_one_core_percent": 48.09239421065841,
+        "peak_sum_working_set_bytes": 564600832,
+        "peak_sum_private_bytes": 591110144
+      }
+    },
+    {
+      "name": "13-200-3-kafka",
+      "transport": "kafka",
+      "rate": 200,
+      "pair": "load200:repeat3",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 47372,
+        "backend_launcher": 55556,
+        "broker": 21432
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 100,
+      "kafka_unique_result_keys": 100,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 2386.0677,
+      "latency_p95_ms": 4020.5429,
+      "measured_window_s": 4.6471425,
+      "durable_throughput_per_s": 21.518599870780807,
+      "offered_window_s": 0.4954712,
+      "achieved_submission_rate_per_s": 199.80979721929347,
+      "committed_per_offered_window_s": 201.82807799928634,
+      "scheduler_lag_p95_ms": 1.0184,
+      "max_durable_backlog": 94,
+      "cold": {
+        "topic_setup_ms": 159.274,
+        "producer_to_metadata_ms": 123.4708,
+        "backend_to_ready_ms": 2178.0214,
+        "warmup_submit_to_saved_ms": 66.8131,
+        "full_pre_workload_setup_ms": 2602.3059
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 4.6816772,
+        "padding_before_ms": 0.7988,
+        "padding_after_ms": 33.7359,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.5625,
+            "cpu_one_core_percent": 12.01492490768052,
+            "peak_working_set_bytes": 67203072,
+            "peak_private_bytes": 49872896
+          },
+          "backend": {
+            "cpu_s": 1.03125,
+            "cpu_one_core_percent": 22.02736233074762,
+            "peak_working_set_bytes": 58265600,
+            "peak_private_bytes": 42598400
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4304896,
+            "peak_private_bytes": 847872
+          },
+          "broker": {
+            "cpu_s": 1.171875,
+            "cpu_one_core_percent": 25.03109355766775,
+            "peak_working_set_bytes": 456237056,
+            "peak_private_bytes": 518680576
+          }
+        },
+        "full_stack_cpu_s": 2.765625,
+        "full_stack_cpu_one_core_percent": 59.07338079609589,
+        "peak_sum_working_set_bytes": 585560064,
+        "peak_sum_private_bytes": 610480128
+      }
+    },
+    {
+      "name": "13-200-3-http",
+      "transport": "http",
+      "rate": 200,
+      "pair": "load200:repeat3",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 14036,
+        "backend_launcher": 49808
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 0,
+      "kafka_unique_result_keys": 0,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 68.841,
+      "latency_p95_ms": 1098.6074,
+      "measured_window_s": 1.5497094,
+      "durable_throughput_per_s": 64.5282270340491,
+      "offered_window_s": 0.4952733,
+      "achieved_submission_rate_per_s": 199.88963669149942,
+      "committed_per_offered_window_s": 201.9087239308075,
+      "scheduler_lag_p95_ms": 0.71,
+      "max_durable_backlog": 42,
+      "cold": {
+        "backend_to_ready_ms": 2029.7244,
+        "warmup_submit_to_saved_ms": 70.1637,
+        "full_pre_workload_setup_ms": 2114.5071
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 1.551751,
+        "padding_before_ms": 0.6352,
+        "padding_after_ms": 1.4064,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.25,
+            "cpu_one_core_percent": 16.110832214704548,
+            "peak_working_set_bytes": 67874816,
+            "peak_private_bytes": 50978816
+          },
+          "backend": {
+            "cpu_s": 0.40625,
+            "cpu_one_core_percent": 26.18010234889489,
+            "peak_working_set_bytes": 76353536,
+            "peak_private_bytes": 60641280
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4308992,
+            "peak_private_bytes": 847872
+          }
+        },
+        "full_stack_cpu_s": 0.65625,
+        "full_stack_cpu_one_core_percent": 42.29093456359944,
+        "peak_sum_working_set_bytes": 148537344,
+        "peak_sum_private_bytes": 112467968
+      }
+    },
+    {
+      "name": "14-200-4-http",
+      "transport": "http",
+      "rate": 200,
+      "pair": "load200:repeat4",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 56392,
+        "backend_launcher": 24308
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 0,
+      "kafka_unique_result_keys": 0,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 81.2641,
+      "latency_p95_ms": 1584.1893,
+      "measured_window_s": 2.230326,
+      "durable_throughput_per_s": 44.83649475457848,
+      "offered_window_s": 0.4953521,
+      "achieved_submission_rate_per_s": 199.85783849508258,
+      "committed_per_offered_window_s": 201.87660454048745,
+      "scheduler_lag_p95_ms": 0.929,
+      "max_durable_backlog": 44,
+      "cold": {
+        "backend_to_ready_ms": 1809.6054,
+        "warmup_submit_to_saved_ms": 58.1893,
+        "full_pre_workload_setup_ms": 1882.2042
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 2.2649182,
+        "padding_before_ms": 0.8003,
+        "padding_after_ms": 33.7919,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.34375,
+            "cpu_one_core_percent": 15.177148561038543,
+            "peak_working_set_bytes": 67883008,
+            "peak_private_bytes": 50987008
+          },
+          "backend": {
+            "cpu_s": 0.671875,
+            "cpu_one_core_percent": 29.664426732938963,
+            "peak_working_set_bytes": 77090816,
+            "peak_private_bytes": 61321216
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4308992,
+            "peak_private_bytes": 843776
+          }
+        },
+        "full_stack_cpu_s": 1.015625,
+        "full_stack_cpu_one_core_percent": 44.841575293977506,
+        "peak_sum_working_set_bytes": 149282816,
+        "peak_sum_private_bytes": 113152000
+      }
+    },
+    {
+      "name": "14-200-4-kafka",
+      "transport": "kafka",
+      "rate": 200,
+      "pair": "load200:repeat4",
+      "expected": 100,
+      "process_ids": {
+        "harness": 6164,
+        "backend": 32664,
+        "backend_launcher": 35736,
+        "broker": 21432
+      },
+      "committed_unique": 100,
+      "failed_deliveries": 0,
+      "send_errors": 0,
+      "drain_error": null,
+      "duplicate_save_attempts": 0,
+      "duplicate_database_findings": 0,
+      "kafka_result_records": 100,
+      "kafka_unique_result_keys": 100,
+      "kafka_repeated_results": 0,
+      "latency_median_ms": 3001.6291,
+      "latency_p95_ms": 4909.1613,
+      "measured_window_s": 5.5665998,
+      "durable_throughput_per_s": 17.96428764288031,
+      "offered_window_s": 0.4954725,
+      "achieved_submission_rate_per_s": 199.8092729667136,
+      "committed_per_offered_window_s": 201.82754845122585,
+      "scheduler_lag_p95_ms": 1.076,
+      "max_durable_backlog": 93,
+      "cold": {
+        "topic_setup_ms": 166.4167,
+        "producer_to_metadata_ms": 120.1133,
+        "backend_to_ready_ms": 2605.764,
+        "warmup_submit_to_saved_ms": 60.9398,
+        "full_pre_workload_setup_ms": 3100.7256
+      },
+      "database": {
+        "journal_mode": "delete",
+        "synchronous": 2,
+        "store_busy_timeout_ms": 10000,
+        "observer_busy_timeout_ms": 5000
+      },
+      "resources": {
+        "window_s": 5.6201544,
+        "padding_before_ms": 1.4764,
+        "padding_after_ms": 52.0782,
+        "roles": {
+          "harness": {
+            "cpu_s": 0.515625,
+            "cpu_one_core_percent": 9.174570008254577,
+            "peak_working_set_bytes": 67112960,
+            "peak_private_bytes": 49573888
+          },
+          "backend": {
+            "cpu_s": 0.671875,
+            "cpu_one_core_percent": 11.954742738028692,
+            "peak_working_set_bytes": 58175488,
+            "peak_private_bytes": 41807872
+          },
+          "backend_launcher": {
+            "cpu_s": 0.0,
+            "cpu_one_core_percent": 0.0,
+            "peak_working_set_bytes": 4304896,
+            "peak_private_bytes": 843776
+          },
+          "broker": {
+            "cpu_s": 0.59375,
+            "cpu_one_core_percent": 10.564656373141636,
+            "peak_working_set_bytes": 448909312,
+            "peak_private_bytes": 510132224
+          }
+        },
+        "full_stack_cpu_s": 1.78125,
+        "full_stack_cpu_one_core_percent": 31.69396911942491,
+        "peak_sum_working_set_bytes": 578072576,
+        "peak_sum_private_bytes": 601882624
+      }
+    }
+  ],
+  "paired_database_equivalence": [
+    {
+      "pair": "load10:repeat0",
+      "order": [
+        "http",
+        "kafka"
+      ],
+      "identical_database_results": true
+    },
+    {
+      "pair": "load10:repeat1",
+      "order": [
+        "kafka",
+        "http"
+      ],
+      "identical_database_results": true
+    },
+    {
+      "pair": "load10:repeat2",
+      "order": [
+        "http",
+        "kafka"
+      ],
+      "identical_database_results": true
+    },
+    {
+      "pair": "load10:repeat3",
+      "order": [
+        "kafka",
+        "http"
+      ],
+      "identical_database_results": true
+    },
+    {
+      "pair": "load10:repeat4",
+      "order": [
+        "http",
+        "kafka"
+      ],
+      "identical_database_results": true
+    },
+    {
+      "pair": "load50:repeat0",
+      "order": [
+        "kafka",
+        "http"
+      ],
+      "identical_database_results": true
+    },
+    {
+      "pair": "load50:repeat1",
+      "order": [
+        "http",
+        "kafka"
+      ],
+      "identical_database_results": true
+    },
+    {
+      "pair": "load50:repeat2",
+      "order": [
+        "kafka",
+        "http"
+      ],
+      "identical_database_results": true
+    },
+    {
+      "pair": "load50:repeat3",
+      "order": [
+        "http",
+        "kafka"
+      ],
+      "identical_database_results": true
+    },
+    {
+      "pair": "load50:repeat4",
+      "order": [
+        "kafka",
+        "http"
+      ],
+      "identical_database_results": true
+    },
+    {
+      "pair": "load200:repeat0",
+      "order": [
+        "http",
+        "kafka"
+      ],
+      "identical_database_results": true
+    },
+    {
+      "pair": "load200:repeat1",
+      "order": [
+        "kafka",
+        "http"
+      ],
+      "identical_database_results": true
+    },
+    {
+      "pair": "load200:repeat2",
+      "order": [
+        "http",
+        "kafka"
+      ],
+      "identical_database_results": true
+    },
+    {
+      "pair": "load200:repeat3",
+      "order": [
+        "kafka",
+        "http"
+      ],
+      "identical_database_results": true
+    },
+    {
+      "pair": "load200:repeat4",
+      "order": [
+        "http",
+        "kafka"
+      ],
+      "identical_database_results": true
+    }
+  ],
+  "fault": {
+    "input_offset": 0,
+    "crash_exit_code": 86,
+    "input_committed_before": null,
+    "input_committed_after": 1,
+    "result_acknowledgements": [
+      {
+        "stage": "result_acknowledged",
+        "ns": 890216149918800,
+        "pid": 18540,
+        "event_id": "fault:publication-window",
+        "topic": "fault.d128f26323.results",
+        "partition": 0,
+        "offset": 0
+      }
+    ],
+    "result_records_before_recovery": 1,
+    "result_records_after_recovery": 2,
+    "unique_result_keys": 1,
+    "repeated_kafka_result_records": 1,
+    "unique_database_findings": 1,
+    "recovery_duplicate_ingestions": 1,
+    "same_result_payloads": true,
+    "recovery_exit_code": 0,
+    "fault": "Controlled worker exception after result future acknowledged, before input commit; finally closes consumer without auto-commit. Not broker crash or power loss.",
+    "passed": true
+  },
+  "passed": true,
+  "output": "E:\\Ot IoT Security Project\\repository\\runtime\\transport-benchmark-d128f26323"
+}

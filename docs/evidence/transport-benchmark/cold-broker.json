@@ -1,0 +1,14 @@
+{
+  "first_storage_format_start_topics_ms": 4189.2067,
+  "java": "C:\\Program Files\\Java\\jdk-26.0.1\\bin\\java.exe",
+  "args": [
+    "C:\\Program Files\\Java\\jdk-26.0.1\\bin\\java.exe",
+    "-Xms256m",
+    "-Xmx512m",
+    "-Dlog4j2.configurationFile=E:\\Ot IoT Security Project\\repository\\runtime\\tools\\kafka_2.13-4.1.2\\config\\tools-log4j2.yaml",
+    "-cp",
+    "E:\\Ot IoT Security Project\\repository\\runtime\\tools\\kafka_2.13-4.1.2\\libs\\*"
+  ],
+  "kafka": "4.1.2",
+  "bootstrap": "127.0.0.1:55143"
+}

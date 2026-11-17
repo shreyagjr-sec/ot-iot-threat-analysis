@@ -1,0 +1,12 @@
+{
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "logical_cpus": 20,
+  "sqlite": "3.50.4",
+  "versions": {
+    "kafka-python": "3.0.12",
+    "fastapi": "0.142.2",
+    "uvicorn": "0.54.0"
+  },
+  "freeze_sha256": "1e9de69ed2da72373215251c6f54f6242ea9c6eb7604426f135ef03f6e98da6e"
+}

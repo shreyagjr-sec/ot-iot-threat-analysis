@@ -1,0 +1,158 @@
+{
+  "runs_checked": 30,
+  "measured_events_checked": 3000,
+  "paired_equivalent_databases": 15,
+  "fault_verified": true,
+  "checks": [
+    {
+      "name": "00-10-0-http",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "00-10-0-kafka",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "01-10-1-kafka",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "01-10-1-http",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "02-10-2-http",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "02-10-2-kafka",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "03-10-3-kafka",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "03-10-3-http",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "04-10-4-http",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "04-10-4-kafka",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "05-50-0-kafka",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "05-50-0-http",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "06-50-1-http",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "06-50-1-kafka",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "07-50-2-kafka",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "07-50-2-http",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "08-50-3-http",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "08-50-3-kafka",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "09-50-4-kafka",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "09-50-4-http",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "10-200-0-http",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "10-200-0-kafka",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "11-200-1-kafka",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "11-200-1-http",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "12-200-2-http",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "12-200-2-kafka",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "13-200-3-kafka",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "13-200-3-http",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "14-200-4-http",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    },
+    {
+      "name": "14-200-4-kafka",
+      "measured_events": 100,
+      "sqlite_integrity": "ok"
+    }
+  ]
+}

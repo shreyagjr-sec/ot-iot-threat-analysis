@@ -1,0 +1,131 @@
+{
+  "description": "Replayed evidence, not new/live observations",
+  "evidence": [
+    {
+      "source": "127.0.0.2",
+      "request_hex": "000100000006010600000001",
+      "response_hex": "000100000006010600000001",
+      "evidence_kind": "packet_capture"
+    },
+    {
+      "source": "127.0.0.2",
+      "request_hex": "000200000006010600010032",
+      "response_hex": "000200000006010600010032",
+      "evidence_kind": "packet_capture"
+    },
+    {
+      "source": "127.0.0.2",
+      "request_hex": "000300000006010600010000",
+      "response_hex": "000300000006010600010000",
+      "evidence_kind": "packet_capture"
+    },
+    {
+      "source": "127.0.0.2",
+      "request_hex": "000400000006010600010064",
+      "response_hex": "000400000006010600010064",
+      "evidence_kind": "packet_capture"
+    },
+    {
+      "source": "127.0.0.3",
+      "request_hex": "000500000006010600010032",
+      "response_hex": "000500000006010600010032",
+      "evidence_kind": "packet_capture"
+    },
+    {
+      "source": "127.0.0.2",
+      "request_hex": "000600000006010600010065",
+      "response_hex": "000600000006010600010065",
+      "evidence_kind": "packet_capture"
+    },
+    {
+      "source": "127.0.0.2",
+      "request_hex": "000700000006010600000002",
+      "response_hex": "000700000006010600000002",
+      "evidence_kind": "packet_capture"
+    },
+    {
+      "source": "127.0.0.3",
+      "request_hex": "0008000000060106000100c8",
+      "response_hex": "0008000000060106000100c8",
+      "evidence_kind": "packet_capture"
+    },
+    {
+      "source": "127.0.0.2",
+      "request_hex": "00090000000b0110000000020400010032",
+      "response_hex": "000900000006011000000002",
+      "evidence_kind": "packet_capture"
+    },
+    {
+      "source": "127.0.0.2",
+      "request_hex": "000a0000000b01100000000204000100c8",
+      "response_hex": "000a00000006011000000002",
+      "evidence_kind": "packet_capture"
+    },
+    {
+      "source": "127.0.0.2",
+      "request_hex": "000b00000006010600020001",
+      "response_hex": "000b00000003018602",
+      "evidence_kind": "packet_capture"
+    },
+    {
+      "source": "127.0.0.2",
+      "request_hex": "000c00000006010300000003",
+      "response_hex": "000c00000009010306000100c80073",
+      "evidence_kind": "packet_capture"
+    },
+    {
+      "source": "127.0.0.2",
+      "request_hex": "000d00000006020600010032",
+      "response_hex": "000d0000000302860b",
+      "evidence_kind": "packet_capture"
+    },
+    {
+      "source": "127.0.0.2",
+      "request_hex": "000e00000006010600000000",
+      "response_hex": "000e00000006010600000000",
+      "evidence_kind": "packet_capture"
+    },
+    {
+      "source": "127.0.0.2",
+      "request_hex": "000100000006010600010032",
+      "response_hex": "000100000006010600010032",
+      "evidence_kind": "packet_capture"
+    },
+    {
+      "source": "127.0.0.2",
+      "request_hex": "000200000006010600010065",
+      "response_hex": "000200000006010600010065",
+      "evidence_kind": "packet_capture"
+    },
+    {
+      "source": "127.0.0.2",
+      "request_hex": "00030000000601060001003c",
+      "response_hex": "00030000000601060001003c",
+      "evidence_kind": "packet_capture"
+    },
+    {
+      "source": "127.0.0.2",
+      "request_hex": "000100000006010600010032",
+      "response_hex": null,
+      "evidence_kind": "packet_capture"
+    },
+    {
+      "source": "127.0.0.2",
+      "request_hex": "000100000006010600010032",
+      "response_hex": null,
+      "evidence_kind": "packet_capture"
+    },
+    {
+      "source": "127.0.0.2",
+      "request_hex": "000200000006010600010065",
+      "response_hex": null,
+      "evidence_kind": "packet_capture"
+    },
+    {
+      "source": "127.0.0.2",
+      "request_hex": "00030000000601060001003c",
+      "response_hex": null,
+      "evidence_kind": "packet_capture"
+    }
+  ]
+}
