@@ -18,7 +18,7 @@ flowchart LR
     H --> D
 ```
 
-This diagram combines verified component paths; capture evaluation currently uses bounded saved captures, rather than a general continuous passive-ingestion service. A dashboard and automatic defensive actions remain future work.
+This diagram combines verified component paths; capture evaluation currently uses bounded saved captures, rather than a general continuous passive-ingestion service. A local read-only dashboard is available at `/dashboard`; automatic defensive actions remain future work.
 
 ## Completed evaluation
 
@@ -29,6 +29,10 @@ This diagram combines verified component paths; capture evaluation currently use
 - **CIC Modbus 2023 preparation:** protocol and matching tools are prepared. The input folder remains empty as of November 17, 2026; actual subset selection, timestamp validation and detector comparison are pending. Source authorization and safe register ranges are not established by the published dataset documentation. See [assessment protocol](docs/CIC-MODBUS-ASSESSMENT.md).
 - **Explanation pilot:** a small local Qwen model reversed the main policy conclusion in three of six authored alerts. Templates preserved the supplied facts. The pilot remains separate from the analysis API. See [raw comparison](alert-explanation-pilot/comparison.json) and [review](alert-explanation-pilot/RESULTS.md).
 
+## Local findings dashboard
+
+The API now serves a read-only page at `http://127.0.0.1:8001/dashboard`. It displays saved findings, static-policy explanations, observed response outcomes and database-wide counts. Refresh is manual; filters cover the latest 100 displayed records. No LLM, capture or broker-health check runs in the page. See [dashboard instructions](docs/DASHBOARD.md).
+
 ## Running and interpreting the prototype
 
 Use [local instructions](docs/RUN-LOCALLY.md) and [Kafka instructions](docs/KAFKA.md). On the configured E: environment, run:
@@ -38,7 +42,7 @@ Set-Location 'E:\Ot IoT Security Project\repository'
 & '..\.venv\Scripts\python.exe' -B -m unittest discover -s tests -v
 ```
 
-**Verification on November 17, 2026: 44 tests passed.** Tool installations, model weights, captures and runtime databases are local dependencies, excluded from Git. Existing evidence records refer to their original experiment environments and dates; publishing them does not represent a new benchmark run.
+**Verification on November 23, 2026: 50 tests passed.** Tool installations, model weights, captures and runtime databases are local dependencies, excluded from Git. Existing evidence records refer to their original experiment environments and dates; publishing them does not represent a new benchmark run.
 
 ## Scope and research claim
 

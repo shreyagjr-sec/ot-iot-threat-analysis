@@ -23,7 +23,7 @@ Open PowerShell in this folder. The launcher prefers a repository-local virtual 
 ```
 
 - demo: 14 actual loopback Modbus TCP transactions; saves request/response evidence and policy results.
-- tests: protocol, storage, and streaming message tests (18 tests at this milestone).
+- tests: protocol, storage, and streaming message tests (50 tests as of November 23, 2026).
 - verify: full demo followed by real HTTP ingestion, duplicate/conflict checks, and API restart/persistence verification. Uses an isolated runtime database.
 
 If PowerShell blocks scripts, invoke Python directly instead of changing global execution policy:
@@ -39,7 +39,7 @@ If PowerShell blocks scripts, invoke Python directly instead of changing global 
 .\Start-Lab.ps1 -Mode api
 ```
 
-Open `http://127.0.0.1:8001/docs`. Endpoints: GET /health, POST /events, GET /findings. Ctrl+C stops the service. The standalone API starts with an empty database unless evidence has been ingested into it. The verification script uses a separate temporary-run database; its results do not automatically populate the standalone service.
+Open `http://127.0.0.1:8001/docs`. Endpoints: GET /health, POST /events, GET /findings, GET /summary, GET /dashboard/findings. The read-only page is at `http://127.0.0.1:8001/dashboard`; see [dashboard setup](DASHBOARD.md). Ctrl+C stops the service. The standalone API starts with an empty database unless evidence has been ingested into it. The verification script uses a separate temporary-run database; its results do not automatically populate the standalone service.
 
 Evidence ingestion recomputes decisions from request bytes and the configured policy. It does not accept caller-provided verdicts. Event IDs make retries idempotent; reusing an ID with changed evidence or changed policy returns 409. Missing response evidence is not treated as a successful write. Evidence provenance is supplied by the client, not independently certified by this local API.
 
