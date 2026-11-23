@@ -77,3 +77,18 @@ class Store:
         with self.connect() as db:
             return [json.loads(row[0]) for row in db.execute(
                 'SELECT result FROM findings ORDER BY rowid DESC LIMIT ?', (limit,))]
+
+    def summary(self):
+        """Count all saved findings in one snapshot, independently of the page limit."""
+        verdicts, responses, kinds = {}, {}, {}
+        total = 0
+        with self.connect() as db:
+            for (raw,) in db.execute('SELECT result FROM findings'):
+                row = json.loads(raw)
+                total += 1
+                for counts, key in ((verdicts, row['finding']['verdict']),
+                                    (responses, row['response_status']),
+                                    (kinds, row['evidence_kind'])):
+                    counts[key] = counts.get(key, 0) + 1
+        return {'total': total, 'verdicts': verdicts, 'responses': responses,
+                'evidence_kinds': kinds}

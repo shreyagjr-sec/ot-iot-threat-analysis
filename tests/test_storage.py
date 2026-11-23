@@ -55,6 +55,18 @@ class StorageTests(unittest.TestCase):
         result, _ = self.store.ingest({**self.evidence, 'response_hex': None})
         self.assertEqual(result['response_status'], 'not_observed')
 
+    def test_summary_counts_unique_findings_and_missing_responses(self):
+        self.assertEqual(self.store.summary()['total'], 0)
+        self.store.ingest(self.evidence)
+        self.store.ingest(self.evidence)
+        self.store.ingest({**self.evidence, 'event_id': 'test:2', 'response_hex': None})
+        summary = self.store.summary()
+        self.assertEqual(summary['total'], 2)
+        self.assertEqual(summary['verdicts'], {'policy_violation': 2})
+        self.assertEqual(summary['responses'], {'acknowledged': 1, 'not_observed': 1})
+        self.assertEqual(summary['evidence_kinds'], {'application_instrumented': 2})
+        self.assertEqual(len(self.store.list(limit=1)), 1)
+
 
 if __name__ == '__main__':
     unittest.main()
