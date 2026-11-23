@@ -7,6 +7,8 @@ import json
 import os
 from pathlib import Path
 from fastapi import FastAPI, HTTPException, Query
+from fastapi.responses import FileResponse
+from .presentation import explain
 from pydantic import BaseModel, ConfigDict, Field
 from typing import Literal
 from .policy import validate
@@ -49,5 +51,28 @@ def create_app(database=None, policy_path=None, store_factory=Store):
     @app.get('/findings')
     def findings(limit: int = Query(default=100, ge=1, le=1000)):
         return {'items': store.list(limit)}
+
+    @app.get('/summary')
+    def summary():
+        return store.summary()
+
+    @app.get('/dashboard/findings')
+    def dashboard_findings(limit: int = Query(default=100, ge=1, le=1000)):
+        return {'items': [{**row, 'explanation': explain(row)} for row in store.list(limit)]}
+
+    @app.get('/dashboard', include_in_schema=False)
+    def dashboard():
+        return FileResponse(root / 'otlab/static/dashboard.html', media_type='text/html',
+                            headers={'Cache-Control': 'no-store',
+                                     'X-Content-Type-Options': 'nosniff',
+                                     'Content-Security-Policy': "default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; frame-ancestors 'none'"})
+
+    @app.get('/dashboard.js', include_in_schema=False)
+    def dashboard_script():
+        return FileResponse(root / 'otlab/static/dashboard.js', media_type='text/javascript')
+
+    @app.get('/dashboard.css', include_in_schema=False)
+    def dashboard_styles():
+        return FileResponse(root / 'otlab/static/dashboard.css', media_type='text/css')
 
     return app
