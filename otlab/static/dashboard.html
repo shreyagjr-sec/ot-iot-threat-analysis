@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OT Lab — Saved findings</title>
+  <link rel="stylesheet" href="/dashboard.css">
+  <script src="/dashboard.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><p class="eyebrow">MODBUS RESEARCH LAB</p><h1>Saved controller findings</h1>
+      <p>Read-only view of recorded policy decisions. This page does not block commands or control equipment.</p></header>
+    <section class="notice">An acknowledged command is a protocol reply, not proof of physical movement. Source addresses are not authenticated identities. Static-policy compliance does not establish process safety.</section>
+    <div class="controls"><button id="refresh" type="button">Refresh saved findings</button>
+      <label>Show <select id="verdict"><option value="all">All displayed findings</option><option value="policy_violation">Policy violations</option><option value="allowed_write">Allowed writes</option><option value="not_a_write">Reads</option><option value="unassessed">Unassessed</option></select></label></div>
+    <p id="status" role="status" aria-live="polite">Loading saved findings…</p>
+    <section id="summary" class="cards" aria-label="Database counts"></section>
+    <p id="scope">Latest 100 findings; filter applies only to this displayed page. Summary covers the whole database. Refresh is manual.</p>
+    <section id="findings" aria-label="Saved findings"></section>
+    <footer>Template explanations use recorded fields. No LLM, live packet capture, broker-health check, or automatic defensive action runs in this page.</footer>
+  </main>
+</body>
+</html>
