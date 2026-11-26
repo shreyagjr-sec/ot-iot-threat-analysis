@@ -26,7 +26,7 @@ This diagram combines verified component paths; capture evaluation currently use
 - **Suricata comparison:** on 22 comparable authored writes, both detectors flagged nine transactions with zero observed false positives or false negatives. This small controlled evaluation does not demonstrate better detection than Suricata. See [baseline methodology and exclusions](docs/SURICATA-BASELINE.md).
 - **Transport benchmark:** 30 runs, five repeats per transport/load, saved all 3,000 submissions. Kafka was slower than HTTP at the higher offered loads in this implementation. The measurement ends at SQLite commit and excludes capture/reconstruction/startup. See [results](docs/TRANSPORT-BENCHMARK.md).
 - **Benchmark review:** the lower HTTP median at 50/s than 10/s appeared in every repeat; the recorded data cannot establish its physical cause. See [review](docs/TRANSPORT-BENCHMARK-REVIEW.md).
-- **CIC Modbus 2023 preparation:** protocol and matching tools are prepared. The input folder remains empty as of November 17, 2026; actual subset selection, timestamp validation and detector comparison are pending. Source authorization and safe register ranges are not established by the published dataset documentation. See [assessment protocol](docs/CIC-MODBUS-ASSESSMENT.md).
+- **CIC Modbus 2023 feasibility audit:** two bounded candidates were inspected without running either detector. External logs lack transaction identity; the SCADA candidate failed the predeclared 20-anchor alignment gate. Source authorization and register limits remain unknown, so CIC attack accuracy is unmeasured. See [assessment](docs/CIC-MODBUS-ASSESSMENT.md).
 - **Explanation pilot:** a small local Qwen model reversed the main policy conclusion in three of six authored alerts. Templates preserved the supplied facts. The pilot remains separate from the analysis API. See [raw comparison](alert-explanation-pilot/comparison.json) and [review](alert-explanation-pilot/RESULTS.md).
 
 ## Local findings dashboard
@@ -158,3 +158,9 @@ Optional capture environment variables: `CAPTURE_FILTER` (dumpcap BPF expression
 ## HTTP capture baseline next steps
 
 Introduce durable transport and idempotent delivery, replace the file-closure heuristic, implement flow-aware aggregation, and measure backlog, latency and resource use before adding analysis workers.
+
+## Research review — November 26, 2026
+
+The [working paper](docs/paper/PAPER-DRAFT.md) frames this as a bounded transaction-evidence reliability case study. The [targeted literature review](docs/paper/LITERATURE-REVIEW.md) covers seven research works and records access limitations; novelty and supervisor agreement remain pending. The [claim boundary](docs/paper/CIC-CLAIM-BOUNDARY.json) explicitly withholds CIC accuracy claims. These are review drafts, not an accepted or submitted paper.
+
+Latest verification: **51 tests passed** on November 26, 2026. Historical capture and benchmark experiments were not rerun for this publication update. Raw captures, private databases, detailed telemetry, personal chat records and bulk datasets remain local.
