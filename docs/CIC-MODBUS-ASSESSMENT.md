@@ -1,6 +1,38 @@
 # CIC Modbus 2023: bounded subset assessment
 
-## Current state — 2026-11-07
+## November 24 SYN correction and paper claim boundary
+
+Independent tshark field inspection showed SYN flags as True/False. The original scanner accepted only 1, so its missing-SYN counts were wrong. The corrected scanner accepts both forms and has a regression test. A fresh SCADA inspection reports zero missing-SYN observations rather than 102,225, with every other observation field unchanged. Original files are preserved. Corrected evidence is in scada-candidate-review-syn-corrected.json and syn-correction-audit.json under docs/evidence/cic-modbus-assessment. The 20-anchor alignment gate still fails at every predeclared offset.
+
+For the paper draft, CIC is explicitly bounded to a candidate feasibility audit. Attack/policy accuracy and common-cohort engine coverage are unmeasured; no CIC detector execution or final comparison freeze has occurred. See docs/paper/CIC-CLAIM-BOUNDARY.json. This is a scope boundary, not a claim that the entire dataset is unsuitable. Earlier missing-SYN statements below are superseded by this correction.
+
+## November 24, 2026 — Alternative SCADA candidate
+
+An exploratory alternative was selected after external traffic proved dominated by unsupported FC05 coil writes. This extends the initial candidate-selection plan; it is not an outcome-selected detector comparison. Selected the first IED1A capture chunk, preserved its original file/hash, then selected March 15 logs based on numeric capture epochs. A March 12 log selected initially does not overlap and remains explicitly recorded as context. This candidate contains one approximately 100 MB PCAP and four CSVs, under the candidate file/byte limits; it is stored separately from the original external sample. No bulk extraction occurred.
+
+The capture contains 1,087,381 packets and 102,225 neutral request envelopes: 102,153 complete and 72 incomplete. Function counts: FC01 20,200; FC02 10,242; FC03 17,040; FC04 10,303; FC05 44,232; FC06 136; FC16 zero. The 17,176 complete FC03/FC06 envelopes in non-gap/non-conflicting streams are candidates for further semantic review, not frozen eligible observations. All observations currently report no client SYN seen; connection-context handling requires independent inspection before eligibility is established.
+
+Request epochs span March 15 02:01:05.333506 through March 16 03:47:54.189511 UTC. Directory dates alone did not reliably predict individual log contents: some files under March 15 contain March 16 timestamps. Actual CSV fields include TargetIP and TransactionID. However, completion records include out-of-range IDs and many rows repeat matching fields. Those records were reported, not silently reinterpreted or removed.
+
+Under the unchanged preparation procedure, the first 20 overlap-selected calibration rows yielded zero unique matches at each of 0, +10,800 and -10,800 seconds. Alignment is unresolved. These results are calibration failures, not detector false negatives. No detector executed, no final subset was frozen, and policy accuracy remains unmeasured. Exact calibration IDs, errors and counts are in the [SCADA candidate review](evidence/cic-modbus-assessment/scada-candidate-review.json). Reproduce the summary from saved neutral inspection with `python review_cic_scada_candidate.py` in the configured E: environment.
+
+Next work is independent review of SYN visibility and log start/completion/transaction semantics. If reliable transaction labels remain unavailable, freeze an explicitly unlabeled parser-coverage cohort with clear exclusions rather than claiming policy accuracy. Source authorization and engineering bounds remain unknown even if attack association becomes possible. Original preparation hashes and measured benchmark results remain unchanged.
+
+
+## November 24, 2026 — Actual external-candidate inspection
+
+The downloaded archive is available and a 54,237,811-byte candidate sample is on E:. Neutral tshark/MBAP inspection found 538,875 capture packets and 65,633 bounded request-side envelope observations: 65,632 complete and one incomplete. Function counts are FC01: 6, FC02: 22, FC03: 3, FC04: 45, FC05: 65,556; the incomplete header has no function. These are neutral framing observations, not semantically validated detector transactions. The capture has 65,594 streams, 14 tshark-marked retransmission packets, and visible request source/target 185.175.0.7 → 185.175.0.4. Stream integrity and eligibility still need cohort-level review; these totals are not an eligible comparison denominator.
+
+Request observation timestamps span February 1, 2023, 03:51:37.648697–13:22:13.415262 UTC. All 131,187 valid February log rows fall in that window at offset zero. However, 131,121 also fall in the shifted +3-hour window, so broad window overlap does not establish a unique clock offset. The January 2 and December 30 logs do not overlap under any predeclared offset. Naive CSV timestamps were interpreted as UTC under the existing protocol; this assumption is not independently established by overlap.
+
+Actual external logs contain only Timestamp and Attack, preventing the frozen target/transaction-based matching procedure. The dominant FC05 coil writes are outside the current FC06/FC16 register-write detector scope. No detector ran and no policy accuracy or successful transaction-label alignment is claimed. Source-authorization and engineering register limits remain unknown. The bundled README does not resolve those normative policy gaps.
+
+Read-only ZIP spot checks found Timestamp, TargetIP, Attack and TransactionID in the March 12 compromised-SCADA and March 23 compromised-IED log headers. These are alternative candidates, not yet selected or matched. Sample SCADA completion rows contain IDs such as 1048575, which exceed an on-wire 16-bit Modbus transaction ID; start and completion semantics require review rather than treating every CSV row as a request. No extra candidate files have been extracted.
+
+Detailed neutral reconstructed observations remain local at runtime/cic-modbus-assessment/capture-inspection.json. The compact [candidate review](evidence/cic-modbus-assessment/external-candidate-review.json) records counts and limitations. Existing preparation hashes/protocol are preserved; no actual evaluation subset freeze has been created.
+
+
+## Historical preparation state — 2026-11-07
 
 **The official inventory is registration-gated, and no actual sample has arrived in the designated E: folder yet.** The official browse endpoint returned `Registration required. Please go back and register.` No personal-information form was submitted and no restricted alternate download path was probed. The user chose to register and save a sample locally.
 

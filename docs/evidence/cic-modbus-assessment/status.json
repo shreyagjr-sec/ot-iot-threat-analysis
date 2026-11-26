@@ -1,12 +1,12 @@
 {
-  "date": "2026-11-07",
-  "stage": "waiting_for_user_registered_sample",
-  "official_inventory_access": "Registration required response; user chose to register and save a small sample on E:",
+  "date": "2026-11-26",
+  "stage": "bounded_candidate_feasibility_audit",
+  "official_inventory_access": "User-downloaded archive inspected locally; two bounded candidates assessed",
   "local_input_folder": "E:\\Ot IoT Security Project\\repository\\runtime\\cic-modbus-assessment\\inputs",
-  "pcap_files_present": 0,
-  "csv_files_present": 0,
+  "pcap_files_present": 2,
+  "csv_files_present": 7,
   "actual_subset_frozen": false,
-  "timestamp_alignment": "not measured; sample unavailable",
+  "timestamp_alignment": "unresolved; SCADA 20-anchor gate produced zero unique matches at all three predeclared offsets",
   "matched_attack_log_records": null,
   "ambiguous_log_records": null,
   "our_detector": {
@@ -25,12 +25,15 @@
     "missed": null,
     "duplicate": null
   },
-  "policy_label_support": "No authorization/register-limit policy established by inspected public documentation; actual bundled documentation not yet inspected",
+  "policy_label_support": "Source authorization and engineering register limits remain unknown; conveyor policy not applied",
   "lab_conveyor_policy_applied": false,
   "tests": {
-    "existing_preserved": 35,
-    "new_neutral_preflight_tests": 9,
-    "total_passed": 44
+    "total_passed": 51,
+    "elapsed_seconds": 6.969,
+    "validated_date": "2026-11-26"
   },
-  "protocol_sha256": "751695d6eb7b30b04af9ef244c867073750a7adb309c6c7865bc3d38db9bb3e2"
+  "protocol_sha256": "751695d6eb7b30b04af9ef244c867073750a7adb309c6c7865bc3d38db9bb3e2",
+  "input_counts_scope": "Across external and separate SCADA candidate folders; PCAP/log files remain local",
+  "corrected_syn_summary": "SCADA missing-SYN observations corrected from 102225 to zero; original evidence retained",
+  "evidence": "scada-candidate-review-syn-corrected.json"
 }

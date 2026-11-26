@@ -1,0 +1,107 @@
+{
+  "created_utc": "2026-11-24T15:38:14.110502+00:00",
+  "capture_sha256": "c57756855edba5b403f2e902ed1d4d029ac0173a62e95aac2b447021470befcf",
+  "total_capture_packets": 538875,
+  "filtered_tcp_packets": 538649,
+  "tcp_retransmission_packets": 14,
+  "neutral_observations": 65633,
+  "observation_statuses": {
+    "complete": 65632,
+    "incomplete": 1
+  },
+  "function_codes": {
+    "1": 6,
+    "2": 22,
+    "3": 3,
+    "4": 45,
+    "None": 1,
+    "5": 65556
+  },
+  "streams": 65594,
+  "sources": [
+    "185.175.0.7"
+  ],
+  "targets": [
+    "185.175.0.4"
+  ],
+  "earliest_observation_utc": "2023-02-01T03:51:37.648697+00:00",
+  "latest_observation_utc": "2023-02-01T13:22:13.415262+00:00",
+  "logs": [
+    {
+      "file": "Modbus Dataset\\attack\\external\\external-attacker\\attacker logs\\01-02-2023\\01-02-2023-1.csv",
+      "columns": [
+        "Timestamp",
+        "Attack"
+      ],
+      "valid_timestamp_rows": 2,
+      "parse_errors": 0,
+      "attack_categories": {
+        "Brute force or specific coil": 1,
+        "Query Flooding": 1
+      },
+      "earliest_utc": "2023-01-02T01:45:33.274000+00:00",
+      "latest_utc": "2023-01-02T02:38:50.683000+00:00",
+      "rows_in_capture_window_by_predeclared_offset": {
+        "0": 0,
+        "10800": 0,
+        "-10800": 0
+      }
+    },
+    {
+      "file": "Modbus Dataset\\attack\\external\\external-attacker\\attacker logs\\02-01-2023\\02-01-2023-1.csv",
+      "columns": [
+        "Timestamp",
+        "Attack"
+      ],
+      "valid_timestamp_rows": 131187,
+      "parse_errors": 0,
+      "attack_categories": {
+        "Recon": 64,
+        "Query Flooding": 2,
+        "Query flooding": 1,
+        "Length manipulation": 1,
+        "Length manipulation - Complete": 1,
+        "Replay": 1,
+        "Replay - Complete": 1,
+        "Payload injection": 1,
+        "Payload injection - Complete": 1,
+        "Stacked Modbus Frames": 1,
+        "Stacked Modbus Frames - Complete": 1,
+        "Brute force or specific coil": 65556,
+        "Brute force or specific - Complete": 65556
+      },
+      "earliest_utc": "2023-02-01T03:51:37.648000+00:00",
+      "latest_utc": "2023-02-01T13:22:13.415000+00:00",
+      "rows_in_capture_window_by_predeclared_offset": {
+        "0": 131187,
+        "10800": 131121,
+        "-10800": 66
+      }
+    },
+    {
+      "file": "Modbus Dataset\\attack\\external\\external-attacker\\attacker logs\\12-30-2022\\12-30-2022-1.csv",
+      "columns": [
+        "Timestamp",
+        "Attack"
+      ],
+      "valid_timestamp_rows": 10,
+      "parse_errors": 0,
+      "attack_categories": {
+        "Recon": 6,
+        "Query Flooding": 2,
+        "Brute force or specific coil": 2
+      },
+      "earliest_utc": "2022-12-30T03:54:30.549000+00:00",
+      "latest_utc": "2022-12-30T06:17:11.394000+00:00",
+      "rows_in_capture_window_by_predeclared_offset": {
+        "0": 0,
+        "10800": 0,
+        "-10800": 0
+      }
+    }
+  ],
+  "detectors_run": false,
+  "alignment": "unresolved: log target and transaction identity unavailable",
+  "policy_accuracy": null,
+  "scope": "neutral bounded MBAP envelope inspection; not detector coverage or attack labels"
+}

@@ -1,0 +1,246 @@
+{
+  "created_utc": "2026-11-24T17:03:37.426232+00:00",
+  "scenario": "compromised-scada exploratory candidate, following unsuitable external candidate",
+  "protocol_sha256": "751695d6eb7b30b04af9ef244c867073750a7adb309c6c7865bc3d38db9bb3e2",
+  "capture_sha256": "740e6fcb4013747d5ec7f23927774f2b32042064acbd65a3bc4ceec660b44e9e",
+  "inspection_file": "neutral-inspection-syn-corrected.json",
+  "inspection_sha256": "b5d6b4a0fa85d57dbe5e5d568370000d8d28595b68a8b4ffb994051931f9fcab",
+  "total_capture_packets": 1087381,
+  "streams": 102296,
+  "neutral_observations": 102225,
+  "observation_statuses": {
+    "complete": 102153,
+    "incomplete": 72
+  },
+  "function_codes": {
+    "3": 17040,
+    "4": 10303,
+    "1": 20200,
+    "2": 10242,
+    "5": 44232,
+    "6": 136,
+    "None": 72
+  },
+  "earliest_request_utc": "2023-03-15T02:01:05.333506+00:00",
+  "latest_request_utc": "2023-03-16T03:47:54.189511+00:00",
+  "ambiguous_stream_observations": 0,
+  "missing_syn_observations": 0,
+  "common_function_complete_envelopes": 17176,
+  "log_summaries": [
+    {
+      "path": "Modbus Dataset\\attack\\compromised-scada\\attack logs\\03-12-2023\\03-12-2023-1.csv",
+      "valid_rows": 107598,
+      "parse_errors": 172,
+      "error_examples": [
+        {
+          "line": 19,
+          "raw": {
+            "Timestamp": "2023-03-12 16:13:54.635",
+            "TargetIP": "185.175.0.5",
+            "Attack": "Query flooding. Complete",
+            "TransactionID": "1048575"
+          },
+          "error": "Transaction ID outside unsigned 16-bit range"
+        },
+        {
+          "line": 21,
+          "raw": {
+            "Timestamp": "2023-03-12 16:13:54.637",
+            "TargetIP": "185.175.0.5",
+            "Attack": "Query flooding. Complete",
+            "TransactionID": "1048575"
+          },
+          "error": "Transaction ID outside unsigned 16-bit range"
+        },
+        {
+          "line": 23,
+          "raw": {
+            "Timestamp": "2023-03-12 16:13:54.639",
+            "TargetIP": "185.175.0.5",
+            "Attack": "Query flooding. Complete",
+            "TransactionID": "1048575"
+          },
+          "error": "Transaction ID outside unsigned 16-bit range"
+        }
+      ],
+      "exact_duplicate_rows": 68233,
+      "completion_rows": 53713
+    },
+    {
+      "path": "Modbus Dataset\\attack\\compromised-scada\\attack logs\\03-15-2023\\03-15-2023-1.csv",
+      "valid_rows": 101646,
+      "parse_errors": 217,
+      "error_examples": [
+        {
+          "line": 8301,
+          "raw": {
+            "Timestamp": "2023-03-15 01:48:38.749",
+            "TargetIP": "185.175.0.4",
+            "Attack": "Query flooding. Complete",
+            "TransactionID": "1048575"
+          },
+          "error": "Transaction ID outside unsigned 16-bit range"
+        },
+        {
+          "line": 8303,
+          "raw": {
+            "Timestamp": "2023-03-15 01:48:38.75",
+            "TargetIP": "185.175.0.4",
+            "Attack": "Query flooding. Complete",
+            "TransactionID": "1048575"
+          },
+          "error": "Transaction ID outside unsigned 16-bit range"
+        },
+        {
+          "line": 8305,
+          "raw": {
+            "Timestamp": "2023-03-15 01:48:38.751",
+            "TargetIP": "185.175.0.4",
+            "Attack": "Query flooding. Complete",
+            "TransactionID": "1048575"
+          },
+          "error": "Transaction ID outside unsigned 16-bit range"
+        }
+      ],
+      "exact_duplicate_rows": 62740,
+      "completion_rows": 50713
+    },
+    {
+      "path": "Modbus Dataset\\attack\\compromised-scada\\attack logs\\03-15-2023\\03-15-2023-2.csv",
+      "valid_rows": 74594,
+      "parse_errors": 200,
+      "error_examples": [
+        {
+          "line": 19,
+          "raw": {
+            "Timestamp": "2023-03-16 00:27:01.13",
+            "TargetIP": "185.175.0.5",
+            "Attack": "Payload injection - Complete",
+            "TransactionID": "1048575"
+          },
+          "error": "Transaction ID outside unsigned 16-bit range"
+        },
+        {
+          "line": 21,
+          "raw": {
+            "Timestamp": "2023-03-16 00:27:01.13",
+            "TargetIP": "185.175.0.5",
+            "Attack": "Payload injection - Complete",
+            "TransactionID": "1048575"
+          },
+          "error": "Transaction ID outside unsigned 16-bit range"
+        },
+        {
+          "line": 23,
+          "raw": {
+            "Timestamp": "2023-03-16 00:27:01.13",
+            "TargetIP": "185.175.0.5",
+            "Attack": "Payload injection - Complete",
+            "TransactionID": "1048575"
+          },
+          "error": "Transaction ID outside unsigned 16-bit range"
+        }
+      ],
+      "exact_duplicate_rows": 42463,
+      "completion_rows": 37197
+    },
+    {
+      "path": "Modbus Dataset\\attack\\compromised-scada\\attack logs\\03-15-2023\\03-15-2023-3.csv",
+      "valid_rows": 14728,
+      "parse_errors": 56,
+      "error_examples": [
+        {
+          "line": 3,
+          "raw": {
+            "Timestamp": "2023-03-16 00:08:28.158",
+            "TargetIP": "185.175.0.8",
+            "Attack": "Stacked Modbus Frames - Complete",
+            "TransactionID": "1048575"
+          },
+          "error": "Transaction ID outside unsigned 16-bit range"
+        },
+        {
+          "line": 5,
+          "raw": {
+            "Timestamp": "2023-03-16 00:08:28.159",
+            "TargetIP": "185.175.0.8",
+            "Attack": "Stacked Modbus Frames - Complete",
+            "TransactionID": "1048575"
+          },
+          "error": "Transaction ID outside unsigned 16-bit range"
+        },
+        {
+          "line": 7,
+          "raw": {
+            "Timestamp": "2023-03-16 00:08:28.16",
+            "TargetIP": "185.175.0.8",
+            "Attack": "Stacked Modbus Frames - Complete",
+            "TransactionID": "1048575"
+          },
+          "error": "Transaction ID outside unsigned 16-bit range"
+        }
+      ],
+      "exact_duplicate_rows": 6546,
+      "completion_rows": 7336
+    }
+  ],
+  "calibration_log_ids": [
+    "0703d796f3e9623d1368cef9b60b23b28f700f6b7517389c52b131292e22fc9c:2",
+    "0703d796f3e9623d1368cef9b60b23b28f700f6b7517389c52b131292e22fc9c:3",
+    "0703d796f3e9623d1368cef9b60b23b28f700f6b7517389c52b131292e22fc9c:4",
+    "0703d796f3e9623d1368cef9b60b23b28f700f6b7517389c52b131292e22fc9c:5",
+    "0703d796f3e9623d1368cef9b60b23b28f700f6b7517389c52b131292e22fc9c:6",
+    "0703d796f3e9623d1368cef9b60b23b28f700f6b7517389c52b131292e22fc9c:10",
+    "0703d796f3e9623d1368cef9b60b23b28f700f6b7517389c52b131292e22fc9c:11",
+    "0703d796f3e9623d1368cef9b60b23b28f700f6b7517389c52b131292e22fc9c:12",
+    "0703d796f3e9623d1368cef9b60b23b28f700f6b7517389c52b131292e22fc9c:7",
+    "0703d796f3e9623d1368cef9b60b23b28f700f6b7517389c52b131292e22fc9c:8",
+    "0703d796f3e9623d1368cef9b60b23b28f700f6b7517389c52b131292e22fc9c:9",
+    "0703d796f3e9623d1368cef9b60b23b28f700f6b7517389c52b131292e22fc9c:13",
+    "0703d796f3e9623d1368cef9b60b23b28f700f6b7517389c52b131292e22fc9c:14",
+    "0703d796f3e9623d1368cef9b60b23b28f700f6b7517389c52b131292e22fc9c:15",
+    "0703d796f3e9623d1368cef9b60b23b28f700f6b7517389c52b131292e22fc9c:16",
+    "0703d796f3e9623d1368cef9b60b23b28f700f6b7517389c52b131292e22fc9c:17",
+    "0703d796f3e9623d1368cef9b60b23b28f700f6b7517389c52b131292e22fc9c:18",
+    "0703d796f3e9623d1368cef9b60b23b28f700f6b7517389c52b131292e22fc9c:19",
+    "0703d796f3e9623d1368cef9b60b23b28f700f6b7517389c52b131292e22fc9c:20",
+    "0703d796f3e9623d1368cef9b60b23b28f700f6b7517389c52b131292e22fc9c:21"
+  ],
+  "alignment": {
+    "candidates": [
+      {
+        "offset_seconds": 0,
+        "anchors": 20,
+        "matched": 0,
+        "ambiguous": 0,
+        "eligible": false
+      },
+      {
+        "offset_seconds": 10800,
+        "anchors": 20,
+        "matched": 0,
+        "ambiguous": 0,
+        "eligible": false
+      },
+      {
+        "offset_seconds": -10800,
+        "anchors": 20,
+        "matched": 0,
+        "ambiguous": 0,
+        "eligible": false
+      }
+    ],
+    "selected_offset_seconds": null,
+    "status": "alignment_unresolved"
+  },
+  "source_authorization_labels": null,
+  "register_limit_labels": null,
+  "detector_execution": false,
+  "actual_subset_frozen": false,
+  "limitations": [
+    "Envelope counts do not establish semantic validity or frozen eligibility.",
+    "Completion and action log records are retained; their semantics are not silently rewritten.",
+    "Attack association does not supply engineering-safe values or authenticated source authorization.",
+    "Calibration identities are not final evaluation labels."
+  ]
+}
