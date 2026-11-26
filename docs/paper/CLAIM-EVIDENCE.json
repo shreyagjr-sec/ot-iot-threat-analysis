@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-24",
+  "supervisor_agreement": "pending",
+  "submission": "not submitted",
+  "claims": [
+    {
+      "claim": "Controlled comparison: 26 reference observations, 22 comparable writes, nine prohibited writes; no superiority claim",
+      "evidence": "docs/evidence/suricata-baseline/results.json",
+      "sha256": "514e9a2ee72abd1ee264fdfbee40c80a07781cc1f8a35131cdf5d3bfcc8ddd6a",
+      "interpretation": "bounded measured/descriptive result; see limitations in source"
+    },
+    {
+      "claim": "30 replay trials, 3000 saves and implementation-specific latency",
+      "evidence": "docs/evidence/transport-benchmark/results.json",
+      "sha256": "cda7696084a79fa98380bd2f506269f772b567238da774874ae1ac5c644b0d66",
+      "interpretation": "bounded measured/descriptive result; see limitations in source"
+    },
+    {
+      "claim": "Controlled recovery duplicates results, not the unique database finding",
+      "evidence": "docs/evidence/transport-benchmark/fault-report.json",
+      "sha256": "48f3ef26d573b6d8de606daa7912f4bb51c1c7099c5fb4eda1348a0592d03121",
+      "interpretation": "bounded measured/descriptive result; see limitations in source"
+    },
+    {
+      "claim": "HTTP median inversion cause unresolved; original artifacts preserved",
+      "evidence": "docs/TRANSPORT-BENCHMARK-REVIEW.md",
+      "sha256": "8ebd843f03497e0075364aceac925614cc9f7ff820a3527ecddbd77177dbe691",
+      "interpretation": "bounded measured/descriptive result; see limitations in source"
+    },
+    {
+      "claim": "External CIC candidate inventory and log schema limitations",
+      "evidence": "docs/evidence/cic-modbus-assessment/external-candidate-review.json",
+      "sha256": "70ac0a30f1cf979ad873c26e37c90c7430354bbdd814e57d07837d90f9103896",
+      "interpretation": "bounded measured/descriptive result; see limitations in source"
+    },
+    {
+      "claim": "SCADA inspection and calibration; no CIC detector execution",
+      "evidence": "docs/evidence/cic-modbus-assessment/scada-candidate-review-syn-corrected.json",
+      "sha256": "b41142a5b8e2f0294e13466ad460452696003f2bf5b9830e51304fdc971dab72",
+      "interpretation": "bounded measured/descriptive result; see limitations in source"
+    },
+    {
+      "claim": "SYN accounting correction changes context flags only",
+      "evidence": "docs/evidence/cic-modbus-assessment/syn-correction-audit.json",
+      "sha256": "170fd22a735629e4a370cb200e5034b5c67ce70ed79779d9ea4f6982280adc75",
+      "interpretation": "bounded measured/descriptive result; see limitations in source"
+    }
+  ],
+  "validation": {
+    "command": "python -B -m unittest discover -s tests -q",
+    "tests_passed": 51,
+    "elapsed_seconds": 4.498,
+    "scope": "software tests, not publication novelty or public-dataset accuracy"
+  },
+  "rendering": {
+    "primary_renderer": "render_docx.py attempted; missing LibreOffice",
+    "fallback": "Installed Microsoft Word native PDF export and bundled Poppler PNG rendering; page images visually inspected"
+  },
+  "limitations": [
+    "Historical experiments were not rerun for drafting.",
+    "Literature review is targeted and novelty remains provisional.",
+    "Final IEEE template compliance, author list, affiliation and supervisor approval remain pending."
+  ]
+}

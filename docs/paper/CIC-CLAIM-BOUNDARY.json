@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-24",
+  "decision": "CIC results are a bounded feasibility audit; exclude attack and policy accuracy from this paper draft",
+  "status": "scope decision by researcher; supervisor review pending",
+  "preserves_original_protocol": true,
+  "detectors_run_on_CIC": false,
+  "final_comparison_subset_frozen": false,
+  "external_candidate": {
+    "packets": 538875,
+    "complete_neutral_envelopes": 65632,
+    "incomplete_neutral_envelopes": 1,
+    "FC05_envelopes": 65556,
+    "limitation": "Actual logs have Timestamp and Attack only; target and transaction identity unavailable"
+  },
+  "scada_candidate": {
+    "packets": 1087381,
+    "complete_neutral_envelopes": 102153,
+    "incomplete_neutral_envelopes": 72,
+    "FC06_envelopes": 136,
+    "FC16_envelopes": 0,
+    "calibration_anchors": 20,
+    "unique_matches_at_offsets_0_plus10800_minus10800": [0, 0, 0],
+    "alignment": "unresolved",
+    "connection_context": "Original missing-SYN counts invalidated by tshark True versus 1 format bug; corrected inspection must be used"
+  },
+  "allowed_claims": [
+    "Exact packet inventory, bounded envelope counts and log-schema observations",
+    "Predeclared calibration gate failed for the selected candidate and selected anchors",
+    "Published roles do not establish the policy specification required for this evaluation"
+  ],
+  "withheld_claims": [
+    "CIC attack precision, recall, F1, false-positive or false-negative rates",
+    "All unmatched records are benign or detector misses",
+    "Final common-cohort CIC parser coverage or detector comparison",
+    "The entire dataset is unusable or its authors' labeling is incorrect"
+  ],
+  "future_gate": "Any CIC engine comparison requires an explicit frozen common cohort, semantic review, code/rule hashes and independent exclusions. A revised log-semantic protocol must be separately dated before held-out evaluation. Unknown authorization and engineering bounds remain unassessed even after timestamp alignment."
+}
