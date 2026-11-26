@@ -112,7 +112,7 @@ def inspect_pcap(path):
             continue
         direction = 'request' if dport == 502 else 'response'
         client, server = ((source, sport), (target, dport)) if direction == 'request' else ((target, dport), (source, sport))
-        if direction == 'request' and syn == '1':
+        if direction == 'request' and syn.strip().lower() in ('1', 'true'):
             streams[(int(stream), client, server)]['client_syn'] = True
         if retransmission:
             retransmission_packets += 1

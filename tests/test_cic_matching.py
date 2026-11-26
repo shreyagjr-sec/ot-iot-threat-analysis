@@ -2,12 +2,30 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
-from assess_cic_subset import assemble
+from assess_cic_subset import assemble, inspect_pcap
 from otlab.cic_matching import alignment_candidates, csv_timestamp_ns, match_logs, neutral_frames, read_logs
 
 
 class CICMatchingTests(unittest.TestCase):
+    def test_tshark_boolean_and_numeric_syn_formats_preserve_handshake_context(self):
+        root = Path(__file__).resolve().parents[1] / 'runtime/test-temp'
+        root.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=root) as folder:
+            path = Path(folder) / 'fixture.pcap'
+            path.write_bytes(b'fixture: tshark output is mocked')
+            for true, false in [('True', 'False'), ('1', '0')]:
+                with self.subTest(format=true):
+                    rows = '\n'.join(['\t'.join(row) for row in [
+                        ['1', '1.0', '127.0.0.2', '40000', '127.0.0.1', '502', '0', '0', '', '', true],
+                        ['2', '1.1', '127.0.0.2', '40000', '127.0.0.1', '502', '0', '1', '000100000006010600010032', '', false]]])
+                    with patch('assess_cic_subset.command', side_effect=[rows, '1\n2\n']):
+                        result = inspect_pcap(path)
+                    self.assertEqual(len(result['observations']), 1)
+                    self.assertFalse(result['observations'][0]['capture_start_unknown'])
+                    self.assertTrue(result['streams'][0]['client_syn_observed'])
+
     def request(self, name, ns=0, tid=7, source='185.175.0.7'):
         return dict(observation_id=name, timestamp_ns=ns, transaction=tid,
                     target='185.175.0.4', source=source, unit=1, function=6, status='complete')
