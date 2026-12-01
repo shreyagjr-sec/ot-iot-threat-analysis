@@ -1,10 +1,10 @@
 # OT/IoT Security Pipeline — Conveyor Research Prototype
 
-This independent study uses implementation and controlled experiments to strengthen practical cybersecurity and research skills. It investigates detecting unauthorized Modbus writes and setpoint manipulation in a simulated conveyor-control setting.
+This independent study uses implementation and controlled experiments to strengthen practical cybersecurity and research skills. It investigates how to detect unauthorized Modbus writes and setpoint manipulation in a simulated conveyor-control setting.
 
 ## Current status
 
-Two Python programs act as an operator client and a controller. Their real loopback Modbus TCP traffic can be captured with dumpcap and reconstructed using tshark. Supported transaction evidence reaches a policy detector through Kafka or HTTP, is saved in SQLite, and can be retrieved through FastAPI. The policy checks source addresses, supported registers and requested values. An acknowledgement proves protocol acceptance, not physical motor movement.
+Two Python programs act as an operator client and a controller. Their real loopback Modbus TCP traffic can be captured with dumpcap and reconstructed using tshark. Supported transaction evidence reaches a policy detector through Kafka or HTTP, is saved in SQLite, and can be retrieved through FastAPI. The policy checks source addresses, supported registers, and requested values. An acknowledgement proves protocol acceptance, not physical motor movement.
 
 ```mermaid
 flowchart LR
@@ -22,16 +22,16 @@ This diagram combines verified component paths; capture evaluation currently use
 
 ## Completed evaluation
 
-- **Persistent TCP and capture coverage:** sequential and pipelined exchanges preserve distinct transactions. Controlled edge cases report missing replies, orphan responses, unsupported and incomplete messages separately. See [capture expectations](docs/evidence/coverage-expected.json) and [results](docs/evidence/coverage-results.json).
+- **Persistent TCP and capture coverage:** sequential and pipelined exchanges preserve distinct transactions. Controlled edge cases report missing replies, orphan responses, unsupported messages, and incomplete messages separately. See [capture expectations](docs/evidence/coverage-expected.json) and [results](docs/evidence/coverage-results.json).
 - **Suricata comparison:** on 22 comparable authored writes, both detectors flagged nine transactions with zero observed false positives or false negatives. This small controlled evaluation does not demonstrate better detection than Suricata. See [baseline methodology and exclusions](docs/SURICATA-BASELINE.md).
-- **Transport benchmark:** 30 runs, five repeats per transport/load, saved all 3,000 submissions. Kafka was slower than HTTP at the higher offered loads in this implementation. The measurement ends at SQLite commit and excludes capture/reconstruction/startup. See [results](docs/TRANSPORT-BENCHMARK.md).
+- **Transport benchmark:** Across 30 runs, with five repeats for each combination of transport and offered load, the benchmark saved all 3,000 submissions. Kafka was slower than HTTP at the higher offered loads in this implementation. The measurement ends at SQLite commit and excludes capture, reconstruction, and startup. See [results](docs/TRANSPORT-BENCHMARK.md).
 - **Benchmark review:** the lower HTTP median at 50/s than 10/s appeared in every repeat; the recorded data cannot establish its physical cause. See [review](docs/TRANSPORT-BENCHMARK-REVIEW.md).
 - **CIC Modbus 2023 feasibility audit:** two bounded candidates were inspected without running either detector. External logs lack transaction identity; the SCADA candidate failed the predeclared 20-anchor alignment gate. Source authorization and register limits remain unknown, so CIC attack accuracy is unmeasured. See [assessment](docs/CIC-MODBUS-ASSESSMENT.md).
 - **Explanation pilot:** a small local Qwen model reversed the main policy conclusion in three of six authored alerts. Templates preserved the supplied facts. The pilot remains separate from the analysis API. See [raw comparison](alert-explanation-pilot/comparison.json) and [review](alert-explanation-pilot/RESULTS.md).
 
 ## Local findings dashboard
 
-The API now serves a read-only page at `http://127.0.0.1:8001/dashboard`. It displays saved findings, static-policy explanations, observed response outcomes and database-wide counts. Refresh is manual; filters cover the latest 100 displayed records. No LLM, capture or broker-health check runs in the page. See [dashboard instructions](docs/DASHBOARD.md).
+The API now serves a read-only page at `http://127.0.0.1:8001/dashboard`. It displays saved findings, static-policy explanations, observed response outcomes, and database-wide counts. Refresh the page manually. Filters apply to the latest 100 displayed records. No LLM, capture or broker-health check runs in the page. See [dashboard instructions](docs/DASHBOARD.md).
 
 ## Running and interpreting the prototype
 
@@ -79,7 +79,7 @@ On October 20, 2026, the receiver and sender were run on Windows with Python 3.1
 - Duplicate filenames returned HTTP 409; unsupported extensions returned HTTP 400.
 - A valid upload returned HTTP 200 with `NOT_ANALYZED`.
 - Wireshark capinfos recognized the generated fixture as Ethernet PCAPNG containing one packet.
-- Live loopback capture was attempted but blocked by Npcap administrator permissions. Live capture/rotation was therefore not verified.
+- Live loopback capture was attempted but blocked by Npcap administrator permissions. The test therefore did not verify live capture or file rotation.
 
 These are headless-browser screenshots of a report generated from the actual test output, **not a product dashboard or AI results**. Machine-readable evidence is in [docs/verification.json](docs/verification.json).
 
@@ -104,7 +104,7 @@ py -3.13 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements-lock.txt
 ```
 
-For a dependency installation without exact version pins, use `requirements.txt` instead.
+To install dependencies without exact version pins, use `requirements.txt` instead.
 
 ### Reproduce the verified test
 
@@ -112,7 +112,7 @@ For a dependency installation without exact version pins, use `requirements.txt`
 .\.venv\Scripts\python.exe verify_local.py
 ```
 
-The verification script runs the receiver at `127.0.0.1:18765`, generates local fixtures, starts the sender, checks outcomes, writes `docs/verification.json`, and stops its child processes. Raw files/logs remain in an ignored `runtime/` directory. The default test does not require Wireshark or administrator access.
+The verification script runs the receiver at `127.0.0.1:18765`, generates local fixtures, starts the sender, checks outcomes, writes `docs/verification.json`, and stops its child processes. Raw files and logs remain in an ignored `runtime/` directory. The default test does not require Wireshark or administrator access.
 
 ### Run with live capture
 
