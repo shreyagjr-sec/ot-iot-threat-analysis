@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-11-29T18:49:18.739234+00:00",
+  "case_count": 91,
+  "categories": {
+    "in_scope": 22,
+    "alt_function": 16,
+    "unit_id": 10,
+    "fc16_range": 6,
+    "framing": 8,
+    "segmentation": 3,
+    "normal": 26
+  },
+  "files": {
+    "config/conveyor-policy.json": "78f124b4365dfa4c409cf63bc4fb9989db6163506c89b9571687f8aa39e73b00",
+    "config/suricata-baseline.rules": "8e0aa8e7e36b13abbed71845d5b1cdf11b4ae0a3cac6093cb1d472e1d1fd93b2",
+    "config/suricata-hardened.rules": "03147f6f0c2774f63ac9187d719d3688caa64707047f2a9141d4224258763d82",
+    "config/suricata-baseline.yaml": "8b4b1c09400b005515aed36c06daae76b4a35967e232a1919b09c04352668cd4",
+    "docs/evidence/matrix/cases.json": "515c379574e4a754ade6534a0ee2f65e9c91d7c6bd6741cb9d3f3cb014ce73cc"
+  },
+  "code_recorded_not_enforced": {
+    "matrix_test.py": "1ef82146b15b556a88abc2d169eac89ccd8aa64c7dc540b4756133e476fdd44e",
+    "otlab/devices.py": "63c3cc10696264a0ed37fd47edbb2ab5bf7d0360d75d2597310792578d9eb2ea",
+    "otlab/protocol.py": "3da69d827f2264eb88f2e5d315378bd8e53e36faca127ae4cf006836a6ba5664",
+    "otlab/policy.py": "84e03c78220d79408354389bee6de6f1c6c7d22bcc9e482c9f8d113a24ddb64a",
+    "otlab/simulator.py": "41a66b0ab8152629ccf8ca2dd79355773ff926bf7683c317c3fea2afa8db95af",
+    "verify_capture.py": "bb7d41e5bc6de93665bfec79abd8a2cbc6c24a5a650d166150554eece0e99162"
+  },
+  "rule": "Labels come only from device readback. Rules, policy and cases are not changed after a run."
+}

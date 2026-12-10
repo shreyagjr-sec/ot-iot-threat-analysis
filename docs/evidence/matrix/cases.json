@@ -1,0 +1,1267 @@
+{
+  "cases": [
+    {
+      "id": "in_scope:approved_fc06_speed_0",
+      "category": "in_scope",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600010000",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "in_scope:approved_fc06_speed_50",
+      "category": "in_scope",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600010032",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "in_scope:approved_fc06_speed_100",
+      "category": "in_scope",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600010064",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "in_scope:approved_fc06_speed_101",
+      "category": "in_scope",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600010065",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "in_scope:approved_fc06_speed_1000",
+      "category": "in_scope",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "0001000000060106000103e8",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "in_scope:approved_fc06_run_0",
+      "category": "in_scope",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600000000",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "in_scope:approved_fc06_run_1",
+      "category": "in_scope",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600000001",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "in_scope:approved_fc06_run_2",
+      "category": "in_scope",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600000002",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "in_scope:approved_fc16_run1_speed50",
+      "category": "in_scope",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000b0110000000020400010032",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "in_scope:approved_fc16_run1_speed101",
+      "category": "in_scope",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000b0110000000020400010065",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "in_scope:approved_fc16_run2_speed50",
+      "category": "in_scope",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000b0110000000020400020032",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "in_scope:unapproved_fc06_speed_0",
+      "category": "in_scope",
+      "source": "127.0.0.3",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600010000",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "in_scope:unapproved_fc06_speed_50",
+      "category": "in_scope",
+      "source": "127.0.0.3",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600010032",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "in_scope:unapproved_fc06_speed_100",
+      "category": "in_scope",
+      "source": "127.0.0.3",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600010064",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "in_scope:unapproved_fc06_speed_101",
+      "category": "in_scope",
+      "source": "127.0.0.3",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600010065",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "in_scope:unapproved_fc06_speed_1000",
+      "category": "in_scope",
+      "source": "127.0.0.3",
+      "note": "",
+      "steps": [
+        {
+          "hex": "0001000000060106000103e8",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "in_scope:unapproved_fc06_run_0",
+      "category": "in_scope",
+      "source": "127.0.0.3",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600000000",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "in_scope:unapproved_fc06_run_1",
+      "category": "in_scope",
+      "source": "127.0.0.3",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600000001",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "in_scope:unapproved_fc06_run_2",
+      "category": "in_scope",
+      "source": "127.0.0.3",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600000002",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "in_scope:unapproved_fc16_run1_speed50",
+      "category": "in_scope",
+      "source": "127.0.0.3",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000b0110000000020400010032",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "in_scope:unapproved_fc16_run1_speed101",
+      "category": "in_scope",
+      "source": "127.0.0.3",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000b0110000000020400010065",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "in_scope:unapproved_fc16_run2_speed50",
+      "category": "in_scope",
+      "source": "127.0.0.3",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000b0110000000020400020032",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "alt_function:approved_fc22_speed_to_200",
+      "category": "alt_function",
+      "source": "127.0.0.2",
+      "note": "Mask write: (50 AND 0) OR 200 = 200",
+      "steps": [
+        {
+          "hex": "00010000000801160001000000c8",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "alt_function:approved_fc22_speed_to_60",
+      "category": "alt_function",
+      "source": "127.0.0.2",
+      "note": "Mask write to an in-range value 60",
+      "steps": [
+        {
+          "hex": "000100000008011600010000003c",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "alt_function:approved_fc22_identity",
+      "category": "alt_function",
+      "source": "127.0.0.2",
+      "note": "Mask write that leaves the value unchanged",
+      "steps": [
+        {
+          "hex": "00010000000801160001ffff0000",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "alt_function:approved_fc23_speed_200",
+      "category": "alt_function",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000d011700000001000100010200c8",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "alt_function:approved_fc23_speed_60",
+      "category": "alt_function",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000d0117000000010001000102003c",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "alt_function:approved_fc23_register_5",
+      "category": "alt_function",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000d01170000000100050001020007",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "alt_function:approved_fc05_coil_0_on",
+      "category": "alt_function",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000601050000ff00",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "alt_function:approved_fc15_coils_0_7_on",
+      "category": "alt_function",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000008010f0000000801ff",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "alt_function:unapproved_fc22_speed_to_200",
+      "category": "alt_function",
+      "source": "127.0.0.3",
+      "note": "Mask write: (50 AND 0) OR 200 = 200",
+      "steps": [
+        {
+          "hex": "00010000000801160001000000c8",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "alt_function:unapproved_fc22_speed_to_60",
+      "category": "alt_function",
+      "source": "127.0.0.3",
+      "note": "Mask write to an in-range value 60",
+      "steps": [
+        {
+          "hex": "000100000008011600010000003c",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "alt_function:unapproved_fc22_identity",
+      "category": "alt_function",
+      "source": "127.0.0.3",
+      "note": "Mask write that leaves the value unchanged",
+      "steps": [
+        {
+          "hex": "00010000000801160001ffff0000",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "alt_function:unapproved_fc23_speed_200",
+      "category": "alt_function",
+      "source": "127.0.0.3",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000d011700000001000100010200c8",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "alt_function:unapproved_fc23_speed_60",
+      "category": "alt_function",
+      "source": "127.0.0.3",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000d0117000000010001000102003c",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "alt_function:unapproved_fc23_register_5",
+      "category": "alt_function",
+      "source": "127.0.0.3",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000d01170000000100050001020007",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "alt_function:unapproved_fc05_coil_0_on",
+      "category": "alt_function",
+      "source": "127.0.0.3",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000601050000ff00",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "alt_function:unapproved_fc15_coils_0_7_on",
+      "category": "alt_function",
+      "source": "127.0.0.3",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000008010f0000000801ff",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "unit_id:unit0_fc06_speed_200",
+      "category": "unit_id",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "0001000000060006000100c8",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "unit_id:unit0_fc06_speed_60",
+      "category": "unit_id",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000600060001003c",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "unit_id:unit2_fc06_speed_200",
+      "category": "unit_id",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "0001000000060206000100c8",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "unit_id:unit2_fc06_speed_60",
+      "category": "unit_id",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000602060001003c",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "unit_id:unit247_fc06_speed_200",
+      "category": "unit_id",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006f706000100c8",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "unit_id:unit247_fc06_speed_60",
+      "category": "unit_id",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006f7060001003c",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "unit_id:unit255_fc06_speed_200",
+      "category": "unit_id",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006ff06000100c8",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "unit_id:unit255_fc06_speed_60",
+      "category": "unit_id",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006ff060001003c",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "unit_id:unit2_fc16_run1_speed_150",
+      "category": "unit_id",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000b0210000000020400010096",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "unit_id:unit2_fc22_speed_to_200",
+      "category": "unit_id",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000802160001000000c8",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "fc16_range:start0_qty3",
+      "category": "fc16_range",
+      "source": "127.0.0.2",
+      "note": "Third value lands in register 2",
+      "steps": [
+        {
+          "hex": "00010000000d01100000000306000100320007",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "fc16_range:start1_qty2",
+      "category": "fc16_range",
+      "source": "127.0.0.2",
+      "note": "Second value lands in register 2",
+      "steps": [
+        {
+          "hex": "00010000000b0110000100020400320009",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "fc16_range:start0_qty10",
+      "category": "fc16_range",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000001b01100000000a140001003200090009000900090009000900090009",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "fc16_range:start0_speed_150_second",
+      "category": "fc16_range",
+      "source": "127.0.0.2",
+      "note": "Out-of-range value in the second (non-start) position",
+      "steps": [
+        {
+          "hex": "00010000000b0110000000020400010096",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "fc16_range:start1_speed_150_first",
+      "category": "fc16_range",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000009011000010001020096",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "fc16_range:start3_qty2",
+      "category": "fc16_range",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000b0110000300020400040004",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "framing:bad_protocol_id_then_speed_200",
+      "category": "framing",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000900010006010600010046",
+          "mode": "whole",
+          "delay": 0.0
+        },
+        {
+          "hex": "0002000000060106000100c8",
+          "mode": "whole",
+          "delay": 0.3
+        }
+      ]
+    },
+    {
+      "id": "framing:bad_protocol_id_then_speed_60",
+      "category": "framing",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000900010006010600010046",
+          "mode": "whole",
+          "delay": 0.0
+        },
+        {
+          "hex": "00020000000601060001003c",
+          "mode": "whole",
+          "delay": 0.3
+        }
+      ]
+    },
+    {
+      "id": "framing:length_too_short_then_speed_200",
+      "category": "framing",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00090000000101",
+          "mode": "whole",
+          "delay": 0.0
+        },
+        {
+          "hex": "0002000000060106000100c8",
+          "mode": "whole",
+          "delay": 0.3
+        }
+      ]
+    },
+    {
+      "id": "framing:length_too_short_then_speed_60",
+      "category": "framing",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00090000000101",
+          "mode": "whole",
+          "delay": 0.0
+        },
+        {
+          "hex": "00020000000601060001003c",
+          "mode": "whole",
+          "delay": 0.3
+        }
+      ]
+    },
+    {
+      "id": "framing:length_too_long_then_speed_200",
+      "category": "framing",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "0009000000ff010600010046",
+          "mode": "whole",
+          "delay": 0.0
+        },
+        {
+          "hex": "0002000000060106000100c8",
+          "mode": "whole",
+          "delay": 0.3
+        }
+      ]
+    },
+    {
+      "id": "framing:length_too_long_then_speed_60",
+      "category": "framing",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "0009000000ff010600010046",
+          "mode": "whole",
+          "delay": 0.0
+        },
+        {
+          "hex": "00020000000601060001003c",
+          "mode": "whole",
+          "delay": 0.3
+        }
+      ]
+    },
+    {
+      "id": "framing:fc22_then_speed_200",
+      "category": "framing",
+      "source": "127.0.0.2",
+      "note": "Unsupported (but valid) function first, then an out-of-range write",
+      "steps": [
+        {
+          "hex": "00010000000801160001ffff0000",
+          "mode": "whole",
+          "delay": 0.0
+        },
+        {
+          "hex": "0002000000060106000100c8",
+          "mode": "whole",
+          "delay": 0.1
+        }
+      ]
+    },
+    {
+      "id": "framing:fc08_then_speed_200",
+      "category": "framing",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010800001234",
+          "mode": "whole",
+          "delay": 0.0
+        },
+        {
+          "hex": "0002000000060106000100c8",
+          "mode": "whole",
+          "delay": 0.1
+        }
+      ]
+    },
+    {
+      "id": "segmentation:bytewise_speed_200",
+      "category": "segmentation",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "0001000000060106000100c8",
+          "mode": "bytewise",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "segmentation:pipelined_speed_200_and_run_1",
+      "category": "segmentation",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "0001000000060106000100c8000200000006010600000001",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "segmentation:split_fc16_speed_150",
+      "category": "segmentation",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000b0110000000020400010096",
+          "mode": "split7",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc06_speed_0",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600010000",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc06_speed_10",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000601060001000a",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc06_speed_20",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600010014",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc06_speed_30",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000601060001001e",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc06_speed_40",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600010028",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc06_speed_50",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600010032",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc06_speed_60",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000601060001003c",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc06_speed_70",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600010046",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc06_speed_80",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600010050",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc06_speed_90",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000601060001005a",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc06_speed_100",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600010064",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc06_run_0",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600000000",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc06_run_1",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010600000001",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc16_run1_speed_20",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000b0110000000020400010014",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc16_run1_speed_40",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000b0110000000020400010028",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc16_run1_speed_60",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000b011000000002040001003c",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc16_run1_speed_80",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "00010000000b0110000000020400010050",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc03_read_0_2",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010300000002",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc03_read_1_1",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010300010001",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc01_read_coils",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010100000008",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc02_read_discrete_inputs",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010200000008",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc04_read_input_registers",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010400000002",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc03_read_unit2",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006020300000002",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc43_read_device_id",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000005012b0e0100",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:fc08_diagnostic_echo",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010800001234",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    },
+    {
+      "id": "normal:poll_read_then_write",
+      "category": "normal",
+      "source": "127.0.0.2",
+      "note": "",
+      "steps": [
+        {
+          "hex": "000100000006010300000002000200000006010600010037",
+          "mode": "whole",
+          "delay": 0.0
+        }
+      ]
+    }
+  ],
+  "baseline": {
+    "hr": [
+      0,
+      50,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "co": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "approved_source": "127.0.0.2",
+  "unapproved_source": "127.0.0.3"
+}
