@@ -1,1 +1,1 @@
-
+Independent study
