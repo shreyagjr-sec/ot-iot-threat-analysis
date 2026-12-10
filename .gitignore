@@ -1,0 +1,27 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local captures, datasets, databases and model/tool binaries
+runtime/
+edge_buffer/
+ai_received_pcaps/
+*.pcap
+*.pcapng
+*.sqlite
+*.sqlite3
+*.db
+*.log
+*.gguf
+*.exe
+*.dll
+
+# Credentials and personal records
+.env
+.env.*
+!.env.example
+docs/reports/project-chat-record.json
+docs/reports/OT-IoT-Complete-Project-Record.docx
