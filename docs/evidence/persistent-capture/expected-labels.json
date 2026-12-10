@@ -1,0 +1,17 @@
+[
+  {
+    "transaction": 1,
+    "speed": 50,
+    "expected_violation": false
+  },
+  {
+    "transaction": 2,
+    "speed": 101,
+    "expected_violation": true
+  },
+  {
+    "transaction": 3,
+    "speed": 60,
+    "expected_violation": false
+  }
+]
