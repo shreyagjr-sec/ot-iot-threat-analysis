@@ -2,5 +2,8 @@
 *.docx binary
 *.zip binary
 *.png binary
-*.jpg binary
-*.jpeg binary
+*.sqlite3 binary
+# Keep JSON byte-for-byte: some tests check the SHA-256 of frozen evidence files.
+*.json text eol=lf
+*.rules text eol=lf
+*.yaml text eol=lf
