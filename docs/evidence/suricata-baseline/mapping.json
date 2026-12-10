@@ -1,0 +1,51 @@
+{
+  "policy": "config/conveyor-policy.json",
+  "policy_sha256": "78f124b4365dfa4c409cf63bc4fb9989db6163506c89b9571687f8aa39e73b00",
+  "allowed_sources": [
+    "127.0.0.2"
+  ],
+  "configured_unit": 1,
+  "wire_to_rule_address_offset": 1,
+  "registers": {
+    "0": {
+      "suricata_address": 1,
+      "values": [
+        0,
+        1
+      ]
+    },
+    "1": {
+      "suricata_address": 2,
+      "values": [
+        0,
+        100
+      ]
+    }
+  },
+  "rule_reasons": {
+    "9100001": "unapproved_source",
+    "9100011": "unapproved_source",
+    "9100002": "register_not_allowed",
+    "9100012": "register_not_allowed",
+    "9100003": "out_of_range",
+    "9100013": "out_of_range",
+    "9100004": "out_of_range",
+    "9100014": "out_of_range"
+  },
+  "coverage_sids": [
+    9190003,
+    9190006,
+    9190016,
+    9190022
+  ],
+  "common_scope": "Complete valid FC06 and FC16 requests, unit 1, IPv4 loopback destination",
+  "exclusions": [
+    "FC03 read, other units, unsupported FC22 and incomplete ADUs have no equivalent binary policy verdict",
+    "FC22 observer is coverage only; not a policy rule",
+    "Wire address 65535 maps to 65536 beyond Suricata u16 rule address range: not claimed equivalent",
+    "Response correlation/physical execution are not scored by request-only policy rules"
+  ],
+  "alert_count_semantics": "Raw policy SIDs and unique policy-alerted transactions reported separately; observers excluded",
+  "matching": "Client endpoint, MBAP transaction ID, function, unit, then occurrence ordered by Suricata internal tx_id; never deduplicate wire transaction ID",
+  "source": "https://docs.suricata.io/en/suricata-8.0.8/rules/modbus-keyword.html"
+}

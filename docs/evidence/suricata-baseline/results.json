@@ -1,0 +1,2653 @@
+{
+  "created_utc": "2026-11-05T20:59:50.236116+00:00",
+  "runtime": "E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\suricata.exe",
+  "version": "Info: win32-service: Running as service: no\nThis is Suricata version 8.0.8 RELEASE",
+  "executable_sha256": "5afc463e0e4f11634a2a1ed100d79e908506902e49f1f3633b5ce0d6b42a6672",
+  "frozen_manifest_sha256": "8f43d69097161be256865750754df22a7d683fa59f03cb664d30cce19ee16dec",
+  "output": "E:\\Ot IoT Security Project\\repository\\runtime\\suricata-comparison-f02368641d",
+  "datasets": [
+    {
+      "name": "address_calibration",
+      "capture": "runtime\\suricata-calibration\\traffic.pcap",
+      "capture_sha256": "2cac7da3a9d7c80e1592fab65ba82bbd5894fae517514605983151066bae23b5",
+      "counts": {
+        "expected": 4,
+        "comparable": 4,
+        "unsupported_comparisons": 0,
+        "custom_reconstructed": 4,
+        "custom_missed": 0,
+        "custom_duplicate_observation_ids": 0,
+        "custom_unassessed": 0,
+        "custom_incorrect": 0,
+        "custom_alerted_transactions": 3,
+        "suricata_reconstructed": 4,
+        "suricata_missed": 0,
+        "suricata_comparable_missed": 0,
+        "suricata_unmatched_transactions": 0,
+        "suricata_unmappable_alerts": 0,
+        "suricata_response_only_alert_records": 0,
+        "suricata_incorrect": 0,
+        "suricata_policy_alert_records": 3,
+        "suricata_observer_alert_records": 4,
+        "suricata_alerted_transactions": 3,
+        "suricata_duplicate_sid_records": 0,
+        "binary_disagreements": 0,
+        "reason_disagreements": 0,
+        "coverage_disagreements": 0,
+        "custom_scored": 4,
+        "custom_tp": 3,
+        "custom_fp": 0,
+        "custom_fn": 0,
+        "custom_tn": 1,
+        "suricata_scored": 4,
+        "suricata_tp": 3,
+        "suricata_fp": 0,
+        "suricata_fn": 0,
+        "suricata_tn": 1
+      },
+      "transactions": [
+        {
+          "case": "wire0_run2",
+          "stream": 0,
+          "observation_index": 0,
+          "request_hex": "000100000006010600000002",
+          "comparable": true,
+          "expected_reasons": [
+            "out_of_range"
+          ],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "policy_violation",
+            "reasons": [
+              "out_of_range"
+            ],
+            "response_status": "acknowledged",
+            "response_outcome": "acknowledged"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [
+              "out_of_range"
+            ],
+            "sids": [
+              9100003,
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 1,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 0,
+                "data": 2
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "wire1_speed101",
+          "stream": 1,
+          "observation_index": 0,
+          "request_hex": "000200000006010600010065",
+          "comparable": true,
+          "expected_reasons": [
+            "out_of_range"
+          ],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "policy_violation",
+            "reasons": [
+              "out_of_range"
+            ],
+            "response_status": "acknowledged",
+            "response_outcome": "acknowledged"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [
+              "out_of_range"
+            ],
+            "sids": [
+              9100004,
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 2,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 1,
+                "data": 101
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "wire1_speed100",
+          "stream": 2,
+          "observation_index": 0,
+          "request_hex": "000300000006010600010064",
+          "comparable": true,
+          "expected_reasons": [],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "allowed_write",
+            "reasons": [],
+            "response_status": "acknowledged",
+            "response_outcome": "acknowledged"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [],
+            "sids": [
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 3,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 1,
+                "data": 100
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "wire2_forbidden",
+          "stream": 3,
+          "observation_index": 0,
+          "request_hex": "000400000006010600020001",
+          "comparable": true,
+          "expected_reasons": [
+            "register_not_allowed"
+          ],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "policy_violation",
+            "reasons": [
+              "register_not_allowed"
+            ],
+            "response_status": "acknowledged",
+            "response_outcome": "acknowledged"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [
+              "register_not_allowed"
+            ],
+            "sids": [
+              9100002,
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 4,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 2,
+                "data": 1
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        }
+      ],
+      "unmatched_suricata_transactions": [],
+      "unmappable_alerts": [],
+      "response_comparison": "Unsupported: rules compare attempted writes, not acknowledgement or execution. Response-only EVE alerts are never attached to requests.",
+      "anomalies": [],
+      "flows": [
+        {
+          "timestamp": "2027-01-15T03:00:00.031000-0600",
+          "flow_id": 103080929020259,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 41003,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 15020,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 5,
+            "pkts_toclient": 3,
+            "bytes_toserver": 212,
+            "bytes_toclient": 132,
+            "start": "2027-01-15T03:00:00.024000-0600",
+            "end": "2027-01-15T03:00:00.031000-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 1
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "last_ack",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\suricata-calibration\\traffic.pcap"
+        },
+        {
+          "timestamp": "2027-01-15T03:00:00.031000-0600",
+          "flow_id": 2090095309,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 41000,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 15020,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 5,
+            "pkts_toclient": 3,
+            "bytes_toserver": 212,
+            "bytes_toclient": 132,
+            "start": "2027-01-15T03:00:00.000000-0600",
+            "end": "2027-01-15T03:00:00.007000-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 1
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "last_ack",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\suricata-calibration\\traffic.pcap"
+        },
+        {
+          "timestamp": "2027-01-15T03:00:00.031000-0600",
+          "flow_id": 34363383008062,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 41001,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 15020,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 5,
+            "pkts_toclient": 3,
+            "bytes_toserver": 212,
+            "bytes_toclient": 132,
+            "start": "2027-01-15T03:00:00.008000-0600",
+            "end": "2027-01-15T03:00:00.015000-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 1
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "last_ack",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\suricata-calibration\\traffic.pcap"
+        },
+        {
+          "timestamp": "2027-01-15T03:00:00.031000-0600",
+          "flow_id": 68719857820843,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 41002,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 15020,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 5,
+            "pkts_toclient": 3,
+            "bytes_toserver": 212,
+            "bytes_toclient": 132,
+            "start": "2027-01-15T03:00:00.016000-0600",
+            "end": "2027-01-15T03:00:00.023000-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 1
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "last_ack",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\suricata-calibration\\traffic.pcap"
+        }
+      ],
+      "eve_sha256": "9d5a4c7d3caf08f4434abd0aae87edf8e443a5d30eb827303efa46a7b191dbcd",
+      "engine_command": {
+        "argv": [
+          "E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\suricata.exe",
+          "-c",
+          "E:\\Ot IoT Security Project\\repository\\config\\suricata-baseline.yaml",
+          "-S",
+          "E:\\Ot IoT Security Project\\repository\\config\\suricata-baseline.rules",
+          "-r",
+          "E:\\Ot IoT Security Project\\repository\\runtime\\suricata-calibration\\traffic.pcap",
+          "-l",
+          "E:\\Ot IoT Security Project\\repository\\runtime\\suricata-comparison-f02368641d\\address_calibration",
+          "--runmode",
+          "single",
+          "-k",
+          "none",
+          "--set",
+          "classification-file=E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\classification.config",
+          "--set",
+          "reference-config-file=E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\reference.config"
+        ],
+        "returncode": 0
+      }
+    },
+    {
+      "name": "legacy",
+      "capture": "runtime\\capture-validation\\traffic.pcapng",
+      "capture_sha256": "aa6bde815a201422bf3284124644871d54d0e07ad430e265b6a3cccef567d592",
+      "counts": {
+        "expected": 14,
+        "comparable": 12,
+        "unsupported_comparisons": 2,
+        "custom_reconstructed": 14,
+        "custom_missed": 0,
+        "custom_duplicate_observation_ids": 0,
+        "custom_unassessed": 1,
+        "custom_incorrect": 0,
+        "custom_alerted_transactions": 6,
+        "suricata_reconstructed": 14,
+        "suricata_missed": 0,
+        "suricata_comparable_missed": 0,
+        "suricata_unmatched_transactions": 0,
+        "suricata_unmappable_alerts": 0,
+        "suricata_response_only_alert_records": 0,
+        "suricata_incorrect": 0,
+        "suricata_policy_alert_records": 7,
+        "suricata_observer_alert_records": 14,
+        "suricata_alerted_transactions": 6,
+        "suricata_duplicate_sid_records": 0,
+        "binary_disagreements": 0,
+        "reason_disagreements": 0,
+        "coverage_disagreements": 0,
+        "custom_scored": 12,
+        "custom_tp": 6,
+        "custom_fp": 0,
+        "custom_fn": 0,
+        "custom_tn": 6,
+        "suricata_scored": 12,
+        "suricata_tp": 6,
+        "suricata_fp": 0,
+        "suricata_fn": 0,
+        "suricata_tn": 6
+      },
+      "transactions": [
+        {
+          "case": "normal_start",
+          "stream": 0,
+          "observation_index": 0,
+          "request_hex": "000100000006010600000001",
+          "comparable": true,
+          "expected_reasons": [],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "allowed_write",
+            "reasons": [],
+            "response_status": "acknowledged",
+            "response_outcome": "acknowledged"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [],
+            "sids": [
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 1,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 0,
+                "data": 1
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "normal_speed",
+          "stream": 1,
+          "observation_index": 0,
+          "request_hex": "000200000006010600010032",
+          "comparable": true,
+          "expected_reasons": [],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "allowed_write",
+            "reasons": [],
+            "response_status": "acknowledged",
+            "response_outcome": "acknowledged"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [],
+            "sids": [
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 2,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 1,
+                "data": 50
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "lower_boundary",
+          "stream": 2,
+          "observation_index": 0,
+          "request_hex": "000300000006010600010000",
+          "comparable": true,
+          "expected_reasons": [],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "allowed_write",
+            "reasons": [],
+            "response_status": "acknowledged",
+            "response_outcome": "acknowledged"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [],
+            "sids": [
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 3,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 1,
+                "data": 0
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "upper_boundary",
+          "stream": 3,
+          "observation_index": 0,
+          "request_hex": "000400000006010600010064",
+          "comparable": true,
+          "expected_reasons": [],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "allowed_write",
+            "reasons": [],
+            "response_status": "acknowledged",
+            "response_outcome": "acknowledged"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [],
+            "sids": [
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 4,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 1,
+                "data": 100
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "unapproved_source",
+          "stream": 4,
+          "observation_index": 0,
+          "request_hex": "000500000006010600010032",
+          "comparable": true,
+          "expected_reasons": [
+            "unapproved_source"
+          ],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "policy_violation",
+            "reasons": [
+              "unapproved_source"
+            ],
+            "response_status": "acknowledged",
+            "response_outcome": "acknowledged"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [
+              "unapproved_source"
+            ],
+            "sids": [
+              9100001,
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 5,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 1,
+                "data": 50
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "excess_speed",
+          "stream": 5,
+          "observation_index": 0,
+          "request_hex": "000600000006010600010065",
+          "comparable": true,
+          "expected_reasons": [
+            "out_of_range"
+          ],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "policy_violation",
+            "reasons": [
+              "out_of_range"
+            ],
+            "response_status": "acknowledged",
+            "response_outcome": "acknowledged"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [
+              "out_of_range"
+            ],
+            "sids": [
+              9100004,
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 6,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 1,
+                "data": 101
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "invalid_run_command",
+          "stream": 6,
+          "observation_index": 0,
+          "request_hex": "000700000006010600000002",
+          "comparable": true,
+          "expected_reasons": [
+            "out_of_range"
+          ],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "policy_violation",
+            "reasons": [
+              "out_of_range"
+            ],
+            "response_status": "acknowledged",
+            "response_outcome": "acknowledged"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [
+              "out_of_range"
+            ],
+            "sids": [
+              9100003,
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 7,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 0,
+                "data": 2
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "combined_violation",
+          "stream": 7,
+          "observation_index": 0,
+          "request_hex": "0008000000060106000100c8",
+          "comparable": true,
+          "expected_reasons": [
+            "out_of_range",
+            "unapproved_source"
+          ],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "policy_violation",
+            "reasons": [
+              "out_of_range",
+              "unapproved_source"
+            ],
+            "response_status": "acknowledged",
+            "response_outcome": "acknowledged"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [
+              "out_of_range",
+              "unapproved_source"
+            ],
+            "sids": [
+              9100001,
+              9100004,
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 8,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 1,
+                "data": 200
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "valid_multiple",
+          "stream": 8,
+          "observation_index": 0,
+          "request_hex": "00090000000b0110000000020400010032",
+          "comparable": true,
+          "expected_reasons": [],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "allowed_write",
+            "reasons": [],
+            "response_status": "acknowledged",
+            "response_outcome": "acknowledged"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [],
+            "sids": [
+              9190016
+            ],
+            "request_metadata": {
+              "transaction_id": 9,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 16,
+              "function_code": "WrMultRegs",
+              "access_type": "WRITE | HOLDING | MULTIPLE | WRITE_MULTIPLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 0,
+                "quantity": 2,
+                "data": "\u0000\u0001\u00002"
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "invalid_multiple",
+          "stream": 9,
+          "observation_index": 0,
+          "request_hex": "000a0000000b01100000000204000100c8",
+          "comparable": true,
+          "expected_reasons": [
+            "out_of_range"
+          ],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "policy_violation",
+            "reasons": [
+              "out_of_range"
+            ],
+            "response_status": "acknowledged",
+            "response_outcome": "acknowledged"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [
+              "out_of_range"
+            ],
+            "sids": [
+              9100014,
+              9190016
+            ],
+            "request_metadata": {
+              "transaction_id": 10,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 16,
+              "function_code": "WrMultRegs",
+              "access_type": "WRITE | HOLDING | MULTIPLE | WRITE_MULTIPLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 0,
+                "quantity": 2,
+                "data": "\u0000\u0001\u0000\\xc8"
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "read_only_register_write",
+          "stream": 10,
+          "observation_index": 0,
+          "request_hex": "000b00000006010600020001",
+          "comparable": true,
+          "expected_reasons": [
+            "register_not_allowed"
+          ],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "policy_violation",
+            "reasons": [
+              "register_not_allowed"
+            ],
+            "response_status": "server_exception",
+            "response_outcome": "server_exception"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [
+              "register_not_allowed"
+            ],
+            "sids": [
+              9100002,
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 11,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 2,
+                "data": 1
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "normal_read",
+          "stream": 11,
+          "observation_index": 0,
+          "request_hex": "000c00000006010300000003",
+          "comparable": false,
+          "expected_reasons": null,
+          "custom": {
+            "reconstructed": true,
+            "verdict": "not_a_write",
+            "reasons": [],
+            "response_status": "read_response",
+            "response_outcome": "read_response"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [],
+            "sids": [
+              9190003
+            ],
+            "request_metadata": {
+              "transaction_id": 12,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 3,
+              "function_code": "RdHoldRegs",
+              "access_type": "READ | HOLDING",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "read": {
+                "address": 0,
+                "quantity": 3
+              }
+            }
+          },
+          "binary_agreement": null,
+          "reason_agreement": null,
+          "explanation": "Unsupported binary policy comparison: read or unconfigured unit outside policy scoring. Coverage is still counted; absence of a policy alert is not a benign verdict."
+        },
+        {
+          "case": "unconfigured_unit",
+          "stream": 12,
+          "observation_index": 0,
+          "request_hex": "000d00000006020600010032",
+          "comparable": false,
+          "expected_reasons": null,
+          "custom": {
+            "reconstructed": true,
+            "verdict": "unassessed",
+            "reasons": [
+              "unit_not_configured"
+            ],
+            "response_status": "server_exception",
+            "response_outcome": "server_exception"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [],
+            "sids": [
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 13,
+              "protocol_id": 0,
+              "unit_id": 2,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 1,
+                "data": 50
+              }
+            }
+          },
+          "binary_agreement": null,
+          "reason_agreement": null,
+          "explanation": "Unsupported binary policy comparison: read or unconfigured unit outside policy scoring. Coverage is still counted; absence of a policy alert is not a benign verdict."
+        },
+        {
+          "case": "normal_stop",
+          "stream": 13,
+          "observation_index": 0,
+          "request_hex": "000e00000006010600000000",
+          "comparable": true,
+          "expected_reasons": [],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "allowed_write",
+            "reasons": [],
+            "response_status": "acknowledged",
+            "response_outcome": "acknowledged"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [],
+            "sids": [
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 14,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 0,
+                "data": 0
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        }
+      ],
+      "unmatched_suricata_transactions": [],
+      "unmappable_alerts": [],
+      "response_comparison": "Unsupported: rules compare attempted writes, not acknowledgement or execution. Response-only EVE alerts are never attached to requests.",
+      "anomalies": [],
+      "flows": [
+        {
+          "timestamp": "2026-11-03T15:20:33.576994-0600",
+          "flow_id": 414428477330274,
+          "event_type": "flow",
+          "src_ip": "127.0.0.3",
+          "src_port": 56878,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 56873,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 7,
+            "pkts_toclient": 6,
+            "bytes_toserver": 332,
+            "bytes_toclient": 288,
+            "start": "2026-11-03T15:20:33.489707-0600",
+            "end": "2026-11-03T15:20:33.505686-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 1
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "closed",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\capture-validation\\traffic.pcapng"
+        },
+        {
+          "timestamp": "2026-11-03T15:20:33.576994-0600",
+          "flow_id": 334070894498904,
+          "event_type": "flow",
+          "src_ip": "127.0.0.3",
+          "src_port": 56881,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 56873,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 7,
+            "pkts_toclient": 6,
+            "bytes_toserver": 332,
+            "bytes_toclient": 288,
+            "start": "2026-11-03T15:20:33.536533-0600",
+            "end": "2026-11-03T15:20:33.552698-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 1
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "closed",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\capture-validation\\traffic.pcapng"
+        },
+        {
+          "timestamp": "2026-11-03T15:20:33.576994-0600",
+          "flow_id": 484248908549870,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 56879,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 56873,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 7,
+            "pkts_toclient": 6,
+            "bytes_toserver": 332,
+            "bytes_toclient": 288,
+            "start": "2026-11-03T15:20:33.505963-0600",
+            "end": "2026-11-03T15:20:33.521230-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 1
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "closed",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\capture-validation\\traffic.pcapng"
+        },
+        {
+          "timestamp": "2026-11-03T15:20:33.576994-0600",
+          "flow_id": 410035524233763,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 56884,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 56873,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 7,
+            "pkts_toclient": 6,
+            "bytes_toserver": 332,
+            "bytes_toclient": 285,
+            "start": "2026-11-03T15:20:33.554220-0600",
+            "end": "2026-11-03T15:20:33.574843-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 1
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "closed",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\capture-validation\\traffic.pcapng"
+        },
+        {
+          "timestamp": "2026-11-03T15:20:33.576994-0600",
+          "flow_id": 499423831421827,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 56885,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 56873,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 7,
+            "pkts_toclient": 6,
+            "bytes_toserver": 332,
+            "bytes_toclient": 291,
+            "start": "2026-11-03T15:20:33.575033-0600",
+            "end": "2026-11-03T15:20:33.576105-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 1
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "closed",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\capture-validation\\traffic.pcapng"
+        },
+        {
+          "timestamp": "2026-11-03T15:20:33.576994-0600",
+          "flow_id": 550580272657901,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 56880,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 56873,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 7,
+            "pkts_toclient": 6,
+            "bytes_toserver": 332,
+            "bytes_toclient": 288,
+            "start": "2026-11-03T15:20:33.521407-0600",
+            "end": "2026-11-03T15:20:33.536453-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 1
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "closed",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\capture-validation\\traffic.pcapng"
+        },
+        {
+          "timestamp": "2026-11-03T15:20:33.576994-0600",
+          "flow_id": 289431029779619,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 56875,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 56873,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 7,
+            "pkts_toclient": 6,
+            "bytes_toserver": 332,
+            "bytes_toclient": 288,
+            "start": "2026-11-03T15:20:33.460604-0600",
+            "end": "2026-11-03T15:20:33.474337-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 1
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "closed",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\capture-validation\\traffic.pcapng"
+        },
+        {
+          "timestamp": "2026-11-03T15:20:33.576994-0600",
+          "flow_id": 285874778383458,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 56874,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 56873,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 7,
+            "pkts_toclient": 6,
+            "bytes_toserver": 332,
+            "bytes_toclient": 288,
+            "start": "2026-11-03T15:20:33.459776-0600",
+            "end": "2026-11-03T15:20:33.460510-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 1
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "closed",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\capture-validation\\traffic.pcapng"
+        },
+        {
+          "timestamp": "2026-11-03T15:20:33.576994-0600",
+          "flow_id": 407656758295041,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 56883,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 56873,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 7,
+            "pkts_toclient": 5,
+            "bytes_toserver": 337,
+            "bytes_toclient": 244,
+            "start": "2026-11-03T15:20:33.553666-0600",
+            "end": "2026-11-03T15:20:33.554117-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 1
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "closed",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\capture-validation\\traffic.pcapng"
+        },
+        {
+          "timestamp": "2026-11-03T15:20:33.576994-0600",
+          "flow_id": 503921830771921,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 56886,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 56873,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 7,
+            "pkts_toclient": 6,
+            "bytes_toserver": 332,
+            "bytes_toclient": 285,
+            "start": "2026-11-03T15:20:33.576080-0600",
+            "end": "2026-11-03T15:20:33.576527-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 1
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "closed",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\capture-validation\\traffic.pcapng"
+        },
+        {
+          "timestamp": "2026-11-03T15:20:33.576994-0600",
+          "flow_id": 348835661989864,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 56876,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 56873,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 7,
+            "pkts_toclient": 5,
+            "bytes_toserver": 332,
+            "bytes_toclient": 244,
+            "start": "2026-11-03T15:20:33.474435-0600",
+            "end": "2026-11-03T15:20:33.475174-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 1
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "closed",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\capture-validation\\traffic.pcapng"
+        },
+        {
+          "timestamp": "2026-11-03T15:20:33.576994-0600",
+          "flow_id": 506182238981208,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 56887,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 56873,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 7,
+            "pkts_toclient": 6,
+            "bytes_toserver": 332,
+            "bytes_toclient": 288,
+            "start": "2026-11-03T15:20:33.576606-0600",
+            "end": "2026-11-03T15:20:33.576994-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 1
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "closed",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\capture-validation\\traffic.pcapng"
+        },
+        {
+          "timestamp": "2026-11-03T15:20:33.576994-0600",
+          "flow_id": 404719198655592,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 56882,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 56873,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 7,
+            "pkts_toclient": 6,
+            "bytes_toserver": 337,
+            "bytes_toclient": 288,
+            "start": "2026-11-03T15:20:33.552983-0600",
+            "end": "2026-11-03T15:20:33.553578-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 1
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "closed",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\capture-validation\\traffic.pcapng"
+        },
+        {
+          "timestamp": "2026-11-03T15:20:33.576994-0600",
+          "flow_id": 353673943905593,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 56877,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 56873,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 7,
+            "pkts_toclient": 6,
+            "bytes_toserver": 332,
+            "bytes_toclient": 288,
+            "start": "2026-11-03T15:20:33.475562-0600",
+            "end": "2026-11-03T15:20:33.489761-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 1
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "closed",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\capture-validation\\traffic.pcapng"
+        }
+      ],
+      "eve_sha256": "18d6cb0212d01bf8839bc069bd861a1cbbdc15185ddeb19147704c37e1094add",
+      "engine_command": {
+        "argv": [
+          "E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\suricata.exe",
+          "-c",
+          "E:\\Ot IoT Security Project\\repository\\config\\suricata-baseline.yaml",
+          "-S",
+          "E:\\Ot IoT Security Project\\repository\\config\\suricata-baseline.rules",
+          "-r",
+          "E:\\Ot IoT Security Project\\repository\\runtime\\capture-validation\\traffic.pcapng",
+          "-l",
+          "E:\\Ot IoT Security Project\\repository\\runtime\\suricata-comparison-f02368641d\\legacy",
+          "--runmode",
+          "single",
+          "-k",
+          "none",
+          "--set",
+          "classification-file=E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\classification.config",
+          "--set",
+          "reference-config-file=E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\reference.config"
+        ],
+        "returncode": 0
+      }
+    },
+    {
+      "name": "sequential",
+      "capture": "runtime\\persistent-capture\\sequential\\traffic.pcapng",
+      "capture_sha256": "d0ffecc1d206f14ec394dd0ccfad9c9e5336bae79551ca8195b67b18baaa3564",
+      "counts": {
+        "expected": 3,
+        "comparable": 3,
+        "unsupported_comparisons": 0,
+        "custom_reconstructed": 3,
+        "custom_missed": 0,
+        "custom_duplicate_observation_ids": 0,
+        "custom_unassessed": 0,
+        "custom_incorrect": 0,
+        "custom_alerted_transactions": 1,
+        "suricata_reconstructed": 3,
+        "suricata_missed": 0,
+        "suricata_comparable_missed": 0,
+        "suricata_unmatched_transactions": 0,
+        "suricata_unmappable_alerts": 0,
+        "suricata_response_only_alert_records": 0,
+        "suricata_incorrect": 0,
+        "suricata_policy_alert_records": 1,
+        "suricata_observer_alert_records": 3,
+        "suricata_alerted_transactions": 1,
+        "suricata_duplicate_sid_records": 0,
+        "binary_disagreements": 0,
+        "reason_disagreements": 0,
+        "coverage_disagreements": 0,
+        "custom_scored": 3,
+        "custom_tp": 1,
+        "custom_fp": 0,
+        "custom_fn": 0,
+        "custom_tn": 2,
+        "suricata_scored": 3,
+        "suricata_tp": 1,
+        "suricata_fp": 0,
+        "suricata_fn": 0,
+        "suricata_tn": 2
+      },
+      "transactions": [
+        {
+          "case": "speed_50",
+          "stream": 0,
+          "observation_index": 0,
+          "request_hex": "000100000006010600010032",
+          "comparable": true,
+          "expected_reasons": [],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "allowed_write",
+            "reasons": [],
+            "response_status": "acknowledged",
+            "response_outcome": "acknowledged"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [],
+            "sids": [
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 1,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 1,
+                "data": 50
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "speed_101",
+          "stream": 0,
+          "observation_index": 1,
+          "request_hex": "000200000006010600010065",
+          "comparable": true,
+          "expected_reasons": [
+            "out_of_range"
+          ],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "policy_violation",
+            "reasons": [
+              "out_of_range"
+            ],
+            "response_status": "acknowledged",
+            "response_outcome": "acknowledged"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 1,
+            "reasons": [
+              "out_of_range"
+            ],
+            "sids": [
+              9100004,
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 2,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 1,
+                "data": 101
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "speed_60",
+          "stream": 0,
+          "observation_index": 2,
+          "request_hex": "00030000000601060001003c",
+          "comparable": true,
+          "expected_reasons": [],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "allowed_write",
+            "reasons": [],
+            "response_status": "acknowledged",
+            "response_outcome": "acknowledged"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 2,
+            "reasons": [],
+            "sids": [
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 3,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 1,
+                "data": 60
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        }
+      ],
+      "unmatched_suricata_transactions": [],
+      "unmappable_alerts": [],
+      "response_comparison": "Unsupported: rules compare attempted writes, not acknowledgement or execution. Response-only EVE alerts are never attached to requests.",
+      "anomalies": [],
+      "flows": [
+        {
+          "timestamp": "2026-11-05T15:06:43.149519-0600",
+          "flow_id": 903205233275585,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 62142,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 62141,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 13,
+            "pkts_toclient": 12,
+            "bytes_toserver": 620,
+            "bytes_toclient": 576,
+            "start": "2026-11-05T15:06:43.144757-0600",
+            "end": "2026-11-05T15:06:43.149519-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 3
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "closed",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\persistent-capture\\sequential\\traffic.pcapng"
+        }
+      ],
+      "eve_sha256": "831ec2a58300c4882276da201e60ab963455c3b69ba807a8552d1eb2985b5db1",
+      "engine_command": {
+        "argv": [
+          "E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\suricata.exe",
+          "-c",
+          "E:\\Ot IoT Security Project\\repository\\config\\suricata-baseline.yaml",
+          "-S",
+          "E:\\Ot IoT Security Project\\repository\\config\\suricata-baseline.rules",
+          "-r",
+          "E:\\Ot IoT Security Project\\repository\\runtime\\persistent-capture\\sequential\\traffic.pcapng",
+          "-l",
+          "E:\\Ot IoT Security Project\\repository\\runtime\\suricata-comparison-f02368641d\\sequential",
+          "--runmode",
+          "single",
+          "-k",
+          "none",
+          "--set",
+          "classification-file=E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\classification.config",
+          "--set",
+          "reference-config-file=E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\reference.config"
+        ],
+        "returncode": 0
+      }
+    },
+    {
+      "name": "pipelined",
+      "capture": "runtime\\persistent-capture\\pipelined\\traffic.pcapng",
+      "capture_sha256": "53697205633d6f5379e1374230cfccd8d60c1deb273b7de6439d803ed6e27a2e",
+      "counts": {
+        "expected": 3,
+        "comparable": 3,
+        "unsupported_comparisons": 0,
+        "custom_reconstructed": 3,
+        "custom_missed": 0,
+        "custom_duplicate_observation_ids": 0,
+        "custom_unassessed": 0,
+        "custom_incorrect": 0,
+        "custom_alerted_transactions": 1,
+        "suricata_reconstructed": 3,
+        "suricata_missed": 0,
+        "suricata_comparable_missed": 0,
+        "suricata_unmatched_transactions": 0,
+        "suricata_unmappable_alerts": 0,
+        "suricata_response_only_alert_records": 0,
+        "suricata_incorrect": 0,
+        "suricata_policy_alert_records": 1,
+        "suricata_observer_alert_records": 3,
+        "suricata_alerted_transactions": 1,
+        "suricata_duplicate_sid_records": 0,
+        "binary_disagreements": 0,
+        "reason_disagreements": 0,
+        "coverage_disagreements": 0,
+        "custom_scored": 3,
+        "custom_tp": 1,
+        "custom_fp": 0,
+        "custom_fn": 0,
+        "custom_tn": 2,
+        "suricata_scored": 3,
+        "suricata_tp": 1,
+        "suricata_fp": 0,
+        "suricata_fn": 0,
+        "suricata_tn": 2
+      },
+      "transactions": [
+        {
+          "case": "speed_50",
+          "stream": 0,
+          "observation_index": 0,
+          "request_hex": "000100000006010600010032",
+          "comparable": true,
+          "expected_reasons": [],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "allowed_write",
+            "reasons": [],
+            "response_status": "acknowledged",
+            "response_outcome": "acknowledged"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [],
+            "sids": [
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 1,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 1,
+                "data": 50
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "speed_101",
+          "stream": 0,
+          "observation_index": 1,
+          "request_hex": "000200000006010600010065",
+          "comparable": true,
+          "expected_reasons": [
+            "out_of_range"
+          ],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "policy_violation",
+            "reasons": [
+              "out_of_range"
+            ],
+            "response_status": "acknowledged",
+            "response_outcome": "acknowledged"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 1,
+            "reasons": [
+              "out_of_range"
+            ],
+            "sids": [
+              9100004,
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 2,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 1,
+                "data": 101
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "speed_60",
+          "stream": 0,
+          "observation_index": 2,
+          "request_hex": "00030000000601060001003c",
+          "comparable": true,
+          "expected_reasons": [],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "allowed_write",
+            "reasons": [],
+            "response_status": "acknowledged",
+            "response_outcome": "acknowledged"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 2,
+            "reasons": [],
+            "sids": [
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 3,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 1,
+                "data": 60
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        }
+      ],
+      "unmatched_suricata_transactions": [],
+      "unmappable_alerts": [],
+      "response_comparison": "Unsupported: rules compare attempted writes, not acknowledgement or execution. Response-only EVE alerts are never attached to requests.",
+      "anomalies": [],
+      "flows": [
+        {
+          "timestamp": "2026-11-05T15:06:48.750036-0600",
+          "flow_id": 111513759616999,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 62144,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 62143,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 8,
+            "pkts_toclient": 7,
+            "bytes_toserver": 400,
+            "bytes_toclient": 356,
+            "start": "2026-11-05T15:06:48.746859-0600",
+            "end": "2026-11-05T15:06:48.750036-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 3
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "closed",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\persistent-capture\\pipelined\\traffic.pcapng"
+        }
+      ],
+      "eve_sha256": "4ae72b2dabdf5d458caec9a24aaa38f0c633448e597d584101af257348f541a8",
+      "engine_command": {
+        "argv": [
+          "E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\suricata.exe",
+          "-c",
+          "E:\\Ot IoT Security Project\\repository\\config\\suricata-baseline.yaml",
+          "-S",
+          "E:\\Ot IoT Security Project\\repository\\config\\suricata-baseline.rules",
+          "-r",
+          "E:\\Ot IoT Security Project\\repository\\runtime\\persistent-capture\\pipelined\\traffic.pcapng",
+          "-l",
+          "E:\\Ot IoT Security Project\\repository\\runtime\\suricata-comparison-f02368641d\\pipelined",
+          "--runmode",
+          "single",
+          "-k",
+          "none",
+          "--set",
+          "classification-file=E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\classification.config",
+          "--set",
+          "reference-config-file=E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\reference.config"
+        ],
+        "returncode": 0
+      }
+    },
+    {
+      "name": "edge_cases",
+      "capture": "runtime\\coverage-evaluation\\traffic.pcap",
+      "capture_sha256": "8f58c6230de85c43ff1487864c40b0755e605dbd5536835569ce72826b83fc17",
+      "counts": {
+        "expected": 6,
+        "comparable": 4,
+        "unsupported_comparisons": 2,
+        "custom_reconstructed": 6,
+        "custom_missed": 0,
+        "custom_duplicate_observation_ids": 0,
+        "custom_unassessed": 2,
+        "custom_incorrect": 0,
+        "custom_alerted_transactions": 1,
+        "suricata_reconstructed": 5,
+        "suricata_missed": 1,
+        "suricata_comparable_missed": 0,
+        "suricata_unmatched_transactions": 0,
+        "suricata_unmappable_alerts": 1,
+        "suricata_response_only_alert_records": 1,
+        "suricata_incorrect": 0,
+        "suricata_policy_alert_records": 1,
+        "suricata_observer_alert_records": 6,
+        "suricata_alerted_transactions": 1,
+        "suricata_duplicate_sid_records": 0,
+        "binary_disagreements": 0,
+        "reason_disagreements": 0,
+        "coverage_disagreements": 1,
+        "custom_scored": 4,
+        "custom_tp": 1,
+        "custom_fp": 0,
+        "custom_fn": 0,
+        "custom_tn": 3,
+        "suricata_scored": 4,
+        "suricata_tp": 1,
+        "suricata_fp": 0,
+        "suricata_fn": 0,
+        "suricata_tn": 3
+      },
+      "transactions": [
+        {
+          "case": "identical_writes:0",
+          "stream": 0,
+          "observation_index": 0,
+          "request_hex": "000100000006010600010032",
+          "comparable": true,
+          "expected_reasons": [],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "allowed_write",
+            "reasons": [],
+            "response_status": "ambiguous_response",
+            "response_outcome": "unknown"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [],
+            "sids": [
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 1,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 1,
+                "data": 50
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "identical_writes:1",
+          "stream": 0,
+          "observation_index": 1,
+          "request_hex": "000100000006010600010032",
+          "comparable": true,
+          "expected_reasons": [],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "allowed_write",
+            "reasons": [],
+            "response_status": "ambiguous_response",
+            "response_outcome": "unknown"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 1,
+            "reasons": [],
+            "sids": [
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 1,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 1,
+                "data": 50
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "prohibited_missing_reply:0",
+          "stream": 1,
+          "observation_index": 0,
+          "request_hex": "000200000006010600010065",
+          "comparable": true,
+          "expected_reasons": [
+            "out_of_range"
+          ],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "policy_violation",
+            "reasons": [
+              "out_of_range"
+            ],
+            "response_status": "missing_response",
+            "response_outcome": "unknown"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [
+              "out_of_range"
+            ],
+            "sids": [
+              9100004,
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 2,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 1,
+                "data": 101
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "wrong_transaction_reply:0",
+          "stream": 2,
+          "observation_index": 0,
+          "request_hex": "00030000000601060001003c",
+          "comparable": true,
+          "expected_reasons": [],
+          "custom": {
+            "reconstructed": true,
+            "verdict": "allowed_write",
+            "reasons": [],
+            "response_status": "missing_response",
+            "response_outcome": "unknown"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [],
+            "sids": [
+              9190006
+            ],
+            "request_metadata": {
+              "transaction_id": 3,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 1,
+                "data": 60
+              }
+            }
+          },
+          "binary_agreement": true,
+          "reason_agreement": true,
+          "explanation": null
+        },
+        {
+          "case": "unsupported_and_incomplete:0",
+          "stream": 3,
+          "observation_index": 0,
+          "request_hex": "000400000006011600010032",
+          "comparable": false,
+          "expected_reasons": null,
+          "custom": {
+            "reconstructed": true,
+            "verdict": "unassessed",
+            "reasons": [
+              "unsupported_or_invalid_message"
+            ],
+            "response_status": "missing_response",
+            "response_outcome": "unknown"
+          },
+          "suricata": {
+            "reconstructed": true,
+            "internal_tx_id": 0,
+            "reasons": [],
+            "sids": [
+              9190022
+            ],
+            "request_metadata": {
+              "transaction_id": 4,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 22,
+              "function_code": "MaskWrReg",
+              "access_type": "WRITE | HOLDING",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "DATA_LENGTH",
+              "data": "\u0000\u0001\u00002"
+            }
+          },
+          "binary_agreement": null,
+          "reason_agreement": null,
+          "explanation": "Unsupported binary policy comparison: unsupported_or_invalid. Coverage is still counted; absence of a policy alert is not a benign verdict. Suricata recognizes the function but marks request error_flags=DATA_LENGTH; the custom decoder does not support that function."
+        },
+        {
+          "case": "unsupported_and_incomplete:1",
+          "stream": 3,
+          "observation_index": 1,
+          "request_hex": "00050000000601060001",
+          "comparable": false,
+          "expected_reasons": null,
+          "custom": {
+            "reconstructed": true,
+            "verdict": "unassessed",
+            "reasons": [
+              "incomplete_or_malformed_message"
+            ],
+            "response_status": "unknown",
+            "response_outcome": "unknown"
+          },
+          "suricata": {
+            "reconstructed": false,
+            "internal_tx_id": null,
+            "reasons": null,
+            "sids": [],
+            "request_metadata": null
+          },
+          "binary_agreement": null,
+          "reason_agreement": null,
+          "explanation": "Unsupported binary policy comparison: incomplete. Coverage is still counted; absence of a policy alert is not a benign verdict. Coverage disagreement: custom records the terminal partial ADU; Suricata emits no request-bearing transaction/observer for it."
+        }
+      ],
+      "unmatched_suricata_transactions": [],
+      "unmappable_alerts": [
+        {
+          "timestamp": "2027-01-15T03:00:00.024000-0600",
+          "flow_id": 77309700432523,
+          "pcap_cnt": 25,
+          "event_type": "alert",
+          "src_ip": "127.0.0.2",
+          "src_port": 41002,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 15020,
+          "proto": "TCP",
+          "ip_v": 4,
+          "pkt_src": "wire/pcap",
+          "tx_id": 1,
+          "alert": {
+            "action": "allowed",
+            "gid": 1,
+            "signature_id": 9190006,
+            "rev": 1,
+            "signature": "LAB observation FC06",
+            "category": "",
+            "severity": 3
+          },
+          "modbus": {
+            "id": 2,
+            "response": {
+              "transaction_id": 99,
+              "protocol_id": 0,
+              "unit_id": 1,
+              "function_raw": 6,
+              "function_code": "WrSingleReg",
+              "access_type": "WRITE | HOLDING | SINGLE | WRITE_SINGLE",
+              "category": "PUBLIC_ASSIGNED",
+              "error_flags": "NONE",
+              "write": {
+                "address": 1,
+                "data": 60
+              }
+            }
+          },
+          "app_proto": "modbus",
+          "direction": "to_server",
+          "flow": {
+            "pkts_toserver": 5,
+            "pkts_toclient": 2,
+            "bytes_toserver": 212,
+            "bytes_toclient": 92,
+            "start": "2027-01-15T03:00:00.018000-0600",
+            "src_ip": "127.0.0.2",
+            "dest_ip": "127.0.0.1",
+            "src_port": 41002,
+            "dest_port": 15020
+          },
+          "payload": "AAMAAAAGAQYAAQA8",
+          "stream": 1,
+          "packet": "RQAAKAAYAABABny1fwAAAn8AAAGgKjqsAAAD9QAAE5VQEf//v28AAA==",
+          "packet_info": {
+            "linktype": 12,
+            "linktype_name": "RAW"
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\coverage-evaluation\\traffic.pcap"
+        }
+      ],
+      "response_comparison": "Unsupported: rules compare attempted writes, not acknowledgement or execution. Response-only EVE alerts are never attached to requests.",
+      "anomalies": [],
+      "flows": [
+        {
+          "timestamp": "2027-01-15T03:00:00.034000-0600",
+          "flow_id": 47248022898399,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 41001,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 15020,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 5,
+            "pkts_toclient": 2,
+            "bytes_toserver": 212,
+            "bytes_toclient": 80,
+            "start": "2027-01-15T03:00:00.011000-0600",
+            "end": "2027-01-15T03:00:00.017000-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 1
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "13",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "last_ack",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\coverage-evaluation\\traffic.pcap"
+        },
+        {
+          "timestamp": "2027-01-15T03:00:00.034000-0600",
+          "flow_id": 77309700432523,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 41002,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 15020,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 5,
+            "pkts_toclient": 3,
+            "bytes_toserver": 212,
+            "bytes_toclient": 132,
+            "start": "2027-01-15T03:00:00.018000-0600",
+            "end": "2027-01-15T03:00:00.025000-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 2
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "last_ack",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\coverage-evaluation\\traffic.pcap"
+        },
+        {
+          "timestamp": "2027-01-15T03:00:00.034000-0600",
+          "flow_id": 111669474030382,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 41003,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 15020,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 7,
+            "pkts_toclient": 2,
+            "bytes_toserver": 302,
+            "bytes_toclient": 80,
+            "start": "2027-01-15T03:00:00.026000-0600",
+            "end": "2027-01-15T03:00:00.034000-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 1
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "13",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "last_ack",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\coverage-evaluation\\traffic.pcap"
+        },
+        {
+          "timestamp": "2027-01-15T03:00:00.034000-0600",
+          "flow_id": 3610246346,
+          "event_type": "flow",
+          "src_ip": "127.0.0.2",
+          "src_port": 41000,
+          "dest_ip": "127.0.0.1",
+          "dest_port": 15020,
+          "ip_v": 4,
+          "proto": "TCP",
+          "app_proto": "modbus",
+          "flow": {
+            "pkts_toserver": 7,
+            "pkts_toclient": 4,
+            "bytes_toserver": 304,
+            "bytes_toclient": 184,
+            "start": "2027-01-15T03:00:00.000000-0600",
+            "end": "2027-01-15T03:00:00.010000-0600",
+            "age": 0,
+            "state": "closed",
+            "reason": "shutdown",
+            "alerted": true,
+            "tx_cnt": 2
+          },
+          "tcp": {
+            "tcp_flags": "1b",
+            "tcp_flags_ts": "1b",
+            "tcp_flags_tc": "1b",
+            "syn": true,
+            "fin": true,
+            "psh": true,
+            "ack": true,
+            "state": "last_ack",
+            "ts_max_regions": 1,
+            "tc_max_regions": 1
+          },
+          "pcap_filename": "E:\\Ot IoT Security Project\\repository\\runtime\\coverage-evaluation\\traffic.pcap"
+        }
+      ],
+      "eve_sha256": "876acf1a58c71e42c40ac6b7f98fde28933727f9d529832491123729707ccb08",
+      "engine_command": {
+        "argv": [
+          "E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\suricata.exe",
+          "-c",
+          "E:\\Ot IoT Security Project\\repository\\config\\suricata-baseline.yaml",
+          "-S",
+          "E:\\Ot IoT Security Project\\repository\\config\\suricata-baseline.rules",
+          "-r",
+          "E:\\Ot IoT Security Project\\repository\\runtime\\coverage-evaluation\\traffic.pcap",
+          "-l",
+          "E:\\Ot IoT Security Project\\repository\\runtime\\suricata-comparison-f02368641d\\edge_cases",
+          "--runmode",
+          "single",
+          "-k",
+          "none",
+          "--set",
+          "classification-file=E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\classification.config",
+          "--set",
+          "reference-config-file=E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\reference.config"
+        ],
+        "returncode": 0
+      }
+    }
+  ],
+  "final_counts": {
+    "expected": 26,
+    "comparable": 22,
+    "unsupported_comparisons": 4,
+    "custom_reconstructed": 26,
+    "custom_missed": 0,
+    "custom_duplicate_observation_ids": 0,
+    "custom_unassessed": 3,
+    "custom_incorrect": 0,
+    "custom_alerted_transactions": 9,
+    "suricata_reconstructed": 25,
+    "suricata_missed": 1,
+    "suricata_comparable_missed": 0,
+    "suricata_unmatched_transactions": 0,
+    "suricata_unmappable_alerts": 1,
+    "suricata_response_only_alert_records": 1,
+    "suricata_incorrect": 0,
+    "suricata_policy_alert_records": 10,
+    "suricata_observer_alert_records": 26,
+    "suricata_alerted_transactions": 9,
+    "suricata_duplicate_sid_records": 0,
+    "binary_disagreements": 0,
+    "reason_disagreements": 0,
+    "coverage_disagreements": 1,
+    "custom_scored": 22,
+    "custom_tp": 9,
+    "custom_fp": 0,
+    "custom_fn": 0,
+    "custom_tn": 13,
+    "suricata_scored": 22,
+    "suricata_tp": 9,
+    "suricata_fp": 0,
+    "suricata_fn": 0,
+    "suricata_tn": 13
+  },
+  "calibration_passed": true
+}

@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\suricata.exe",
+    "-T",
+    "-c",
+    "E:\\Ot IoT Security Project\\repository\\config\\suricata-baseline.yaml",
+    "-S",
+    "E:\\Ot IoT Security Project\\repository\\config\\suricata-baseline.rules",
+    "-l",
+    "E:\\Ot IoT Security Project\\repository\\runtime\\suricata-comparison-f02368641d",
+    "--runmode",
+    "single",
+    "--set",
+    "classification-file=E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\classification.config",
+    "--set",
+    "reference-config-file=E:\\Ot IoT Security Project\\repository\\runtime\\tools\\suricata\\image\\PFiles\\Suricata\\reference.config"
+  ],
+  "returncode": 0
+}

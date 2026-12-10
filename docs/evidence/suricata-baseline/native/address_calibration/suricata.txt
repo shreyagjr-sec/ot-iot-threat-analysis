@@ -1,0 +1,8 @@
+Info: win32-service: Running as service: no
+i: suricata: This is Suricata version 8.0.8 RELEASE running in USER mode
+i: runmodes: thread stack size of 0 too small: setting to 512k
+i: pgsql: Protocol detector and parser enabled by default for PGSQL.
+W: threshold-config: Error opening file: "C:\Program Files\Suricata\\\threshold.config": No such file or directory
+i: threads: Threads created -> W: 1 FM: 1 FR: 1   Engine started.
+i: suricata: Signal Received.  Stopping engine.
+i: pcap: read 1 file, 32 packets, 1376 bytes
