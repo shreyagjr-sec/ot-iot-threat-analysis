@@ -1,0 +1,95 @@
+{
+  "hashes": {
+    "policy": "9b6c9bb713abde25a4ae398e478788196e27fa8e61319e2e5c99166ca4f3a8ec",
+    "rules": "3b030823a5b310cd8f1237aeb2b4c3f86526a9b060576a2abf36fb55aef3857f",
+    "code": {
+      "icsflow.py": "36d5cf85509ff372714c3a5f5d0050a334ab069cf29bcd18a7ea88a92375a563",
+      "pcapio.py": "845ce98449c85de23e410135c6385cdffef1d46bc894678cf20c0548b18334e4",
+      "protocol.py": "3da69d827f2264eb88f2e5d315378bd8e53e36faca127ae4cf006836a6ba5664",
+      "evaluate_icsflow.py": "8bfbe3d1aede9db9dcb9899b11ac931bda6251832198cd0922446b7c72d0344f"
+    }
+  },
+  "writes": 734,
+  "statuses": {
+    "complete": 734
+  },
+  "functions": {
+    "16": 734
+  },
+  "sources": {
+    "192.168.0.23->192.168.0.11": 457,
+    "192.168.0.23->192.168.0.12": 250,
+    "192.168.0.41->192.168.0.11": 15,
+    "192.168.0.41->192.168.0.12": 12
+  },
+  "truth": {
+    "legitimate_path": 663,
+    "tampered_in_transit": 32,
+    "foreign_source": 27,
+    "relayed_unaltered": 12
+  },
+  "truth_by_window": {
+    "legitimate_path | None": 504,
+    "legitimate_path | replay": 44,
+    "legitimate_path | mitm": 43,
+    "legitimate_path | ddos": 39,
+    "tampered_in_transit | mitm": 32,
+    "foreign_source | replay": 27,
+    "legitimate_path | port-scan": 25,
+    "relayed_unaltered | replay": 11,
+    "legitimate_path | ip-scan": 8,
+    "relayed_unaltered | None": 1
+  },
+  "positives_outside_attack_windows": {
+    "count": 0,
+    "first": []
+  },
+  "suricata_matching": {
+    "matched": 326,
+    "median_eve_clock_offset_seconds": 7200.001
+  },
+  "classes": {
+    "foreign_source": {
+      "policy_violation": 27,
+      "suricata_flagged": 27
+    },
+    "legitimate_path": {
+      "allowed_write": 663,
+      "suricata_not_flagged": 663,
+      "suricata_no_record": 364
+    },
+    "relayed_unaltered": {
+      "allowed_write": 12,
+      "suricata_not_flagged": 12,
+      "suricata_no_record": 12
+    },
+    "tampered_in_transit": {
+      "allowed_write": 32,
+      "suricata_not_flagged": 32,
+      "suricata_no_record": 32
+    }
+  },
+  "reasons": {
+    "foreign_source": {
+      "unapproved_source": 27
+    }
+  },
+  "checker": {
+    "tn": 663,
+    "fn": 32,
+    "tp": 27,
+    "recall_foreign_source": "27/27",
+    "recall_tampered_in_transit": "0/32"
+  },
+  "suricata": {
+    "tn": 663,
+    "fn": 32,
+    "tp": 27,
+    "recall_foreign_source": "27/27",
+    "recall_tampered_in_transit": "0/32"
+  },
+  "agreement_on_observed_writes": {
+    "observed": 326,
+    "disagree": 0
+  }
+}
