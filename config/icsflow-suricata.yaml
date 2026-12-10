@@ -1,0 +1,55 @@
+%YAML 1.1
+---
+# ICS-Flow evaluation. Copied from suricata-baseline.yaml; only EVE output differs:
+# ethernet MACs are logged so relayed (ARP-spoofed) legs can be told apart, and
+# packet/payload dumps are off to keep EVE small on a multi-GB capture.
+suricata-version: "8.0"
+default-log-dir: .
+stats:
+  enabled: yes
+outputs:
+  - eve-log:
+      enabled: yes
+      filetype: regular
+      filename: eve.json
+      pcap-file: true
+      ethernet: yes
+      types:
+        - alert:
+            metadata: yes
+            payload: no
+            packet: no
+        - anomaly:
+            enabled: yes
+        - flow
+        - stats:
+            totals: yes
+logging:
+  default-log-level: notice
+  outputs:
+    - console:
+        enabled: yes
+    - file:
+        enabled: yes
+        level: info
+        filename: suricata.log
+app-layer:
+  protocols:
+    modbus:
+      enabled: yes
+      detection-ports:
+        dp: "0:65535"
+      stream-depth: 0
+stream:
+  checksum-validation: no
+  reassembly:
+    depth: 0
+    toserver-chunk-size: 1
+    toclient-chunk-size: 1
+    randomize-chunk-size: no
+pcap-file:
+  checksum-checks: no
+# Loopback captures can contain offloaded checksums. Both engines use ordered TCP
+# bytes; this baseline does not compare checksum-validation policies.
+detect:
+  profile: medium

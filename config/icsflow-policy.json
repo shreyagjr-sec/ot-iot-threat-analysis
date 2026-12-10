@@ -1,0 +1,44 @@
+{
+  "name": "icsflow-icssim-bottle-filling",
+  "frozen_before_data": true,
+  "provenance": {
+    "dataset": "ICS-Flow (Dehlaghi-Ghadim et al., IEEE Access 2023), https://www.kaggle.com/datasets/alirezadehlaghi/icssim",
+    "simulator": "ICSSIM, https://github.com/AlirezaDehlaghi/ICSSIM (local copy: Indepentent study/simulators/ICSSIM/src)",
+    "topology": "ICS-Flow paper Table of nodes and ICSSIM deployments/docker-compose.yml",
+    "tags": "ICSSIM src/Configs.py TAG.TAG_LIST (id, owning PLC, input/output)",
+    "register_mapping": "ICSSIM src/ics_sim/protocol.py ModbusBase: register = tag_id * 2, two words, high word first, value = words / 10**4, written with pyModbusTCP write_multiple_registers (FC16), read with read_holding_registers (FC03)",
+    "writers": "ICSSIM src/HMI2.py (operator menu) and src/HMI3.py (automatic random setpoints) are the only components that send writes; HMI1.py only reads; PLC1.py/PLC2.py only set their own local tags",
+    "writable_tags": "HMI2.py menu: tank_level_min, tank_level_max, bottle_level_max, tank_input_valve_mode, tank_output_valve_mode, conveyor_belt_engine_mode",
+    "mode_values": "HMI2.py accepts commands 1 (manual off), 2 (manual on), 3 (auto) only",
+    "setpoint_bounds": "Configs.py PHYSICS.TANK_MAX_LEVEL = 10 and PHYSICS.BOTTLE_MAX_LEVEL = 2; HMI2.py rejects negative setpoints",
+    "not_from_observed_traffic": "No bound was estimated from observed minima or maxima."
+  },
+  "unit": 1,
+  "words_per_tag": 2,
+  "scale": 10000,
+  "allowed_sources": ["192.168.0.22", "192.168.0.23"],
+  "topology": {
+    "hmis": {"192.168.0.21": "HMI1", "192.168.0.22": "HMI2", "192.168.0.23": "HMI3"},
+    "plcs": {"192.168.0.11": "PLC1", "192.168.0.12": "PLC2"},
+    "attackers": {"192.168.0.41": "attacker", "192.168.0.42": "attacker-remote", "192.168.0.43": "attacker-machine"},
+    "mac_rule": "docker_default: 02:42 followed by the four IPv4 bytes (confirmed for PLC1 and the attacker in the ICS-Flow paper)"
+  },
+  "targets": {
+    "192.168.0.11": {
+      "name": "PLC1",
+      "tags": {
+        "1": {"name": "tank_input_valve_mode", "allowed_values": [1, 2, 3]},
+        "3": {"name": "tank_level_min", "min": 0, "max": 10},
+        "4": {"name": "tank_level_max", "min": 0, "max": 10},
+        "6": {"name": "tank_output_valve_mode", "allowed_values": [1, 2, 3]}
+      }
+    },
+    "192.168.0.12": {
+      "name": "PLC2",
+      "tags": {
+        "9": {"name": "conveyor_belt_engine_mode", "allowed_values": [1, 2, 3]},
+        "11": {"name": "bottle_level_max", "min": 0, "max": 2}
+      }
+    }
+  }
+}

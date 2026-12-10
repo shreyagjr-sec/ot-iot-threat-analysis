@@ -1,0 +1,14 @@
+# Frozen equivalent policy for the common FC06/FC16 scope. Addresses are one-based.
+# Observation-only SIDs 919xxxx measure parser coverage and are NOT policy alerts.
+alert modbus !127.0.0.2 any -> 127.0.0.1 any (msg:"LAB unapproved source FC06"; flow:to_server; modbus: function 6; modbus: unit 1, access write holding; sid:9100001; rev:1;)
+alert modbus any any -> 127.0.0.1 any (msg:"LAB register not allowed FC06"; flow:to_server; modbus: function 6; modbus: unit 1, access write holding, address >2; sid:9100002; rev:1;)
+alert modbus any any -> 127.0.0.1 any (msg:"LAB run value out of range FC06"; flow:to_server; modbus: function 6; modbus: unit 1, access write holding, address 1, value >1; sid:9100003; rev:1;)
+alert modbus any any -> 127.0.0.1 any (msg:"LAB speed out of range FC06"; flow:to_server; modbus: function 6; modbus: unit 1, access write holding, address 2, value >100; sid:9100004; rev:1;)
+alert modbus !127.0.0.2 any -> 127.0.0.1 any (msg:"LAB unapproved source FC16"; flow:to_server; modbus: function 16; modbus: unit 1, access write holding; sid:9100011; rev:1;)
+alert modbus any any -> 127.0.0.1 any (msg:"LAB register not allowed FC16"; flow:to_server; modbus: function 16; modbus: unit 1, access write holding, address >2; sid:9100012; rev:1;)
+alert modbus any any -> 127.0.0.1 any (msg:"LAB run value out of range FC16"; flow:to_server; modbus: function 16; modbus: unit 1, access write holding, address 1, value >1; sid:9100013; rev:1;)
+alert modbus any any -> 127.0.0.1 any (msg:"LAB speed out of range FC16"; flow:to_server; modbus: function 16; modbus: unit 1, access write holding, address 2, value >100; sid:9100014; rev:1;)
+alert modbus any any -> 127.0.0.1 any (msg:"LAB observation FC03"; flow:to_server; modbus: function 3; sid:9190003; rev:1;)
+alert modbus any any -> 127.0.0.1 any (msg:"LAB observation FC06"; flow:to_server; modbus: function 6; sid:9190006; rev:1;)
+alert modbus any any -> 127.0.0.1 any (msg:"LAB observation FC16"; flow:to_server; modbus: function 16; sid:9190016; rev:1;)
+alert modbus any any -> 127.0.0.1 any (msg:"LAB observation FC22 outside common scope"; flow:to_server; modbus: function 22; sid:9190022; rev:1;)

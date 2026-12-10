@@ -1,0 +1,52 @@
+%YAML 1.1
+---
+# Offline isolated lab only. No live interfaces, services, or default rule sets.
+suricata-version: "8.0"
+default-log-dir: .
+stats:
+  enabled: yes
+outputs:
+  - eve-log:
+      enabled: yes
+      filetype: regular
+      filename: eve.json
+      pcap-file: true
+      types:
+        - alert:
+            metadata: yes
+            payload: yes
+            packet: yes
+        - anomaly:
+            enabled: yes
+        - flow
+        - stats:
+            totals: yes
+logging:
+  default-log-level: notice
+  outputs:
+    - console:
+        enabled: yes
+    - file:
+        enabled: yes
+        level: info
+        filename: suricata.log
+app-layer:
+  protocols:
+    modbus:
+      enabled: yes
+      detection-ports:
+        dp: "0:65535"
+      stream-depth: 0
+stream:
+  checksum-validation: no
+  reassembly:
+    depth: 0
+    toserver-chunk-size: 1
+    toclient-chunk-size: 1
+    randomize-chunk-size: no
+pcap-file:
+  checksum-checks: no
+# Loopback captures can contain offloaded checksums. Both engines use ordered TCP
+# bytes; this baseline does not compare checksum-validation policies.
+detect:
+  profile: medium

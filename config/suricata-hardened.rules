@@ -1,0 +1,16 @@
+# Hardened comparison rule set for the monitor-device disagreement matrix.
+# Same conveyor policy as suricata-baseline.rules, but written by write CATEGORY
+# ("access write" covers every write function Suricata classifies, e.g. FC05/06/15/16/22/23)
+# instead of FC06/FC16 only, plus unit-ID and Modbus protocol-anomaly alerts.
+# Addresses are one-based in Suricata rules: wire 0 -> 1, wire 1 -> 2.
+alert modbus !127.0.0.2 any -> 127.0.0.1 any (msg:"HARD unapproved source write"; flow:to_server; modbus: access write; sid:9200001; rev:1;)
+alert modbus any any -> 127.0.0.1 any (msg:"HARD write to unit above 1"; flow:to_server; modbus: unit >1, access write; sid:9200002; rev:1;)
+alert modbus any any -> 127.0.0.1 any (msg:"HARD write to unit 0"; flow:to_server; modbus: unit 0, access write; sid:9200003; rev:1;)
+alert modbus any any -> 127.0.0.1 any (msg:"HARD coil write not allowed"; flow:to_server; modbus: access write coils; sid:9200004; rev:1;)
+alert modbus any any -> 127.0.0.1 any (msg:"HARD holding register not allowed"; flow:to_server; modbus: access write holding, address >2; sid:9200005; rev:1;)
+alert modbus any any -> 127.0.0.1 any (msg:"HARD run value out of range"; flow:to_server; modbus: access write holding, address 1, value >1; sid:9200006; rev:1;)
+alert modbus any any -> 127.0.0.1 any (msg:"HARD speed value out of range"; flow:to_server; modbus: access write holding, address 2, value >100; sid:9200007; rev:1;)
+alert modbus any any -> 127.0.0.1 any (msg:"HARD Modbus invalid protocol id"; flow:to_server; app-layer-event:modbus.invalid_protocol_id; sid:9200010; rev:1;)
+alert modbus any any -> 127.0.0.1 any (msg:"HARD Modbus invalid length"; flow:to_server; app-layer-event:modbus.invalid_length; sid:9200011; rev:1;)
+alert modbus any any -> 127.0.0.1 any (msg:"HARD Modbus invalid function code"; flow:to_server; app-layer-event:modbus.invalid_function_code; sid:9200012; rev:1;)
+alert modbus any any -> 127.0.0.1 any (msg:"HARD Modbus invalid value"; flow:to_server; app-layer-event:modbus.invalid_value; sid:9200014; rev:1;)
