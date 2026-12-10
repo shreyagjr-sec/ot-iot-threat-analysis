@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+python-multipart
+requests
+kafka-python==3.0.12
+pymodbus==3.9.2
